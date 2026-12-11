@@ -210,7 +210,7 @@ for theme, bg, text, label, value, dim, green, red in [
         f'<rect width="620" height="497" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
         *(f'<text x="268" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
-          for y, line in zip((78, 108, 138), ('I like computers, electronics, hardware, Linux and Minecraft.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
+          for y, line in zip((72, 85, 108, 138), ('I like Linux, iOS jailbreaking, Minecraft servers,', 'and electromechanics.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
         '<g transform="translate(0 232)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
