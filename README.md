@@ -18,7 +18,7 @@
   <a href="https://www.instagram.com/osirisnasbre/"><img alt="Instagram" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/instagram.svg"></a>
   <a href="https://x.com/osirisnasbre"><img alt="X" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/x.svg"></a>
   <a href="https://www.linkedin.com/in/osirisnasbre/"><img alt="LinkedIn" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/linkedin.svg"></a>
-  <a href="https://discord.com/channels/@me"><img alt="Discord" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/discord.svg"></a>
+  <a href="https://discord.gg/RagE6M4gUn"><img alt="Discord server" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/discord.svg"></a>
   <a href="https://www.youtube.com/@osirisnasbre"><img alt="YouTube" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a>
   <a href="https://namemc.com/profile/rx4d"><img alt="NameMC" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
 </p>
