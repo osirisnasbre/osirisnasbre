@@ -1,7 +1,9 @@
 from base64 import b64encode
+from collections import Counter
 from datetime import datetime
 from html import escape
 import json
+from math import cos, sin, tau
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
@@ -36,6 +38,60 @@ def pages(query, select, **variables):
         if not info['hasNextPage']:
             return
         cursor = info['endCursor']
+
+
+def language_chart(repositories):
+    counts = Counter()
+    for repo in repositories:
+        request = Request(
+            'https://api.github.com/repos/' + repo['nameWithOwner'] + '/languages',
+            headers={
+                'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+                'User-Agent': ACCOUNT + '-profile-stats',
+            },
+        )
+        with urlopen(request, timeout=45) as response:
+            counts.update(json.load(response))
+
+    total = sum(counts.values())
+    rows = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:10]
+    other = total - sum(size for _, size in rows)
+    if other:
+        rows.append(('Other', other))
+    colors = ['#a78bfa', '#fb923c', '#facc15', '#60a5fa', '#f472b6', '#2dd4bf',
+              '#a3e635', '#f87171', '#38bdf8', '#e879f9', '#94a3b8']
+
+    def point(turn):
+        angle = (turn - .25) * tau
+        return f'{173 + 119*cos(angle):.5f} {180 + 119*sin(angle):.5f}'
+
+    description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 360" width="744" height="360" role="img" aria-labelledby="title description">',
+        '<title id="title">Top 10 languages</title>',
+        f'<desc id="description">Share of detected bytes across {len(repositories)} repositories. {escape(description or "No detected languages")}.</desc>',
+        '<rect width="744" height="360" rx="16" fill="#161b22"/>',
+        '<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" fill="#e6edf3">',
+    ]
+    offset = 0
+    if not rows:
+        svg.append('<text x="372" y="180" text-anchor="middle">No detected languages</text>')
+    for index, ((name, size), color) in enumerate(zip(rows, colors)):
+        start = offset / total
+        offset += size
+        end = offset / total
+        if size == total:
+            svg.append(f'<circle cx="173" cy="180" r="119" fill="{color}"/>')
+        else:
+            large = int(size * 2 > total)
+            svg.append(f'<path d="M 173 180 L {point(start)} A 119 119 0 {large} 1 {point(end)} Z" fill="{color}"/>')
+        y = 55 + index * 25
+        svg.extend([
+            f'<rect x="341" y="{y - 13}" width="14" height="14" rx="3" fill="{color}"/>',
+            f'<text x="366" y="{y}">{escape(name)}</text>',
+            f'<text x="694" y="{y}" text-anchor="end">{size / total:.2%}</text>',
+        ])
+    return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
 
 viewer = graphql('{ viewer { id login followers { totalCount } } }')['viewer']
@@ -104,6 +160,8 @@ for repo in repositories:
         added += commit['additions']
         removed += commit['deletions']
 
+chart = language_chart(owned)
+
 contacts = [
     ('Reddit', '@osirisnasbre'),
     ('Instagram', '@osirisnasbre'),
@@ -170,3 +228,5 @@ for theme, bg, text, label, value, dim, green, red in [
         '</svg>',
     ]
     (ROOT / f'profile-card-v12-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+
+(ROOT / 'assets/top-languages.svg').write_text(chart, encoding='utf-8')

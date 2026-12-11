@@ -100,6 +100,6 @@
 
 ## Most Used Languages
 
-Top 10 by bytes detected by GitHub across 8 repositories. “Other” groups the remaining languages.
+Top 10 by bytes detected by GitHub across my repositories. “Other” groups the remaining languages.
 
-![CSS 34.83%, HTML 14.89%, JavaScript 12.64%, TypeScript 11.98%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.31%, Shell 1.08%, C++ 0.35%, Other 0.45%](assets/top-languages.svg)
+![Pie chart showing the ten most used languages and their percentages](assets/top-languages.svg)
