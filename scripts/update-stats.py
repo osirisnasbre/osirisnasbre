@@ -100,7 +100,7 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Stars:', stars, 22),
         dot + metric('Commits:', commits, 33)
         + divider + metric('Followers:', followers, 22),
-        dot + span('Lines of Code on GitHub:', label) + span(' ........... (', dim)
+        dot + metric('Lines of Code on GitHub:', added - removed, 36) + span(' (', dim)
         + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', text),
     ]
@@ -116,4 +116,4 @@ for theme, bg, text, label, value, dim, green, red in [
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
         '</svg>',
     ]
-    (ROOT / f'github-stats-v2-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'github-stats-v3-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')

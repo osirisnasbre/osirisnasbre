@@ -6,5 +6,5 @@
 <path d="M157 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
 <text x="10" y="43"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Repos:</tspan><tspan fill="#57606a"> ........................ </tspan><tspan fill="#0a3069">8</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Stars:</tspan><tspan fill="#57606a"> ............. </tspan><tspan fill="#0a3069">7</tspan></text>
 <text x="10" y="62"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Commits:</tspan><tspan fill="#57606a"> ..................... </tspan><tspan fill="#0a3069">91</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Followers:</tspan><tspan fill="#57606a"> ......... </tspan><tspan fill="#0a3069">2</tspan></text>
-<text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Lines of Code on GitHub:</tspan><tspan fill="#57606a"> ........... (</tspan><tspan fill="#1a7f37">135,622+</tspan><tspan fill="#24292f">, </tspan><tspan fill="#cf222e">5,050-</tspan><tspan fill="#24292f">)</tspan></text>
+<text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Lines of Code on GitHub:</tspan><tspan fill="#57606a"> ... </tspan><tspan fill="#0a3069">130,572</tspan><tspan fill="#57606a"> (</tspan><tspan fill="#1a7f37">135,622+</tspan><tspan fill="#24292f">, </tspan><tspan fill="#cf222e">5,050-</tspan><tspan fill="#24292f">)</tspan></text>
 </svg>
