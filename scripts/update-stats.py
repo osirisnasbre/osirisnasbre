@@ -51,13 +51,12 @@ query($cursor:String) {
 """, lambda data: data['viewer']['repositories']))
 owned = [repo for repo in repositories if repo['owner']['login'] == ACCOUNT]
 stars = sum(repo['stargazerCount'] for repo in owned)
-commits = added = removed = contributed = 0
+commits = added = removed = 0
 seen = set()
 for repo in repositories:
     branch = repo['defaultBranchRef']
     if branch is None:
         continue
-    has_commits = False
     for commit in pages("""
     query($repo:ID!, $tip:GitObjectID!, $author:ID!, $cursor:String) {
       node(id:$repo) {
@@ -75,14 +74,12 @@ for repo in repositories:
     }
     """, lambda data: data['node']['object']['history'],
         repo=repo['id'], tip=branch['target']['oid'], author=viewer['id']):
-        has_commits = True
         if commit['oid'] in seen or commit['author']['name'] == 'Limitless Stats':
             continue
         seen.add(commit['oid'])
         commits += 1
         added += commit['additions']
         removed += commit['deletions']
-    contributed += has_commits
 
 for theme, bg, text, label, value, dim, green, red in [
     ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
@@ -99,20 +96,19 @@ for theme, bg, text, label, value, dim, green, red in [
     dot = span('. ', dim)
     divider = span(' | ', text)
     rows = [
-        dot + metric('Repos:', len(owned), 14)
-        + span(' {', text) + metric('Contributed:', contributed, 16) + span('}', text)
+        dot + metric('Repos:', len(owned), 33)
         + divider + metric('Stars:', stars, 22),
         dot + metric('Commits:', commits, 33)
         + divider + metric('Followers:', followers, 22),
-        dot + metric('Lines of Code on GitHub:', added - removed, 33)
-        + span(' ( ', text) + span(f'{added:,}++', green) + span(', ', text)
-        + span(f'{removed:,}--', red) + span(' )', text),
+        dot + span('Lines of Code on GitHub:', label) + span(' ........... (', dim)
+        + span(f'{added:,}+', green) + span(', ', text)
+        + span(f'{removed:,}-', red) + span(')', text),
     ]
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="96" viewBox="0 0 620 96" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
-        '<desc>Contributed counts repositories with commits attributed to this account. '
+        '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
         f'<rect width="620" height="96" rx="8" fill="{bg}"/>',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
