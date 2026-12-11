@@ -6,18 +6,18 @@
 <text x="268" y="78" font-size="8.8" fill="#0a3069">I like computers, electronics, hardware, Linux and Minecraft.</text>
 <text x="268" y="108" font-size="8.8" fill="#0a3069">Sometimes I make websites and themes for apps.</text>
 <text x="268" y="138" font-size="8.8" fill="#0a3069">(Future mechanical engineer.)</text>
-<g transform="translate(0 232)">
+<g transform="translate(0 232)" font-size="13">
 <text x="10" y="22" fill="#24292f">- Contact</text>
-<path d="M108 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
+<path d="M91 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
 <text x="10" y="43"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Reddit:</tspan><tspan fill="#57606a"> .................................... </tspan><tspan fill="#0a3069">@osirisnasbre</tspan></text>
 <text x="10" y="62"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Instagram:</tspan><tspan fill="#57606a"> ................................. </tspan><tspan fill="#0a3069">@osirisnasbre</tspan></text>
 <text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">X:</tspan><tspan fill="#57606a"> ......................................... </tspan><tspan fill="#0a3069">@osirisnasbre</tspan></text>
 <text x="10" y="100"><tspan fill="#57606a">. </tspan><tspan fill="#953800">LinkedIn:</tspan><tspan fill="#57606a"> .................................. </tspan><tspan fill="#0a3069">@osirisnasbre</tspan></text>
 <text x="10" y="119"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Discord:</tspan><tspan fill="#57606a"> ................................... </tspan><tspan fill="#0a3069">@osirisnasbre</tspan></text>
 </g>
-<g transform="translate(0 374)">
+<g transform="translate(0 374)" font-size="13">
 <text x="10" y="22" fill="#24292f">- GitHub Stats</text>
-<path d="M157 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
+<path d="M129 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
 <text x="10" y="43"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Repos:</tspan><tspan fill="#57606a"> ........................ </tspan><tspan fill="#0a3069">8</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Stars:</tspan><tspan fill="#57606a"> ............. </tspan><tspan fill="#0a3069">7</tspan></text>
 <text x="10" y="62"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Commits:</tspan><tspan fill="#57606a"> .................... </tspan><tspan fill="#0a3069">105</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Followers:</tspan><tspan fill="#57606a"> ......... </tspan><tspan fill="#0a3069">2</tspan></text>
 <text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">PRs merged:</tspan><tspan fill="#57606a"> ....... </tspan><tspan fill="#0a3069">0</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Contributions:</tspan><tspan fill="#57606a"> ... </tspan><tspan fill="#0a3069">115</tspan><tspan fill="#0a3069"> (114 in 2026)</tspan></text>

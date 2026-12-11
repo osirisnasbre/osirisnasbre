@@ -148,20 +148,20 @@ for theme, bg, text, label, value, dim, green, red in [
         f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
         *(f'<text x="268" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
           for y, line in zip((78, 108, 138), ('I like computers, electronics, hardware, Linux and Minecraft.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
-        '<g transform="translate(0 232)">',
+        '<g transform="translate(0 232)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
-        f'<path d="M108 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
+        f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{43 + index * 19}">{dot}'
           f'{span(name + ":", label)}'
           f'{span(" " + "." * (55 - len(name) - len(handle)) + " ", dim)}'
           f'{span(handle, value)}</text>'
           for index, (name, handle) in enumerate(contacts)),
         '</g>',
-        '<g transform="translate(0 374)">',
+        '<g transform="translate(0 374)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
-        f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
+        f'<path d="M129 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81, 100), rows)),
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v9-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v10-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
