@@ -47,6 +47,10 @@
 ![Tailwind CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)
 ![Qt / QML](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)
 
+### CMS
+
+![WordPress](https://img.shields.io/static/v1?label=&style=for-the-badge&message=WordPress&color=21759B&logo=wordpress&logoColor=white)
+
 ### Databases
 
 ![PostgreSQL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PostgreSQL&color=4169E1&logo=postgresql&logoColor=white)
@@ -60,6 +64,7 @@
 ![Visual Studio](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Visual+Studio&color=5C2D91&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxuczA6dGl0bGU%2BVmlzdWFsIFN0dWRpbzwvbnMwOnRpdGxlPjxuczA6cGF0aCBkPSJNMTcuNTgzLjA2M2ExLjUgMS41IDAgMDAtMS4wMzIuMzkyIDEuNSAxLjUgMCAwMC0uMDAxIDBBLjg4Ljg4IDAgMDAxNi41LjVMOC41MjggOS4zMTYgMy44NzUgNS41bC0uNDA3LS4zNWExIDEgMCAwMC0xLjAyNC0uMTU0IDEgMSAwIDAwLS4wMTIuMDA1bC0xLjgxNy43NWExIDEgMCAwMC0uMDc3LjAzNiAxIDEgMCAwMC0uMDQ3LjAyOCAxIDEgMCAwMC0uMDM4LjAyMiAxIDEgMCAwMC0uMDQ4LjAzNCAxIDEgMCAwMC0uMDMuMDI0IDEgMSAwIDAwLS4wNDQuMDM2IDEgMSAwIDAwLS4wMzYuMDMzIDEgMSAwIDAwLS4wMzIuMDM1IDEgMSAwIDAwLS4wMzMuMDM4IDEgMSAwIDAwLS4wMzUuMDQ0IDEgMSAwIDAwLS4wMjQuMDM0IDEgMSAwIDAwLS4wMzIuMDUgMSAxIDAgMDAtLjAyLjAzNSAxIDEgMCAwMC0uMDI0LjA1IDEgMSAwIDAwLS4wMi4wNDUgMSAxIDAgMDAtLjAxNi4wNDQgMSAxIDAgMDAtLjAxNi4wNDcgMSAxIDAgMDAtLjAxNS4wNTUgMSAxIDAgMDAtLjAxLjA0IDEgMSAwIDAwLS4wMDguMDU0IDEgMSAwIDAwLS4wMDYuMDVBMSAxIDAgMDAwIDYuNjY4djEwLjY2NmExIDEgMCAwMC42MTUuOTE3bDEuODE3Ljc2NGExIDEgMCAwMDEuMDM1LS4xNjRsLjQwOC0uMzUgNC42NTMtMy44MTUgNy45NzMgOC44MTVhMS41IDEuNSAwIDAwLjA3Mi4wNjUgMS41IDEuNSAwIDAwLjA1Ny4wNSAxLjUgMS41IDAgMDAuMDU4LjA0MiAxLjUgMS41IDAgMDAuMDYzLjA0NCAxLjUgMS41IDAgMDAuMDY1LjAzOCAxLjUgMS41IDAgMDAuMDY1LjAzNiAxLjUgMS41IDAgMDAuMDY4LjAzMSAxLjUgMS41IDAgMDAuMDcuMDMgMS41IDEuNSAwIDAwLjA3My4wMjUgMS41IDEuNSAwIDAwLjA2Ni4wMiAxLjUgMS41IDAgMDAuMDguMDIgMS41IDEuNSAwIDAwLjA2OC4wMTQgMS41IDEuNSAwIDAwLjA3NS4wMSAxLjUgMS41IDAgMDAuMDc1LjAwOCAxLjUgMS41IDAgMDAuMDczLjAwMyAxLjUgMS41IDAgMDAuMDc3IDAgMS41IDEuNSAwIDAwLjA3OC0uMDA1IDEuNSAxLjUgMCAwMC4wNjctLjAwNyAxLjUgMS41IDAgMDAuMDg3LS4wMTUgMS41IDEuNSAwIDAwLjA2LS4wMTIgMS41IDEuNSAwIDAwLjA4LS4wMjIgMS41IDEuNSAwIDAwLjA2OC0uMDIgMS41IDEuNSAwIDAwLjA3LS4wMjggMS41IDEuNSAwIDAwLjA5LS4wMzdsNC45NDQtMi4zNzdhMS41IDEuNSAwIDAwLjQ3Ni0uMzYyIDEuNSAxLjUgMCAwMC4wOS0uMTEyIDEuNSAxLjUgMCAwMC4wMDQtLjAwNyAxLjUgMS41IDAgMDAuMDgtLjEyNSAxLjUgMS41IDAgMDAuMDYyLS4xMiAxLjUgMS41IDAgMDAuMDA5LS4wMTcgMS41IDEuNSAwIDAwLjA0LS4xMDggMS41IDEuNSAwIDAwLjAxNS0uMDM3IDEuNSAxLjUgMCAwMC4wMy0uMTA3IDEuNSAxLjUgMCAwMC4wMDktLjAzNyAxLjUgMS41IDAgMDAuMDE3LS4xIDEuNSAxLjUgMCAwMC4wMDgtLjA1IDEuNSAxLjUgMCAwMC4wMDYtLjA5IDEuNSAxLjUgMCAwMC4wMDQtLjA4VjMuOTQyYTEuNSAxLjUgMCAwMDAtLjAwMyAxLjUgMS41IDAgMDAwLS4wMzIgMS41IDEuNSAwIDAwLS4wMS0uMTUgMS41IDEuNSAwIDAwLS44NC0xLjE3TDE4LjIwNi4yMWExLjUgMS41IDAgMDAtLjYyMi0uMTQ2ek0xOCA2LjkydjEwLjE2M2wtNi4xOTgtNS4wOHpNMyA4LjU3NGwzLjA5OSAzLjQyNy0zLjEgMy40MjZ6IiBmaWxsPSIjZmZmIiAvPjwvbnMwOnN2Zz4%3D&logoColor=white)
 ![Git](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Git&color=C53E29&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GitHub+Actions&color=1B5F9E&logo=githubactions&logoColor=white)
+![npm](https://img.shields.io/static/v1?label=&style=for-the-badge&message=npm&color=B82D31&logo=npm&logoColor=white)
 ![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
 
 ### Cloud & Infrastructure
@@ -70,6 +75,11 @@
 ![Cloudflare Tunnel](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Cloudflare+Tunnel&color=C65B09&logo=cloudflare&logoColor=white)
 ![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
 [![Crafty Controller](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)
+
+### Design
+
+![Figma](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Figma&color=242424&logo=figma&logoColor=white)
+![Inkscape](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Inkscape&color=333333&logo=inkscape&logoColor=white)
 
 ### Operating Systems
 
