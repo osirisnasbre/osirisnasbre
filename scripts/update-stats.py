@@ -120,9 +120,8 @@ def language_chart(repositories):
             svg.append(f'<path d="M 300 150 L {coordinates(point(start))} A 91 91 0 {large} 1 {coordinates(point(end))} Z" fill="{color}"/>')
             middle = (start + end) / 2
         edge = point(middle)
-        elbow = point(middle, 101)
         side = 1 if (middle - rotation) % 1 < .5 else -1
-        labels[side].append((edge, elbow, name, size))
+        labels[side].append((edge, name, size))
 
     if rows:
         svg.extend([
@@ -131,17 +130,14 @@ def language_chart(repositories):
             '<text class="secondary" x="300" y="172" text-anchor="middle" font-size="13">Languages</text>',
         ])
     for side, entries in labels.items():
-        entries.sort(key=lambda entry: entry[1][1])
+        entries.sort(key=lambda entry: entry[0][1])
         anchor = 'start' if side == 1 else 'end'
-        for index, (edge, elbow, name, size) in enumerate(entries):
+        for index, (edge, name, size) in enumerate(entries):
             y = 150 + (index - (len(entries) - 1) / 2) * 70
             end_x = 300 + side * 129
             text_x = end_x + side * 9
             bend_x = end_x - side * 14
-            guide = (
-                f'M {coordinates(edge)} Q {coordinates(elbow)} {bend_x - side * 12} {(elbow[1] + y) / 2:.2f} '
-                f'Q {bend_x} {y:.2f} {end_x} {y:.2f}'
-            )
+            guide = f'M {coordinates(edge)} L {bend_x} {y:.2f} H {end_x}'
             svg.extend([
                 f'<path class="guide-outline" d="{guide}" fill="none" stroke-width="3"/>',
                 f'<path d="{guide}" fill="none" stroke="#fff" stroke-width="1.5"/>',
