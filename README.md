@@ -90,4 +90,4 @@
 
 Share of code by bytes detected by GitHub. “Other” groups languages outside the top 10.
 
-<img src="./assets/top-languages.svg" width="100%" alt="Donut chart showing the ten most used languages and their percentages">
+<img src="./assets/top-languages.svg" width="49%" alt="Donut chart showing the ten most used languages and their percentages">
