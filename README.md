@@ -1,16 +1,14 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v4-dark.svg">
-  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="./profile-card-v4-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v5-dark.svg">
+  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="./profile-card-v5-light.svg" width="100%">
 </picture>
 
 
-<p>
-  <samp>
-    I like computers, electronics, hardware, Linux and Minecraft.<br>
-    Sometimes I make websites and themes for apps.<br>
-    (Future mechanical engineer.)
-  </samp>
-</p>
+### My Repository
+
+<a href="https://nasbre.com.br/osiris">
+  <img src="./nasbre-gray.png" alt="NASBRE" width="140">
+</a>
 
 ### Connect with me
 

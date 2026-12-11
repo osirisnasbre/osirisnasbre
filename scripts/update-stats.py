@@ -121,6 +121,8 @@ for theme, bg, text, label, value, dim, green, red in [
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
         f'<rect width="620" height="478" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
+        *(f'<text x="268" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
+          for y, line in zip((78, 108, 138), ('I like computers, electronics, hardware, Linux and Minecraft.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
         '<g transform="translate(0 232)">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M108 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
@@ -137,4 +139,4 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v4-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v5-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
