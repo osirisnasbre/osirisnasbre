@@ -175,11 +175,16 @@ for theme, bg, text, label, value, dim, green, red in [
     left_width = 33
     right_width = line_width - len('.  | ') - left_width
     changes = f' ({added:,}+, {removed:,}-)'
-    contributed_suffix = f' {{contributed: {contributed:,}}}'
+    repo_metric = metric('Repos:', len(owned), left_width)
+    if contributed > 0:
+        contributed_suffix = f' {{contributed: {contributed:,}}}'
+        repo_metric = (
+            metric('Repos:', len(owned), left_width - len(contributed_suffix))
+            + span(' {', dim) + span('contributed:', label)
+            + span(f' {contributed:,}', value) + span('}', dim)
+        )
     rows = [
-        dot + metric('Repos:', len(owned), left_width - len(contributed_suffix))
-        + span(' {', dim) + span('contributed:', label)
-        + span(f' {contributed:,}', value) + span('}', dim)
+        dot + repo_metric
         + divider + metric('Stars:', stars, right_width),
         dot + metric('Commits:', commits, left_width)
         + divider + metric('Followers:', followers, right_width),
