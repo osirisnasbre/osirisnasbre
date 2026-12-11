@@ -56,8 +56,8 @@ def language_chart(repositories):
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
-    colors = ['#8c83cc', '#d49668', '#d5ba72', '#689bd4', '#c688a6', '#68a9a1',
-              '#9aaf78', '#cd8783', '#75acbe', '#b789b9', '#8e9aa8']
+    colors = ['#8962d0', '#e57953', '#e4b52e', '#4e9edb', '#cf6f9a', '#36ae9b',
+              '#83ac50', '#bd6b63', '#73b8c7', '#bf8cda', '#8793a2']
 
     def point(turn):
         angle = (turn - .25) * tau
@@ -115,8 +115,8 @@ def language_chart(repositories):
     if rows:
         svg.extend([
             '<circle class="surface" cx="165" cy="176" r="73"/>',
-            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">{len(repositories)}</text>',
-            '<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Repositories</text>',
+            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">Top 10</text>',
+            '<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Languages</text>',
         ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
