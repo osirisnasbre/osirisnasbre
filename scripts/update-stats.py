@@ -52,12 +52,11 @@ def language_chart(repositories):
             counts.update(json.load(response))
 
     total = sum(counts.values())
-    rows = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:10]
+    rows = sorted(counts.items(), key=lambda item: (-item[1], item[0]))[:5]
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
-    colors = ['#8962d0', '#e57953', '#e4b52e', '#4e9edb', '#cf6f9a', '#36ae9b',
-              '#83ac50', '#bd6b63', '#73b8c7', '#bf8cda', '#8793a2']
+    colors = ['#8962d0', '#e57953', '#e4b52e', '#4e9edb', '#cf6f9a']
 
     def point(turn):
         angle = (turn - .25) * tau
@@ -86,17 +85,18 @@ def language_chart(repositories):
     ]
     if rows:
         svg.extend([
-            '<path class="border" d="M315 27V325 M343 52H708"/>',
+            '<path class="border" d="M315 47V305 M343 86H708"/>',
             '<g class="secondary" font-size="12" font-weight="600">',
-            '<text x="343" y="38">Language</text>',
-            '<text x="708" y="38" text-anchor="end">Share</text>',
+            '<text x="343" y="71">Language</text>',
+            '<text x="708" y="71" text-anchor="end">Share</text>',
             '</g>',
         ])
     else:
         svg.append('<text class="primary" x="372" y="176" text-anchor="middle">No detected languages</text>')
 
     offset = 0
-    for index, ((name, size), color) in enumerate(zip(rows, colors)):
+    for index, (name, size) in enumerate(rows):
+        color = '#8793a2' if name == 'Other' else colors[index]
         start = offset / total
         offset += size
         end = offset / total
@@ -105,7 +105,7 @@ def language_chart(repositories):
         else:
             large = int(size * 2 > total)
             svg.append(f'<path d="M 165 176 L {point(start)} A 108 108 0 {large} 1 {point(end)} Z" fill="{color}"/>')
-        y = 74 + index * 24
+        y = 112 + index * 33
         text_class = 'secondary' if name == 'Other' else 'primary'
         svg.extend([
             f'<circle cx="350" cy="{y - 5}" r="5" fill="{color}"/>',
@@ -115,7 +115,7 @@ def language_chart(repositories):
     if rows:
         svg.extend([
             '<circle class="surface" cx="165" cy="176" r="73"/>',
-            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">Top 10</text>',
+            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">Top 5</text>',
             '<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Languages</text>',
         ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
