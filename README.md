@@ -47,10 +47,6 @@
 ![Tailwind CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)
 ![Qt / QML](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)
 
-### CMS
-
-![WordPress](https://img.shields.io/static/v1?label=&style=for-the-badge&message=WordPress&color=21759B&logo=wordpress&logoColor=white)
-
 ### Databases
 
 ![PostgreSQL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PostgreSQL&color=4169E1&logo=postgresql&logoColor=white)
