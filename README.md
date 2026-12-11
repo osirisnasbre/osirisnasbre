@@ -59,6 +59,7 @@
 ### Development & Infrastructure
 
 ![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)
+[![Crafty Controller](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)
 ![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
 ![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Visual+Studio+Code&color=0078B8&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxuczA6dGl0bGU%2BVmlzdWFsIFN0dWRpbyBDb2RlPC9uczA6dGl0bGU%2BPG5zMDpwYXRoIGQ9Ik0yMy4xNSAyLjU4N0wxOC4yMS4yMWExLjQ5NCAxLjQ5NCAwIDAgMC0xLjcwNS4yOWwtOS40NiA4LjYzLTQuMTItMy4xMjhhLjk5OS45OTkgMCAwIDAtMS4yNzYuMDU3TC4zMjcgNy4yNjFBMSAxIDAgMCAwIC4zMjYgOC43NEwzLjg5OSAxMiAuMzI2IDE1LjI2YTEgMSAwIDAgMCAuMDAxIDEuNDc5TDEuNjUgMTcuOTRhLjk5OS45OTkgMCAwIDAgMS4yNzYuMDU3bDQuMTItMy4xMjggOS40NiA4LjYzYTEuNDkyIDEuNDkyIDAgMCAwIDEuNzA0LjI5bDQuOTQyLTIuMzc3QTEuNSAxLjUgMCAwIDAgMjQgMjAuMDZWMy45MzlhMS41IDEuNSAwIDAgMC0uODUtMS4zNTJ6bS01LjE0NiAxNC44NjFMMTAuODI2IDEybDcuMTc4LTUuNDQ4djEwLjg5NnoiIGZpbGw9IiNmZmYiIC8%2BPC9uczA6c3ZnPg%3D%3D&logoColor=white)
