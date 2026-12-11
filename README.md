@@ -48,6 +48,7 @@
 
 ![HTML5](https://img.shields.io/static/v1?label=&style=for-the-badge&message=HTML5&color=C64122&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CSS&color=663399&logo=css&logoColor=white)
+![Bootstrap](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Bootstrap&color=7952B3&logo=bootstrap&logoColor=white)
 
 ### Databases
 
