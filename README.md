@@ -59,6 +59,7 @@
 
 ### Development & Infrastructure
 
+![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)
 [![Crafty Controller](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)
 ![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
 ![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
