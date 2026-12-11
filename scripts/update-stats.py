@@ -92,20 +92,10 @@ def language_chart(repositories):
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
 
-viewer = graphql("""
-{
-  viewer {
-    id
-    login
-    followers { totalCount }
-    repositoriesContributedTo(first:1, includeUserRepositories:true) { totalCount }
-  }
-}
-""")['viewer']
+viewer = graphql('{ viewer { id login followers { totalCount } } }')['viewer']
 if viewer['login'] != ACCOUNT:
     raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
 followers = viewer['followers']['totalCount']
-contributed = viewer['repositoriesContributedTo']['totalCount']
 repositories = list(pages("""
 query($cursor:String) {
   viewer {
@@ -175,11 +165,8 @@ for theme, bg, text, label, value, dim, green, red in [
     left_width = 33
     right_width = line_width - len('.  | ') - left_width
     changes = f' ({added:,}+, {removed:,}-)'
-    contributed_suffix = f' {{contributed: {contributed:,}}}'
     rows = [
-        dot + metric('Repos:', len(owned), left_width - len(contributed_suffix))
-        + span(' {', dim) + span('contributed:', label)
-        + span(f' {contributed:,}', value) + span('}', dim)
+        dot + metric('Repos:', len(owned), left_width)
         + divider + metric('Stars:', stars, right_width),
         dot + metric('Commits:', commits, left_width)
         + divider + metric('Followers:', followers, right_width),
