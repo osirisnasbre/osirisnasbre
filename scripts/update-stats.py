@@ -137,7 +137,7 @@ def language_chart(repositories):
             end_x = 300 + side * 129
             text_x = end_x + side * 9
             bend_x = end_x - side * 14
-            guide = f'M {coordinates(edge)} L {bend_x} {y:.2f} H {end_x}'
+            guide = f'M {coordinates(edge)} H {bend_x} V {y:.2f} H {end_x}'
             svg.extend([
                 f'<path class="guide-outline" d="{guide}" fill="none" stroke-width="3"/>',
                 f'<path d="{guide}" fill="none" stroke="#fff" stroke-width="1.5"/>',
