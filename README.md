@@ -48,6 +48,7 @@
 ![React](https://img.shields.io/static/v1?label=&style=for-the-badge&message=React&color=20232A&logo=react&logoColor=61DAFB)
 ![Next.js](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Next.js&color=000000&logo=nextdotjs&logoColor=white)
 ![Tailwind CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)
+![Framer Motion](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Framer+Motion&color=5633C9&logo=framer&logoColor=white)
 ![Qt / QML](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)
 
 ### Databases
@@ -65,6 +66,7 @@
 ![GitHub Actions](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GitHub+Actions&color=1B5F9E&logo=githubactions&logoColor=white)
 ![npm](https://img.shields.io/static/v1?label=&style=for-the-badge&message=npm&color=B82D31&logo=npm&logoColor=white)
 ![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
+![Clang](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Clang&color=294C63&logo=llvm&logoColor=white)
 
 ### Cloud & Infrastructure
 
@@ -79,6 +81,13 @@
 
 ![Figma](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Figma&color=242424&logo=figma&logoColor=white)
 ![Inkscape](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Inkscape&color=333333&logo=inkscape&logoColor=white)
+
+### Mobile Development
+
+![ADB](https://img.shields.io/static/v1?label=&style=for-the-badge&message=ADB&color=216A46&logo=android&logoColor=white)
+![Android SDK](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android+SDK&color=216A46&logo=android&logoColor=white)
+![Xposed](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Xposed&color=424E64)
+![MobileSubstrate](https://img.shields.io/static/v1?label=&style=for-the-badge&message=MobileSubstrate&color=303030)
 
 ### Operating Systems
 
