@@ -87,7 +87,7 @@ for repo in repositories:
           object(oid:$tip) {
             ... on Commit {
               history(first:100, after:$cursor, author:{id:$author}) {
-                nodes { oid additions deletions author { name } }
+                nodes { oid additions deletions messageHeadline }
                 pageInfo { hasNextPage endCursor }
               }
             }
@@ -97,7 +97,7 @@ for repo in repositories:
     }
     """, lambda data: data['node']['object']['history'],
         repo=repo['id'], tip=branch['target']['oid'], author=viewer['id']):
-        if commit['oid'] in seen or commit['author']['name'] == 'Limitless Stats':
+        if commit['oid'] in seen or commit['messageHeadline'] == 'Refresh GitHub profile stats':
             continue
         seen.add(commit['oid'])
         commits += 1
