@@ -71,16 +71,16 @@ def language_chart(repositories):
     ]
     rotation = max(rotations, default=(0, 0))[1]
 
-    def point(turn, radius=103):
+    def point(turn, radius=91):
         angle = (turn - rotation - .25) * tau
-        return 372 + radius * cos(angle), 176 + radius * sin(angle)
+        return 300 + radius * cos(angle), 150 + radius * sin(angle)
 
     def coordinates(point):
         return f'{point[0]:.5f} {point[1]:.5f}'
 
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 352" width="744" height="352" role="img" aria-labelledby="title description">',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="title description">',
         '<title id="title">Most used languages</title>',
         f'<desc id="description">Share of detected bytes across {len(repositories)} repositories. {escape(description or "No detected languages")}.</desc>',
         """<style>
@@ -98,12 +98,12 @@ def language_chart(repositories):
             .secondary { fill: #59636e; }
           }
         </style>""",
-        '<rect class="surface" x="0.5" y="0.5" width="743" height="351" rx="15"/>',
-        '<rect class="border" x="0.5" y="0.5" width="743" height="351" rx="15"/>',
+        '<rect class="surface" x="0.5" y="0.5" width="599" height="299" rx="15"/>',
+        '<rect class="border" x="0.5" y="0.5" width="599" height="299" rx="15"/>',
         '<g font-family="system-ui, Segoe UI, sans-serif">',
     ]
     if not rows:
-        svg.append('<text class="primary" x="372" y="176" text-anchor="middle">No detected languages</text>')
+        svg.append('<text class="primary" x="300" y="150" text-anchor="middle">No detected languages</text>')
 
     offset = 0
     labels = {-1: [], 1: []}
@@ -113,38 +113,41 @@ def language_chart(repositories):
         offset += size
         end = offset / total
         if size == total:
-            svg.append(f'<circle cx="372" cy="176" r="103" fill="{color}"/>')
+            svg.append(f'<circle cx="300" cy="150" r="91" fill="{color}"/>')
             middle = .25
         else:
             large = int(size * 2 > total)
-            svg.append(f'<path d="M 372 176 L {coordinates(point(start))} A 103 103 0 {large} 1 {coordinates(point(end))} Z" fill="{color}"/>')
+            svg.append(f'<path d="M 300 150 L {coordinates(point(start))} A 91 91 0 {large} 1 {coordinates(point(end))} Z" fill="{color}"/>')
             middle = (start + end) / 2
         edge = point(middle)
-        elbow = point(middle, 117)
+        elbow = point(middle, 101)
         side = 1 if (middle - rotation) % 1 < .5 else -1
         labels[side].append((edge, elbow, name, size))
 
     if rows:
         svg.extend([
-            '<circle class="surface" cx="372" cy="176" r="69"/>',
-            '<text class="primary" x="372" y="177" text-anchor="middle" font-size="29" font-weight="650">Top 5</text>',
-            '<text class="secondary" x="372" y="198" text-anchor="middle" font-size="13">Languages</text>',
+            '<circle class="surface" cx="300" cy="150" r="60"/>',
+            '<text class="primary" x="300" y="151" text-anchor="middle" font-size="29" font-weight="650">Top 5</text>',
+            '<text class="secondary" x="300" y="172" text-anchor="middle" font-size="13">Languages</text>',
         ])
     for side, entries in labels.items():
         entries.sort(key=lambda entry: entry[1][1])
         anchor = 'start' if side == 1 else 'end'
         for index, (edge, elbow, name, size) in enumerate(entries):
-            y = 176 + (index - (len(entries) - 1) / 2) * 82
-            knee_x = 372 + side * 137
-            end_x = 372 + side * 161
+            y = 150 + (index - (len(entries) - 1) / 2) * 70
+            end_x = 300 + side * 129
             text_x = end_x + side * 9
-            points = f'{coordinates(edge)} {coordinates(elbow)} {knee_x} {y:.2f} {end_x} {y:.2f}'
+            bend_x = end_x - side * 14
+            guide = (
+                f'M {coordinates(edge)} Q {coordinates(elbow)} {bend_x - side * 12} {(elbow[1] + y) / 2:.2f} '
+                f'Q {bend_x} {y:.2f} {end_x} {y:.2f}'
+            )
             svg.extend([
-                f'<polyline class="guide-outline" points="{points}" fill="none" stroke-width="3" stroke-linejoin="round"/>',
-                f'<polyline points="{points}" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>',
-                f'<path class="arrow" d="M {end_x} {y:.2f} l {-7 * side} -4 v 8 Z" stroke-width="0.8"/>',
-                f'<text class="primary" x="{text_x}" y="{y - 3:.2f}" text-anchor="{anchor}" font-size="16" font-weight="600">{escape(name)}</text>',
-                f'<text class="secondary" x="{text_x}" y="{y + 14:.2f}" text-anchor="{anchor}" font-family="ui-monospace, monospace" font-size="14">{size / total:.2%}</text>',
+                f'<path class="guide-outline" d="{guide}" fill="none" stroke-width="3"/>',
+                f'<path d="{guide}" fill="none" stroke="#fff" stroke-width="1.5"/>',
+                f'<path class="arrow" d="M {end_x} {y:.2f} l {-6 * side} -3.5 v 7 Z" stroke-width="0.8"/>',
+                f'<text class="primary" x="{text_x}" y="{y - 3:.2f}" text-anchor="{anchor}" font-size="19" font-weight="600">{escape(name)}</text>',
+                f'<text class="secondary" x="{text_x}" y="{y + 14:.2f}" text-anchor="{anchor}" font-family="ui-monospace, monospace" font-size="17">{size / total:.2%}</text>',
             ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
