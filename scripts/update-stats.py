@@ -86,7 +86,7 @@ contacts = [
     ('Reddit', '@osirisnasbre'),
     ('Instagram', '@osirisnasbre'),
     ('X', '@osirisnasbre'),
-    ('LinkedIn', 'osirisnasbre'),
+    ('LinkedIn', '@osirisnasbre'),
     ('Discord', '@osirisnasbre'),
 ]
 for theme, bg, text, label, value, dim, green, red in [
@@ -139,4 +139,4 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v5-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v6-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
