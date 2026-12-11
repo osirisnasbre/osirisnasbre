@@ -82,7 +82,7 @@
 ![Figma](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Figma&color=242424&logo=figma&logoColor=white)
 ![Inkscape](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Inkscape&color=333333&logo=inkscape&logoColor=white)
 
-### Mobile Development
+### Mobile
 
 ![ADB](https://img.shields.io/static/v1?label=&style=for-the-badge&message=ADB&color=216A46&logo=android&logoColor=white)
 ![Android SDK](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android+SDK&color=216A46&logo=android&logoColor=white)
