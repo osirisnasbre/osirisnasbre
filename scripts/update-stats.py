@@ -1,45 +1,88 @@
 from html import escape
 import json
+import os
 from pathlib import Path
-import subprocess
 from urllib.request import Request, urlopen
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
 
 
-def github(path):
-    request = Request('https://api.github.com' + path, headers={'Accept': 'application/vnd.github+json'})
-    with urlopen(request, timeout=20) as response:
-        return json.load(response)
+def graphql(query, **variables):
+    request = Request(
+        'https://api.github.com/graphql',
+        data=json.dumps({'query': query, 'variables': variables}).encode(),
+        headers={
+            'Authorization': 'Bearer ' + os.environ['GH_TOKEN'],
+            'Content-Type': 'application/json',
+        },
+    )
+    with urlopen(request, timeout=45) as response:
+        payload = json.load(response)
+    if payload.get('errors'):
+        raise RuntimeError('GitHub GraphQL failed: ' + payload['errors'][0]['message'])
+    return payload['data']
 
 
-profile = github(f'/users/{ACCOUNT}')
-stars = 0
-for page in range(1, (profile['public_repos'] + 99) // 100 + 1):
-    stars += sum(repo['stargazers_count'] for repo in github(f'/users/{ACCOUNT}/repos?per_page=100&page={page}'))
+def pages(query, select, **variables):
+    cursor = None
+    while True:
+        connection = select(graphql(query, cursor=cursor, **variables))
+        yield from connection['nodes']
+        info = connection['pageInfo']
+        if not info['hasNextPage']:
+            return
+        cursor = info['endCursor']
 
-history = subprocess.check_output(
-    ['git', 'log', '--no-merges', f'--author={ACCOUNT} <', '--format=format:commit', '--numstat', '--', '.',
-     ':(exclude)github-stats*.svg'],
-    cwd=ROOT, text=True,
-)
-commits = added = removed = 0
-for line in history.splitlines():
-    if line == 'commit':
-        commits += 1
-        continue
-    fields = line.split('\t', 2)
-    if len(fields) == 3 and fields[0].isdigit() and fields[1].isdigit():
-        added += int(fields[0])
-        removed += int(fields[1])
 
-contributed = {
-    event['repo']['name']
-    for event in github(f'/users/{ACCOUNT}/events/public?per_page=100')
-    if event['type'] in {'PushEvent', 'PullRequestEvent'}
-    and not event['repo']['name'].lower().startswith(ACCOUNT + '/')
+viewer = graphql('{ viewer { id login followers { totalCount } } }')['viewer']
+if viewer['login'] != ACCOUNT:
+    raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
+followers = viewer['followers']['totalCount']
+repositories = list(pages("""
+query($cursor:String) {
+  viewer {
+    repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
+      nodes { id nameWithOwner stargazerCount owner { login } defaultBranchRef { target { oid } } }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
 }
+""", lambda data: data['viewer']['repositories']))
+owned = [repo for repo in repositories if repo['owner']['login'] == ACCOUNT]
+stars = sum(repo['stargazerCount'] for repo in owned)
+commits = added = removed = contributed = 0
+seen = set()
+for repo in repositories:
+    branch = repo['defaultBranchRef']
+    if branch is None:
+        continue
+    has_commits = False
+    for commit in pages("""
+    query($repo:ID!, $tip:GitObjectID!, $author:ID!, $cursor:String) {
+      node(id:$repo) {
+        ... on Repository {
+          object(oid:$tip) {
+            ... on Commit {
+              history(first:100, after:$cursor, author:{id:$author}) {
+                nodes { oid additions deletions author { name } }
+                pageInfo { hasNextPage endCursor }
+              }
+            }
+          }
+        }
+      }
+    }
+    """, lambda data: data['node']['object']['history'],
+        repo=repo['id'], tip=branch['target']['oid'], author=viewer['id']):
+        has_commits = True
+        if commit['oid'] in seen or commit['author']['name'] == 'Limitless Stats':
+            continue
+        seen.add(commit['oid'])
+        commits += 1
+        added += commit['additions']
+        removed += commit['deletions']
+    contributed += has_commits
 
 for theme, bg, text, label, value, dim, green, red in [
     ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
@@ -56,11 +99,11 @@ for theme, bg, text, label, value, dim, green, red in [
     dot = span('. ', dim)
     divider = span(' | ', text)
     rows = [
-        dot + metric('Repos:', profile['public_repos'], 14)
-        + span(' {', text) + metric('Contributed:', len(contributed), 16) + span('}', text)
+        dot + metric('Repos:', len(owned), 14)
+        + span(' {', text) + metric('Contributed:', contributed, 16) + span('}', text)
         + divider + metric('Stars:', stars, 22),
         dot + metric('Commits:', commits, 33)
-        + divider + metric('Followers:', profile['followers'], 22),
+        + divider + metric('Followers:', followers, 22),
         dot + metric('Lines of Code on GitHub:', added - removed, 33)
         + span(' ( ', text) + span(f'{added:,}++', green) + span(', ', text)
         + span(f'{removed:,}--', red) + span(' )', text),
@@ -69,8 +112,8 @@ for theme, bg, text, label, value, dim, green, red in [
         '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="96" viewBox="0 0 620 96" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
-        '<desc>Contributed counts other repositories in the latest public push and pull request events. '
-        'Commits and line changes cover the profile repository.</desc>',
+        '<desc>Contributed counts repositories with commits attributed to this account. '
+        'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
         f'<rect width="620" height="96" rx="8" fill="{bg}"/>',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
