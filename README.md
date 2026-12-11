@@ -33,6 +33,7 @@
 ![Bash](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Bash&color=303846&logo=gnubash&logoColor=white)
 ![C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C&color=A8B9CC&logo=c&logoColor=252A34)
 ![C++](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C%2B%2B&color=00599C&logo=cplusplus&logoColor=white)
+![GLSL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GLSL&color=326E93&logo=opengl&logoColor=white)
 ![Objective-C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Objective-C&color=484C54)
 ![PHP](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PHP&color=555C8D&logo=php&logoColor=white)
 
@@ -60,6 +61,7 @@
 ![Git](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Git&color=C53E29&logo=git&logoColor=white)
 ![GitHub Actions](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GitHub+Actions&color=1B5F9E&logo=githubactions&logoColor=white)
 ![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)
+![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
 ![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
 
 ### Code Editors
@@ -74,11 +76,6 @@
 ### Design
 
 ![Figma](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Figma&color=242424&logo=figma&logoColor=white)
-
-### Minecraft & Server Tools
-
-- [Crafty Controller](https://gitlab.com/crafty-controller/crafty-4) — Python
-- [Minecraft](https://devblogs.microsoft.com/appcenter/guest-blog-playing-in-the-sandbox-how-we-created-minecrafts-multi-platform-design/) — Java (Java Edition), C++ (Bedrock Edition)
 
 ### Operating Systems
 
