@@ -56,38 +56,67 @@ def language_chart(repositories):
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
-    colors = ['#a78bfa', '#fb923c', '#facc15', '#60a5fa', '#f472b6', '#2dd4bf',
-              '#a3e635', '#f87171', '#38bdf8', '#e879f9', '#94a3b8']
+    colors = ['#8c83cc', '#d49668', '#d5ba72', '#689bd4', '#c688a6', '#68a9a1',
+              '#9aaf78', '#cd8783', '#75acbe', '#b789b9', '#8e9aa8']
 
     def point(turn):
         angle = (turn - .25) * tau
-        return f'{173 + 119*cos(angle):.5f} {180 + 119*sin(angle):.5f}'
+        return f'{165 + 108*cos(angle):.5f} {176 + 108*sin(angle):.5f}'
 
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 360" width="744" height="360" role="img" aria-labelledby="title description">',
-        '<title id="title">Top 10 languages</title>',
+        '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 352" width="744" height="352" role="img" aria-labelledby="title description">',
+        '<title id="title">Most used languages</title>',
         f'<desc id="description">Share of detected bytes across {len(repositories)} repositories. {escape(description or "No detected languages")}.</desc>',
-        '<rect width="744" height="360" rx="16" fill="#161b22"/>',
-        '<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" fill="#e6edf3">',
+        """<style>
+          .surface { fill: #151b23; }
+          .border { fill: none; stroke: #303844; }
+          .primary { fill: #edf2f7; }
+          .secondary { fill: #a8b4c4; }
+          @media (prefers-color-scheme: light) {
+            .surface { fill: #f6f8fa; }
+            .border { stroke: #d0d7de; }
+            .primary { fill: #1f2328; }
+            .secondary { fill: #59636e; }
+          }
+        </style>""",
+        '<rect class="surface" x="0.5" y="0.5" width="743" height="351" rx="15"/>',
+        '<rect class="border" x="0.5" y="0.5" width="743" height="351" rx="15"/>',
+        '<g font-family="system-ui, Segoe UI, sans-serif">',
     ]
+    if rows:
+        svg.extend([
+            '<path class="border" d="M315 27V325 M343 52H708"/>',
+            '<g class="secondary" font-size="12" font-weight="600">',
+            '<text x="343" y="38">Language</text>',
+            '<text x="708" y="38" text-anchor="end">Share</text>',
+            '</g>',
+        ])
+    else:
+        svg.append('<text class="primary" x="372" y="176" text-anchor="middle">No detected languages</text>')
+
     offset = 0
-    if not rows:
-        svg.append('<text x="372" y="180" text-anchor="middle">No detected languages</text>')
     for index, ((name, size), color) in enumerate(zip(rows, colors)):
         start = offset / total
         offset += size
         end = offset / total
         if size == total:
-            svg.append(f'<circle cx="173" cy="180" r="119" fill="{color}"/>')
+            svg.append(f'<circle cx="165" cy="176" r="108" fill="{color}"/>')
         else:
             large = int(size * 2 > total)
-            svg.append(f'<path d="M 173 180 L {point(start)} A 119 119 0 {large} 1 {point(end)} Z" fill="{color}"/>')
-        y = 55 + index * 25
+            svg.append(f'<path d="M 165 176 L {point(start)} A 108 108 0 {large} 1 {point(end)} Z" fill="{color}"/>')
+        y = 74 + index * 24
+        text_class = 'secondary' if name == 'Other' else 'primary'
         svg.extend([
-            f'<rect x="341" y="{y - 13}" width="14" height="14" rx="3" fill="{color}"/>',
-            f'<text x="366" y="{y}">{escape(name)}</text>',
-            f'<text x="694" y="{y}" text-anchor="end">{size / total:.2%}</text>',
+            f'<circle cx="350" cy="{y - 5}" r="5" fill="{color}"/>',
+            f'<text class="{text_class}" x="365" y="{y}" font-size="15">{escape(name)}</text>',
+            f'<text class="{text_class}" x="708" y="{y}" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">{size / total:.2%}</text>',
+        ])
+    if rows:
+        svg.extend([
+            '<circle class="surface" cx="165" cy="176" r="73"/>',
+            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">{len(repositories)}</text>',
+            '<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Repositories</text>',
         ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 

@@ -88,6 +88,6 @@
 
 ## Most Used Languages
 
-Top 10 by bytes detected by GitHub across my repositories. “Other” groups the remaining languages.
+Share of code by bytes detected by GitHub. “Other” groups languages outside the top 10.
 
-![Pie chart showing the ten most used languages and their percentages](assets/top-languages.svg)
+![Donut chart showing the ten most used languages and their percentages](assets/top-languages.svg)
