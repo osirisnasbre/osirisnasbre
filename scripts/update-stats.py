@@ -87,9 +87,7 @@ contacts = [
     ('Instagram', '@osirisnasbre'),
     ('X', '@osirisnasbre'),
     ('LinkedIn', 'osirisnasbre'),
-    ('Discord', 'discord.gg/RagE6M4gUn'),
-    ('YouTube', '@osirisnasbre'),
-    ('NameMC', 'rx4d'),
+    ('Discord', '@osirisnasbre'),
 ]
 for theme, bg, text, label, value, dim, green, red in [
     ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
@@ -116,12 +114,12 @@ for theme, bg, text, label, value, dim, green, red in [
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="516" viewBox="0 0 620 516" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="478" viewBox="0 0 620 478" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="516" rx="10" fill="{bg}"/>',
+        f'<rect width="620" height="478" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
         '<g transform="translate(0 232)">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
@@ -132,11 +130,11 @@ for theme, bg, text, label, value, dim, green, red in [
           f'{span(handle, value)}</text>'
           for index, (name, handle) in enumerate(contacts)),
         '</g>',
-        '<g transform="translate(0 412)">',
+        '<g transform="translate(0 374)">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v3-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v4-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
