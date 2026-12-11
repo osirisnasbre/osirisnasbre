@@ -1,6 +1,6 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cat-dark.png">
-  <img alt="Gato de olhos grandes em arte ASCII" src="./cat-light.png" width="620">
+  <img alt="Gato em arte ASCII ao lado de um painel com meus interesses e projetos" src="./cat-light.png" width="850">
 </picture>
 
 <p>
@@ -22,5 +22,3 @@
   <a href="https://www.youtube.com/@osirisnasbre"><img alt="YouTube" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a>
   <a href="https://namemc.com/profile/rx4d"><img alt="NameMC" width="24" height="24" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
 </p>
-
-<samp>Discord: @osirisnasbre</samp>
