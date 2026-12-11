@@ -1,13 +1,11 @@
 from base64 import b64encode
 from collections import Counter
-from datetime import datetime
 from html import escape
 import json
 from math import cos, sin, tau
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
-from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
@@ -98,26 +96,6 @@ viewer = graphql('{ viewer { id login followers { totalCount } } }')['viewer']
 if viewer['login'] != ACCOUNT:
     raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
 followers = viewer['followers']['totalCount']
-activity = graphql("""
-query($prs:String!) {
-  viewer { contributionsCollection { contributionYears } }
-  search(query:$prs, type:ISSUE, first:1) { issueCount }
-}
-""", prs=f'is:pr is:merged author:{ACCOUNT}')
-merged_prs = activity['search']['issueCount']
-current_year = datetime.now(ZoneInfo("America/Sao_Paulo")).year
-contributions_by_year = {}
-for year in activity['viewer']['contributionsCollection']['contributionYears']:
-    result = graphql("""
-    query($from:DateTime!, $to:DateTime!) {
-      viewer {
-        contributionsCollection(from:$from, to:$to) {
-          contributionCalendar { totalContributions }
-        }
-      }
-    }
-    """, **{'from': f'{year}-01-01T00:00:00Z', 'to': f'{year}-12-31T23:59:59Z'})
-    contributions_by_year[year] = result['viewer']['contributionsCollection']['contributionCalendar']['totalContributions']
 repositories = list(pages("""
 query($cursor:String) {
   viewer {
@@ -186,28 +164,24 @@ for theme, bg, text, label, value, dim, green, red in [
     line_width = 75
     left_width = 33
     right_width = line_width - len('.  | ') - left_width
-    annual = f' ({contributions_by_year.get(current_year, 0):,} in {current_year})'
     changes = f' ({added:,}+, {removed:,}-)'
     rows = [
         dot + metric('Repos:', len(owned), left_width)
         + divider + metric('Stars:', stars, right_width),
         dot + metric('Commits:', commits, left_width)
         + divider + metric('Followers:', followers, right_width),
-        dot + metric('Contributions:', sum(contributions_by_year.values()), left_width - len(annual))
-        + span(annual, value)
-        + divider + metric('PRs merged:', merged_prs, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', text),
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="497" viewBox="0 0 620 497" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="478" viewBox="0 0 620 478" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="497" rx="10" fill="{bg}"/>',
+        f'<rect width="620" height="478" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
         *(f'<text x="268" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
           for y, line in zip((72, 85, 108, 138), ('I like Linux, iOS jailbreaking, Minecraft servers,', 'and electromechanics.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
@@ -223,7 +197,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '<g transform="translate(0 374)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M129 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81, 100), rows)),
+        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
         '</g>',
         '</svg>',
     ]
