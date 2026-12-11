@@ -30,41 +30,46 @@
 ![JavaScript](https://img.shields.io/static/v1?label=&style=for-the-badge&message=JavaScript&color=323330&logo=javascript&logoColor=F7DF1E)
 ![Python](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Python&color=3776AB&logo=python&logoColor=white)
 ![Java](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Java&color=A14700&logo=openjdk&logoColor=white)
+![PHP](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PHP&color=555C8D&logo=php&logoColor=white)
 ![Bash](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Bash&color=303846&logo=gnubash&logoColor=white)
 ![C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C&color=A8B9CC&logo=c&logoColor=252A34)
 ![C++](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C%2B%2B&color=00599C&logo=cplusplus&logoColor=white)
-![GLSL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GLSL&color=326E93&logo=opengl&logoColor=white)
 ![Objective-C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Objective-C&color=484C54)
-![PHP](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PHP&color=555C8D&logo=php&logoColor=white)
+![GLSL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GLSL&color=326E93&logo=opengl&logoColor=white)
 
-### Frameworks & UI
-
-![Next.js](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Next.js&color=000000&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/static/v1?label=&style=for-the-badge&message=React&color=20232A&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)
-![Qt / QML](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)
-
-### Front-end
+### Front-end & UI
 
 ![HTML5](https://img.shields.io/static/v1?label=&style=for-the-badge&message=HTML5&color=C64122&logo=html5&logoColor=white)
 ![CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CSS&color=663399&logo=css&logoColor=white)
 ![Bootstrap](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Bootstrap&color=7952B3&logo=bootstrap&logoColor=white)
+![React](https://img.shields.io/static/v1?label=&style=for-the-badge&message=React&color=20232A&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Next.js&color=000000&logo=nextdotjs&logoColor=white)
+![Tailwind CSS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)
+![Qt / QML](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)
 
 ### Databases
 
 ![PostgreSQL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PostgreSQL&color=4169E1&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Redis&color=A41E11&logo=redis&logoColor=white)
 ![MariaDB](https://img.shields.io/static/v1?label=&style=for-the-badge&message=MariaDB&color=493026&logo=mariadb&logoColor=white)
 ![MySQL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=MySQL&color=166087&logo=mysql&logoColor=white)
+![Redis](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Redis&color=A41E11&logo=redis&logoColor=white)
 
-### Development & Infrastructure
+### Development Tools
 
-![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)
-[![Crafty Controller](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)
-![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
-![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
 ![Visual Studio Code](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Visual+Studio+Code&color=0078B8&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxuczA6dGl0bGU%2BVmlzdWFsIFN0dWRpbyBDb2RlPC9uczA6dGl0bGU%2BPG5zMDpwYXRoIGQ9Ik0yMy4xNSAyLjU4N0wxOC4yMS4yMWExLjQ5NCAxLjQ5NCAwIDAgMC0xLjcwNS4yOWwtOS40NiA4LjYzLTQuMTItMy4xMjhhLjk5OS45OTkgMCAwIDAtMS4yNzYuMDU3TC4zMjcgNy4yNjFBMSAxIDAgMCAwIC4zMjYgOC43NEwzLjg5OSAxMiAuMzI2IDE1LjI2YTEgMSAwIDAgMCAuMDAxIDEuNDc5TDEuNjUgMTcuOTRhLjk5OS45OTkgMCAwIDAgMS4yNzYuMDU3bDQuMTItMy4xMjggOS40NiA4LjYzYTEuNDkyIDEuNDkyIDAgMCAwIDEuNzA0LjI5bDQuOTQyLTIuMzc3QTEuNSAxLjUgMCAwIDAgMjQgMjAuMDZWMy45MzlhMS41IDEuNSAwIDAgMC0uODUtMS4zNTJ6bS01LjE0NiAxNC44NjFMMTAuODI2IDEybDcuMTc4LTUuNDQ4djEwLjg5NnoiIGZpbGw9IiNmZmYiIC8%2BPC9uczA6c3ZnPg%3D%3D&logoColor=white)
 ![Visual Studio](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Visual+Studio&color=5C2D91&logo=data%3Aimage%2Fsvg%2Bxml%3Bbase64%2CPG5zMDpzdmcgeG1sbnM6bnMwPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiPjxuczA6dGl0bGU%2BVmlzdWFsIFN0dWRpbzwvbnMwOnRpdGxlPjxuczA6cGF0aCBkPSJNMTcuNTgzLjA2M2ExLjUgMS41IDAgMDAtMS4wMzIuMzkyIDEuNSAxLjUgMCAwMC0uMDAxIDBBLjg4Ljg4IDAgMDAxNi41LjVMOC41MjggOS4zMTYgMy44NzUgNS41bC0uNDA3LS4zNWExIDEgMCAwMC0xLjAyNC0uMTU0IDEgMSAwIDAwLS4wMTIuMDA1bC0xLjgxNy43NWExIDEgMCAwMC0uMDc3LjAzNiAxIDEgMCAwMC0uMDQ3LjAyOCAxIDEgMCAwMC0uMDM4LjAyMiAxIDEgMCAwMC0uMDQ4LjAzNCAxIDEgMCAwMC0uMDMuMDI0IDEgMSAwIDAwLS4wNDQuMDM2IDEgMSAwIDAwLS4wMzYuMDMzIDEgMSAwIDAwLS4wMzIuMDM1IDEgMSAwIDAwLS4wMzMuMDM4IDEgMSAwIDAwLS4wMzUuMDQ0IDEgMSAwIDAwLS4wMjQuMDM0IDEgMSAwIDAwLS4wMzIuMDUgMSAxIDAgMDAtLjAyLjAzNSAxIDEgMCAwMC0uMDI0LjA1IDEgMSAwIDAwLS4wMi4wNDUgMSAxIDAgMDAtLjAxNi4wNDQgMSAxIDAgMDAtLjAxNi4wNDcgMSAxIDAgMDAtLjAxNS4wNTUgMSAxIDAgMDAtLjAxLjA0IDEgMSAwIDAwLS4wMDguMDU0IDEgMSAwIDAwLS4wMDYuMDVBMSAxIDAgMDAwIDYuNjY4djEwLjY2NmExIDEgMCAwMC42MTUuOTE3bDEuODE3Ljc2NGExIDEgMCAwMDEuMDM1LS4xNjRsLjQwOC0uMzUgNC42NTMtMy44MTUgNy45NzMgOC44MTVhMS41IDEuNSAwIDAwLjA3Mi4wNjUgMS41IDEuNSAwIDAwLjA1Ny4wNSAxLjUgMS41IDAgMDAuMDU4LjA0MiAxLjUgMS41IDAgMDAuMDYzLjA0NCAxLjUgMS41IDAgMDAuMDY1LjAzOCAxLjUgMS41IDAgMDAuMDY1LjAzNiAxLjUgMS41IDAgMDAuMDY4LjAzMSAxLjUgMS41IDAgMDAuMDcuMDMgMS41IDEuNSAwIDAwLjA3My4wMjUgMS41IDEuNSAwIDAwLjA2Ni4wMiAxLjUgMS41IDAgMDAuMDguMDIgMS41IDEuNSAwIDAwLjA2OC4wMTQgMS41IDEuNSAwIDAwLjA3NS4wMSAxLjUgMS41IDAgMDAuMDc1LjAwOCAxLjUgMS41IDAgMDAuMDczLjAwMyAxLjUgMS41IDAgMDAuMDc3IDAgMS41IDEuNSAwIDAwLjA3OC0uMDA1IDEuNSAxLjUgMCAwMC4wNjctLjAwNyAxLjUgMS41IDAgMDAuMDg3LS4wMTUgMS41IDEuNSAwIDAwLjA2LS4wMTIgMS41IDEuNSAwIDAwLjA4LS4wMjIgMS41IDEuNSAwIDAwLjA2OC0uMDIgMS41IDEuNSAwIDAwLjA3LS4wMjggMS41IDEuNSAwIDAwLjA5LS4wMzdsNC45NDQtMi4zNzdhMS41IDEuNSAwIDAwLjQ3Ni0uMzYyIDEuNSAxLjUgMCAwMC4wOS0uMTEyIDEuNSAxLjUgMCAwMC4wMDQtLjAwNyAxLjUgMS41IDAgMDAuMDgtLjEyNSAxLjUgMS41IDAgMDAuMDYyLS4xMiAxLjUgMS41IDAgMDAuMDA5LS4wMTcgMS41IDEuNSAwIDAwLjA0LS4xMDggMS41IDEuNSAwIDAwLjAxNS0uMDM3IDEuNSAxLjUgMCAwMC4wMy0uMTA3IDEuNSAxLjUgMCAwMC4wMDktLjAzNyAxLjUgMS41IDAgMDAuMDE3LS4xIDEuNSAxLjUgMCAwMC4wMDgtLjA1IDEuNSAxLjUgMCAwMC4wMDYtLjA5IDEuNSAxLjUgMCAwMC4wMDQtLjA4VjMuOTQyYTEuNSAxLjUgMCAwMDAtLjAwMyAxLjUgMS41IDAgMDAwLS4wMzIgMS41IDEuNSAwIDAwLS4wMS0uMTUgMS41IDEuNSAwIDAwLS44NC0xLjE3TDE4LjIwNi4yMWExLjUgMS41IDAgMDAtLjYyMi0uMTQ2ek0xOCA2LjkydjEwLjE2M2wtNi4xOTgtNS4wOHpNMyA4LjU3NGwzLjA5OSAzLjQyNy0zLjEgMy40MjZ6IiBmaWxsPSIjZmZmIiAvPjwvbnMwOnN2Zz4%3D&logoColor=white)
+![Git](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Git&color=C53E29&logo=git&logoColor=white)
+![GitHub Actions](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GitHub+Actions&color=1B5F9E&logo=githubactions&logoColor=white)
+![CMake](https://img.shields.io/static/v1?label=&style=for-the-badge&message=CMake&color=064F8C&logo=cmake&logoColor=white)
+
+### Cloud & Infrastructure
+
+![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)
+![ngrok](https://img.shields.io/static/v1?label=&style=for-the-badge&message=ngrok&color=19243D&logo=ngrok&logoColor=white)
+![Cloudflare](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Cloudflare&color=B45309&logo=cloudflare&logoColor=white)
+![Cloudflare Tunnel](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Cloudflare+Tunnel&color=C65B09&logo=cloudflare&logoColor=white)
+![Tailscale](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Tailscale&color=242424&logo=tailscale&logoColor=white)
+[![Crafty Controller](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)
 
 ### Operating Systems
 
