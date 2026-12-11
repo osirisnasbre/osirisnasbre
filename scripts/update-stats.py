@@ -135,9 +135,9 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Stars:', stars, right_width),
         dot + metric('Commits:', commits, left_width)
         + divider + metric('Followers:', followers, right_width),
-        dot + metric('PRs merged:', merged_prs, left_width)
-        + divider + metric('Contributions:', sum(contributions_by_year.values()), right_width - len(annual))
-        + span(annual, value),
+        dot + metric('Contributions:', sum(contributions_by_year.values()), left_width - len(annual))
+        + span(annual, value)
+        + divider + metric('PRs merged:', merged_prs, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', text),
@@ -169,4 +169,4 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v11-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v12-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
