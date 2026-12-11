@@ -34,28 +34,47 @@ for line in history.splitlines():
         added += int(fields[0])
         removed += int(fields[1])
 
-rows = [
-    ('Public repos', f"{profile['public_repos']:,}", 'Stars', f'{stars:,}'),
-    ('Profile commits', f'{commits:,}', 'Followers', f"{profile['followers']:,}"),
-    ('Profile lines', f'{added - removed:,}', 'Changes', f'+{added:,} / −{removed:,}'),
-]
-for theme, bg, text, label, value, dim in [
-    ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f'),
-    ('light', '#f6f8fa', '#24292f', '#953800', '#0a3069', '#57606a'),
+contributed = {
+    event['repo']['name']
+    for event in github(f'/users/{ACCOUNT}/events/public?per_page=100')
+    if event['type'] in {'PushEvent', 'PullRequestEvent'}
+    and not event['repo']['name'].lower().startswith(ACCOUNT + '/')
+}
+
+for theme, bg, text, label, value, dim, green, red in [
+    ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
+    ('light', '#f6f8fa', '#24292f', '#953800', '#0a3069', '#57606a', '#1a7f37', '#cf222e'),
 ]:
-    out = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="150" viewBox="0 0 850 150" font-family="monospace" font-size="17">',
-        f'<rect width="850" height="150" rx="14" fill="{bg}"/>',
-        f'<text x="22" y="32" fill="{text}">- GitHub Stats</text>',
-        f'<path d="M171 26H825" stroke="{dim}"/>',
+    def span(content, color):
+        return f'<tspan fill="{color}">{escape(str(content))}</tspan>'
+
+    def metric(name, number, width):
+        number = f'{number:,}'
+        leader = ' ' + '.' * max(0, width - len(name) - len(number) - 2) + ' '
+        return span(name, label) + span(leader, dim) + span(number, value)
+
+    dot = span('. ', dim)
+    divider = span(' | ', text)
+    rows = [
+        dot + metric('Repos:', profile['public_repos'], 14)
+        + span(' {', text) + metric('Contributed:', len(contributed), 16) + span('}', text)
+        + divider + metric('Stars:', stars, 22),
+        dot + metric('Commits:', commits, 33)
+        + divider + metric('Followers:', profile['followers'], 22),
+        dot + metric('Lines of Code on GitHub:', added - removed, 33)
+        + span(' ( ', text) + span(f'{added:,}++', green) + span(', ', text)
+        + span(f'{removed:,}--', red) + span(' )', text),
     ]
-    for y, (left, left_value, right, right_value) in zip((64, 94, 124), rows):
-        out.append(
-            f'<text x="22" y="{y}" fill="{dim}">.</text>'
-            f'<text x="39" y="{y}" fill="{label}">{escape(left)}:</text>'
-            f'<text x="388" y="{y}" fill="{value}" text-anchor="end">{escape(left_value)}</text>'
-            f'<text x="423" y="{y}" fill="{dim}">|</text>'
-            f'<text x="450" y="{y}" fill="{label}">{escape(right)}:</text>'
-            f'<text x="825" y="{y}" fill="{value}" text-anchor="end">{escape(right_value)}</text>'
-        )
-    (ROOT / f'github-stats-{theme}.svg').write_text('\n'.join(out + ['</svg>', '']), encoding='utf-8')
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="96" viewBox="0 0 620 96" '
+        'font-family="monospace" font-size="16" xml:space="preserve">',
+        '<title>GitHub Stats</title>',
+        '<desc>Contributed counts other repositories in the latest public push and pull request events. '
+        'Commits and line changes cover the profile repository.</desc>',
+        f'<rect width="620" height="96" rx="8" fill="{bg}"/>',
+        f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
+        f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
+        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
+        '</svg>',
+    ]
+    (ROOT / f'github-stats-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')

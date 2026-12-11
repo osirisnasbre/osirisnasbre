@@ -1,8 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="850" height="150" viewBox="0 0 850 150" font-family="monospace" font-size="17">
-<rect width="850" height="150" rx="14" fill="#161b22"/>
-<text x="22" y="32" fill="#c9d1d9">- GitHub Stats</text>
-<path d="M171 26H825" stroke="#616e7f"/>
-<text x="22" y="64" fill="#616e7f">.</text><text x="39" y="64" fill="#ffa657">Public repos:</text><text x="388" y="64" fill="#a5d6ff" text-anchor="end">1</text><text x="423" y="64" fill="#616e7f">|</text><text x="450" y="64" fill="#ffa657">Stars:</text><text x="825" y="64" fill="#a5d6ff" text-anchor="end">0</text>
-<text x="22" y="94" fill="#616e7f">.</text><text x="39" y="94" fill="#ffa657">Profile commits:</text><text x="388" y="94" fill="#a5d6ff" text-anchor="end">6</text><text x="423" y="94" fill="#616e7f">|</text><text x="450" y="94" fill="#ffa657">Followers:</text><text x="825" y="94" fill="#a5d6ff" text-anchor="end">2</text>
-<text x="22" y="124" fill="#616e7f">.</text><text x="39" y="124" fill="#ffa657">Profile lines:</text><text x="388" y="124" fill="#a5d6ff" text-anchor="end">91</text><text x="423" y="124" fill="#616e7f">|</text><text x="450" y="124" fill="#ffa657">Changes:</text><text x="825" y="124" fill="#a5d6ff" text-anchor="end">+131 / −40</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="620" height="96" viewBox="0 0 620 96" font-family="monospace" font-size="16" xml:space="preserve">
+<title>GitHub Stats</title>
+<desc>Contributed counts other repositories in the latest public push and pull request events. Commits and line changes cover the profile repository.</desc>
+<rect width="620" height="96" rx="8" fill="#161b22"/>
+<text x="10" y="22" fill="#c9d1d9">- GitHub Stats</text>
+<path d="M157 17H600" stroke="#c9d1d9" stroke-dasharray="6 1"/>
+<text x="10" y="43"><tspan fill="#616e7f">. </tspan><tspan fill="#ffa657">Repos:</tspan><tspan fill="#616e7f"> ..... </tspan><tspan fill="#a5d6ff">1</tspan><tspan fill="#c9d1d9"> {</tspan><tspan fill="#ffa657">Contributed:</tspan><tspan fill="#616e7f"> . </tspan><tspan fill="#a5d6ff">0</tspan><tspan fill="#c9d1d9">}</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#ffa657">Stars:</tspan><tspan fill="#616e7f"> ............. </tspan><tspan fill="#a5d6ff">0</tspan></text>
+<text x="10" y="62"><tspan fill="#616e7f">. </tspan><tspan fill="#ffa657">Commits:</tspan><tspan fill="#616e7f"> ...................... </tspan><tspan fill="#a5d6ff">6</tspan><tspan fill="#c9d1d9"> | </tspan><tspan fill="#ffa657">Followers:</tspan><tspan fill="#616e7f"> ......... </tspan><tspan fill="#a5d6ff">2</tspan></text>
+<text x="10" y="81"><tspan fill="#616e7f">. </tspan><tspan fill="#ffa657">Lines of Code on GitHub:</tspan><tspan fill="#616e7f"> ..... </tspan><tspan fill="#a5d6ff">91</tspan><tspan fill="#c9d1d9"> ( </tspan><tspan fill="#3fb950">131++</tspan><tspan fill="#c9d1d9">, </tspan><tspan fill="#f85149">40--</tspan><tspan fill="#c9d1d9"> )</tspan></text>
 </svg>

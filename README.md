@@ -5,7 +5,7 @@
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./github-stats-dark.svg">
-  <img alt="GitHub statistics: public repositories, stars, followers, profile commits and line changes" src="./github-stats-light.svg" width="850">
+  <img alt="GitHub statistics: public repositories, stars, followers, profile commits and line changes" src="./github-stats-light.svg" width="620">
 </picture>
 
 
