@@ -1,3 +1,4 @@
+from base64 import b64encode
 from html import escape
 import json
 import os
@@ -104,16 +105,20 @@ for theme, bg, text, label, value, dim, green, red in [
         + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', text),
     ]
+    cat_png = b64encode((ROOT / f'cat-stacked-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="96" viewBox="0 0 620 96" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="790" viewBox="0 0 620 790" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="96" rx="8" fill="{bg}"/>',
+        f'<rect width="620" height="790" rx="10" fill="{bg}"/>',
+        f'<image x="0" y="0" width="620" height="699" href="data:image/png;base64,{cat_png}"/>',
+        '<g transform="translate(0 686)">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
+        '</g>',
         '</svg>',
     ]
-    (ROOT / f'github-stats-v3-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
