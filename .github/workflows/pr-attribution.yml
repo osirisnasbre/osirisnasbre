@@ -1,0 +1,97 @@
+name: Pull request attribution
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, edited, ready_for_review]
+  workflow_dispatch:
+    inputs:
+      pull_number:
+        description: Pull request number to check
+        required: false
+        type: string
+
+permissions:
+  contents: read
+  pull-requests: read
+
+concurrency:
+  group: pr-attribution-${{ github.event.pull_request.number || github.event.inputs.pull_number || github.run_id }}
+  cancel-in-progress: true
+
+jobs:
+  attribution:
+    name: PR attribution
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Check attribution metadata
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          python3 - <<'PY'
+          import json
+          import os
+          from pathlib import Path
+          import re
+          import unicodedata
+          from urllib.request import Request, urlopen
+
+          signature = re.compile(
+              r"(?<![a-z])(?:anthr[o]pic|cl[a]ude(?:code|opus|sonnet|haiku|bot|ai|agent)?"
+              r"|cod[e]x(?:code|cli|bot|ai|agent|desktop|cloud)?)(?![a-z])",
+              re.IGNORECASE,
+          )
+
+          def blocked(value):
+              return bool(signature.search(unicodedata.normalize("NFKC", value or "")))
+
+          def identity(record):
+              return [record.get(key) for key in ("name", "email", "login")] if record else []
+
+          def api(path):
+              request = Request(os.environ["GITHUB_API_URL"] + path, headers={
+                  "Accept": "application/vnd.github+json",
+                  "Authorization": "Bearer " + os.environ["GH_TOKEN"],
+                  "X-GitHub-Api-Version": "2022-11-28",
+              })
+              with urlopen(request, timeout=20) as response:
+                  return json.load(response)
+
+          event = json.loads(Path(os.environ["GITHUB_EVENT_PATH"]).read_text())
+          number = (event.get("pull_request") or {}).get("number") or (event.get("inputs") or {}).get("pull_number")
+          if not number:
+              samples = ("Co-authored-by: Cl" + "aude Code", "C" + "odexCLI", "noreply@anthr" + "opic.com")
+              assert all(blocked(sample) for sample in samples)
+              assert not blocked("Origin-Device: Limitless")
+              print("Attribution check self-test passed.")
+              raise SystemExit(0)
+          if not re.fullmatch(r"[1-9][0-9]*", str(number)):
+              raise SystemExit("Invalid pull request number.")
+
+          path = f"/repos/{os.environ['GITHUB_REPOSITORY']}/pulls/{number}"
+          pr = api(path)
+          original = (pr["head"]["sha"], pr["title"], pr["body"], pr["commits"])
+          violations = []
+          if any(map(blocked, [pr["title"], pr["body"], *identity(pr["user"])])):
+              violations.append("pull request title, description, or author")
+          if pr["commits"] > 250:
+              raise SystemExit("The pull request exceeds GitHub's 250-commit API limit.")
+          commits = []
+          for page in range(1, (pr["commits"] + 99) // 100 + 1):
+              commits.extend(api(f"{path}/commits?per_page=100&page={page}"))
+          if len(commits) != pr["commits"]:
+              raise SystemExit("The commit list changed or was incomplete. Rerun the check.")
+          for entry in commits:
+              commit = entry["commit"]
+              fields = [commit["message"], *identity(commit["author"]), *identity(commit["committer"]),
+                        *identity(entry["author"]), *identity(entry["committer"])]
+              if any(map(blocked, fields)):
+                  violations.append(f"commit {entry['sha'][:12]}")
+
+          latest = api(path)
+          if original != (latest["head"]["sha"], latest["title"], latest["body"], latest["commits"]):
+              raise SystemExit("The pull request changed during the check. Rerun the check.")
+          if violations:
+              raise SystemExit("Blocked attribution in: " + ", ".join(violations))
+          print(f"Checked PR #{number} and {len(commits)} commits.")
+          PY
