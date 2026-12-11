@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 352" width="744" height="352" role="img" aria-labelledby="title description">
 <title id="title">Most used languages</title>
-<desc id="description">Share of detected bytes across 8 repositories. CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Other 15.16%.</desc>
+<desc id="description">Share of detected bytes across 8 repositories. CSS 34.81%, HTML 14.88%, JavaScript 12.63%, TypeScript 11.97%, Objective-C 10.52%, Other 15.19%.</desc>
 <style>
           .surface { fill: #151b23; }
           .border { fill: none; stroke: #303844; }
@@ -21,30 +21,30 @@
 <text x="343" y="71">Language</text>
 <text x="708" y="71" text-anchor="end">Share</text>
 </g>
-<path d="M 165 176 L 165.00000 68.00000 A 108 108 0 0 1 253.09364 238.47808 Z" fill="#8962d0"/>
+<path d="M 165 176 L 165.00000 68.00000 A 108 108 0 0 1 253.13352 238.42181 Z" fill="#8962d0"/>
 <circle cx="350" cy="107" r="5" fill="#8962d0"/>
 <text class="primary" x="365" y="112" font-size="15">CSS</text>
-<text class="primary" x="708" y="112" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">34.82%</text>
-<path d="M 165 176 L 253.09364 238.47808 A 108 108 0 0 1 167.03406 283.98084 Z" fill="#e57953"/>
+<text class="primary" x="708" y="112" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">34.81%</text>
+<path d="M 165 176 L 253.13352 238.42181 A 108 108 0 0 1 167.13249 283.97894 Z" fill="#e57953"/>
 <circle cx="350" cy="140" r="5" fill="#e57953"/>
 <text class="primary" x="365" y="145" font-size="15">HTML</text>
 <text class="primary" x="708" y="145" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">14.88%</text>
-<path d="M 165 176 L 167.03406 283.98084 A 108 108 0 0 1 89.41024 253.13746 Z" fill="#e4b52e"/>
+<path d="M 165 176 L 167.13249 283.97894 A 108 108 0 0 1 89.49848 253.22384 Z" fill="#e4b52e"/>
 <circle cx="350" cy="173" r="5" fill="#e4b52e"/>
 <text class="primary" x="365" y="178" font-size="15">JavaScript</text>
-<text class="primary" x="708" y="178" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">12.64%</text>
-<path d="M 165 176 L 89.41024 253.13746 A 108 108 0 0 1 57.10156 180.68268 Z" fill="#4e9edb"/>
+<text class="primary" x="708" y="178" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">12.63%</text>
+<path d="M 165 176 L 89.49848 253.22384 A 108 108 0 0 1 57.10805 180.82974 Z" fill="#4e9edb"/>
 <circle cx="350" cy="206" r="5" fill="#4e9edb"/>
 <text class="primary" x="365" y="211" font-size="15">TypeScript</text>
 <text class="primary" x="708" y="211" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">11.97%</text>
-<path d="M 165 176 L 57.10156 180.68268 A 108 108 0 0 1 76.98241 113.41483 Z" fill="#cf6f9a"/>
+<path d="M 165 176 L 57.10805 180.82974 A 108 108 0 0 1 76.88513 113.55186 Z" fill="#cf6f9a"/>
 <circle cx="350" cy="239" r="5" fill="#cf6f9a"/>
 <text class="primary" x="365" y="244" font-size="15">Objective-C</text>
-<text class="primary" x="708" y="244" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">10.53%</text>
-<path d="M 165 176 L 76.98241 113.41483 A 108 108 0 0 1 165.00000 68.00000 Z" fill="#8793a2"/>
+<text class="primary" x="708" y="244" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">10.52%</text>
+<path d="M 165 176 L 76.88513 113.55186 A 108 108 0 0 1 165.00000 68.00000 Z" fill="#8793a2"/>
 <circle cx="350" cy="272" r="5" fill="#8793a2"/>
 <text class="secondary" x="365" y="277" font-size="15">Other</text>
-<text class="secondary" x="708" y="277" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">15.16%</text>
+<text class="secondary" x="708" y="277" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">15.19%</text>
 <circle class="surface" cx="165" cy="176" r="73"/>
 <text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">Top 5</text>
 <text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Languages</text>
