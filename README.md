@@ -4,6 +4,24 @@
 </picture>
 
 
+### My Repository
+
+<a href="https://nasbre.com.br/osiris">
+  <img src="./nasbre-gray.png" alt="NASBRE" width="190">
+</a>
+
+### Connect with me
+
+<p>
+  <a href="https://www.reddit.com/user/osirisnasbre/"><img alt="Reddit" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/reddit.svg"></a>
+  <a href="https://www.instagram.com/osirisnasbre/"><img alt="Instagram" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/instagram.svg"></a>
+  <a href="https://x.com/osirisnasbre"><img alt="X" width="32" height="32" src="./assets/social/x.svg"></a>
+  <a href="https://www.linkedin.com/in/osirisnasbre/"><img alt="LinkedIn" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/linkedin.svg"></a>
+  <a href="https://discord.gg/RagE6M4gUn"><img alt="Discord server" width="32" height="32" src="./assets/social/discord.svg"></a>
+  <a href="https://www.youtube.com/@osirisnasbre"><img alt="YouTube" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a>
+  <a href="https://namemc.com/profile/rx4d"><img alt="NameMC" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
+</p>
+
 ## Tech Stack
 
 ### Programming Languages
@@ -50,21 +68,3 @@
 ![macOS](https://img.shields.io/static/v1?style=for-the-badge&message=macOS&color=303030&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/static/v1?style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/static/v1?style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)
-
-### My Repository
-
-<a href="https://nasbre.com.br/osiris">
-  <img src="./nasbre-gray.png" alt="NASBRE" width="190">
-</a>
-
-### Connect with me
-
-<p>
-  <a href="https://www.reddit.com/user/osirisnasbre/"><img alt="Reddit" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/reddit.svg"></a>
-  <a href="https://www.instagram.com/osirisnasbre/"><img alt="Instagram" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/instagram.svg"></a>
-  <a href="https://x.com/osirisnasbre"><img alt="X" width="32" height="32" src="./assets/social/x.svg"></a>
-  <a href="https://www.linkedin.com/in/osirisnasbre/"><img alt="LinkedIn" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/linkedin.svg"></a>
-  <a href="https://discord.gg/RagE6M4gUn"><img alt="Discord server" width="32" height="32" src="./assets/social/discord.svg"></a>
-  <a href="https://www.youtube.com/@osirisnasbre"><img alt="YouTube" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a>
-  <a href="https://namemc.com/profile/rx4d"><img alt="NameMC" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
-</p>
