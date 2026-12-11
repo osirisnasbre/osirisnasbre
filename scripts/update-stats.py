@@ -172,7 +172,7 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Followers:', followers, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
-        + span(f'{removed:,}-', red) + span(')', text),
+        + span(f'{removed:,}-', red) + span(')', dim),
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
