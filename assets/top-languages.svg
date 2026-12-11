@@ -1,51 +1,72 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 360" width="744" height="360" role="img" aria-labelledby="title description">
-<title id="title">Top 10 languages</title>
-<desc id="description">Share of detected bytes across 8 repositories. CSS 34.81%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.04%, QML 5.87%, Python 1.37%, Shell 1.08%, C++ 0.35%, Other 0.45%.</desc>
-<rect width="744" height="360" rx="16" fill="#161b22"/>
-<g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" fill="#e6edf3">
-<path d="M 173 180 L 173.00000 61.00000 A 119 119 0 0 1 270.08803 248.81071 Z" fill="#a78bfa"/>
-<rect x="341" y="42" width="14" height="14" rx="3" fill="#a78bfa"/>
-<text x="366" y="55">CSS</text>
-<text x="694" y="55" text-anchor="end">34.81%</text>
-<path d="M 173 180 L 270.08803 248.81071 A 119 119 0 0 1 175.29526 298.97786 Z" fill="#fb923c"/>
-<rect x="341" y="67" width="14" height="14" rx="3" fill="#fb923c"/>
-<text x="366" y="80">HTML</text>
-<text x="694" y="80" text-anchor="end">14.88%</text>
-<path d="M 173 180 L 175.29526 298.97786 A 119 119 0 0 1 89.75970 265.04148 Z" fill="#facc15"/>
-<rect x="341" y="92" width="14" height="14" rx="3" fill="#facc15"/>
-<text x="366" y="105">JavaScript</text>
-<text x="694" y="105" text-anchor="end">12.64%</text>
-<path d="M 173 180 L 89.75970 265.04148 A 119 119 0 0 1 54.11544 185.24033 Z" fill="#60a5fa"/>
-<rect x="341" y="117" width="14" height="14" rx="3" fill="#60a5fa"/>
-<text x="366" y="130">TypeScript</text>
-<text x="694" y="130" text-anchor="end">11.97%</text>
-<path d="M 173 180 L 54.11544 185.24033 A 119 119 0 0 1 75.96424 111.11560 Z" fill="#f472b6"/>
-<rect x="341" y="142" width="14" height="14" rx="3" fill="#f472b6"/>
-<text x="366" y="155">Objective-C</text>
-<text x="694" y="155" text-anchor="end">10.53%</text>
-<path d="M 173 180 L 75.96424 111.11560 A 119 119 0 0 1 108.41294 80.05245 Z" fill="#2dd4bf"/>
-<rect x="341" y="167" width="14" height="14" rx="3" fill="#2dd4bf"/>
-<text x="366" y="180">Java</text>
-<text x="694" y="180" text-anchor="end">6.04%</text>
-<path d="M 173 180 L 108.41294 80.05245 A 119 119 0 0 1 148.78453 63.48987 Z" fill="#a3e635"/>
-<rect x="341" y="192" width="14" height="14" rx="3" fill="#a3e635"/>
-<text x="366" y="205">QML</text>
-<text x="694" y="205" text-anchor="end">5.87%</text>
-<path d="M 173 180 L 148.78453 63.48987 A 119 119 0 0 1 158.92458 61.83536 Z" fill="#f87171"/>
-<rect x="341" y="217" width="14" height="14" rx="3" fill="#f87171"/>
-<text x="366" y="230">Python</text>
-<text x="694" y="230" text-anchor="end">1.37%</text>
-<path d="M 173 180 L 158.92458 61.83536 A 119 119 0 0 1 166.97508 61.15262 Z" fill="#38bdf8"/>
-<rect x="341" y="242" width="14" height="14" rx="3" fill="#38bdf8"/>
-<text x="366" y="255">Shell</text>
-<text x="694" y="255" text-anchor="end">1.08%</text>
-<path d="M 173 180 L 166.97508 61.15262 A 119 119 0 0 1 169.60134 61.04854 Z" fill="#e879f9"/>
-<rect x="341" y="267" width="14" height="14" rx="3" fill="#e879f9"/>
-<text x="366" y="280">C++</text>
-<text x="694" y="280" text-anchor="end">0.35%</text>
-<path d="M 173 180 L 169.60134 61.04854 A 119 119 0 0 1 173.00000 61.00000 Z" fill="#94a3b8"/>
-<rect x="341" y="292" width="14" height="14" rx="3" fill="#94a3b8"/>
-<text x="366" y="305">Other</text>
-<text x="694" y="305" text-anchor="end">0.45%</text>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 352" width="744" height="352" role="img" aria-labelledby="title description">
+<title id="title">Most used languages</title>
+<desc id="description">Share of detected bytes across 8 repositories. CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.04%, QML 5.87%, Python 1.36%, Shell 1.08%, C++ 0.35%, Other 0.45%.</desc>
+<style>
+          .surface { fill: #151b23; }
+          .border { fill: none; stroke: #303844; }
+          .primary { fill: #edf2f7; }
+          .secondary { fill: #a8b4c4; }
+          @media (prefers-color-scheme: light) {
+            .surface { fill: #f6f8fa; }
+            .border { stroke: #d0d7de; }
+            .primary { fill: #1f2328; }
+            .secondary { fill: #59636e; }
+          }
+        </style>
+<rect class="surface" x="0.5" y="0.5" width="743" height="351" rx="15"/>
+<rect class="border" x="0.5" y="0.5" width="743" height="351" rx="15"/>
+<g font-family="system-ui, Segoe UI, sans-serif">
+<path class="border" d="M315 27V325 M343 52H708"/>
+<g class="secondary" font-size="12" font-weight="600">
+<text x="343" y="38">Language</text>
+<text x="708" y="38" text-anchor="end">Share</text>
+</g>
+<path d="M 165 176 L 165.00000 68.00000 A 108 108 0 0 1 253.09364 238.47808 Z" fill="#8c83cc"/>
+<circle cx="350" cy="69" r="5" fill="#8c83cc"/>
+<text class="primary" x="365" y="74" font-size="15">CSS</text>
+<text class="primary" x="708" y="74" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">34.82%</text>
+<path d="M 165 176 L 253.09364 238.47808 A 108 108 0 0 1 167.03406 283.98084 Z" fill="#d49668"/>
+<circle cx="350" cy="93" r="5" fill="#d49668"/>
+<text class="primary" x="365" y="98" font-size="15">HTML</text>
+<text class="primary" x="708" y="98" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">14.88%</text>
+<path d="M 165 176 L 167.03406 283.98084 A 108 108 0 0 1 89.41024 253.13746 Z" fill="#d5ba72"/>
+<circle cx="350" cy="117" r="5" fill="#d5ba72"/>
+<text class="primary" x="365" y="122" font-size="15">JavaScript</text>
+<text class="primary" x="708" y="122" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">12.64%</text>
+<path d="M 165 176 L 89.41024 253.13746 A 108 108 0 0 1 57.10156 180.68268 Z" fill="#689bd4"/>
+<circle cx="350" cy="141" r="5" fill="#689bd4"/>
+<text class="primary" x="365" y="146" font-size="15">TypeScript</text>
+<text class="primary" x="708" y="146" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">11.97%</text>
+<path d="M 165 176 L 57.10156 180.68268 A 108 108 0 0 1 76.98241 113.41483 Z" fill="#c688a6"/>
+<circle cx="350" cy="165" r="5" fill="#c688a6"/>
+<text class="primary" x="365" y="170" font-size="15">Objective-C</text>
+<text class="primary" x="708" y="170" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">10.53%</text>
+<path d="M 165 176 L 76.98241 113.41483 A 108 108 0 0 1 106.45851 85.24266 Z" fill="#68a9a1"/>
+<circle cx="350" cy="189" r="5" fill="#68a9a1"/>
+<text class="primary" x="365" y="194" font-size="15">Java</text>
+<text class="primary" x="708" y="194" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">6.04%</text>
+<path d="M 165 176 L 106.45851 85.24266 A 108 108 0 0 1 143.11641 70.24033 Z" fill="#9aaf78"/>
+<circle cx="350" cy="213" r="5" fill="#9aaf78"/>
+<text class="primary" x="365" y="218" font-size="15">QML</text>
+<text class="primary" x="708" y="218" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">5.87%</text>
+<path d="M 165 176 L 143.11641 70.24033 A 108 108 0 0 1 152.22382 68.75836 Z" fill="#cd8783"/>
+<circle cx="350" cy="237" r="5" fill="#cd8783"/>
+<text class="primary" x="365" y="242" font-size="15">Python</text>
+<text class="primary" x="708" y="242" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">1.36%</text>
+<path d="M 165 176 L 152.22382 68.75836 A 108 108 0 0 1 159.53121 68.13855 Z" fill="#75acbe"/>
+<circle cx="350" cy="261" r="5" fill="#75acbe"/>
+<text class="primary" x="365" y="266" font-size="15">Shell</text>
+<text class="primary" x="708" y="266" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">1.08%</text>
+<path d="M 165 176 L 159.53121 68.13855 A 108 108 0 0 1 161.91505 68.04407 Z" fill="#b789b9"/>
+<circle cx="350" cy="285" r="5" fill="#b789b9"/>
+<text class="primary" x="365" y="290" font-size="15">C++</text>
+<text class="primary" x="708" y="290" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">0.35%</text>
+<path d="M 165 176 L 161.91505 68.04407 A 108 108 0 0 1 165.00000 68.00000 Z" fill="#8e9aa8"/>
+<circle cx="350" cy="309" r="5" fill="#8e9aa8"/>
+<text class="secondary" x="365" y="314" font-size="15">Other</text>
+<text class="secondary" x="708" y="314" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">0.45%</text>
+<circle class="surface" cx="165" cy="176" r="73"/>
+<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">8</text>
+<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Repositories</text>
 </g>
 </svg>
