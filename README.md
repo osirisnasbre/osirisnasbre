@@ -97,3 +97,9 @@
 ![macOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=macOS&color=303030&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)
+
+## Most Used Languages
+
+Top 10 by bytes detected by GitHub across 8 repositories. “Other” groups the remaining languages.
+
+![CSS 34.83%, HTML 14.89%, JavaScript 12.64%, TypeScript 11.98%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.31%, Shell 1.08%, C++ 0.35%, Other 0.45%](assets/top-languages.svg)
