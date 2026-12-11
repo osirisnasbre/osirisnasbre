@@ -5,49 +5,58 @@
           .surface { fill: #151b23; }
           .border { fill: none; stroke: #303844; }
           .primary { fill: #edf2f7; }
+          .guide-outline { stroke: none; }
+          .arrow { fill: #fff; }
           .secondary { fill: #a8b4c4; }
           @media (prefers-color-scheme: light) {
             .surface { fill: #f6f8fa; }
             .border { stroke: #d0d7de; }
             .primary { fill: #1f2328; }
+            .guide-outline, .arrow { stroke: #59636e; }
             .secondary { fill: #59636e; }
           }
         </style>
 <rect class="surface" x="0.5" y="0.5" width="743" height="351" rx="15"/>
 <rect class="border" x="0.5" y="0.5" width="743" height="351" rx="15"/>
 <g font-family="system-ui, Segoe UI, sans-serif">
-<path d="M 372 176 L 372.00000 73.00000 A 103 103 0 0 1 456.05327 235.53191 Z" fill="#b580ff"/>
-<path d="M 372 176 L 456.05327 235.53191 A 103 103 0 0 1 374.03377 278.97992 Z" fill="#ff7847"/>
-<path d="M 372 176 L 374.03377 278.97992 A 103 103 0 0 1 299.99392 249.64866 Z" fill="#ffe744"/>
-<path d="M 372 176 L 299.99392 249.64866 A 103 103 0 0 1 269.10304 180.60614 Z" fill="#38b6ff"/>
-<path d="M 372 176 L 269.10304 180.60614 A 103 103 0 0 1 287.96453 116.44298 Z" fill="#ff58ad"/>
-<path d="M 372 176 L 287.96453 116.44298 A 103 103 0 0 1 372.00000 73.00000 Z" fill="#26efae"/>
+<path d="M 372 176 L 302.90236 99.61599 A 103 103 0 0 1 474.27029 163.76121 Z" fill="#b580ff"/>
+<path d="M 372 176 L 474.27029 163.76121 A 103 103 0 0 1 442.59239 251.00476 Z" fill="#ff7847"/>
+<path d="M 372 176 L 442.59239 251.00476 A 103 103 0 0 1 368.00811 278.92262 Z" fill="#ffe744"/>
+<path d="M 372 176 L 368.00811 278.92262 A 103 103 0 0 1 298.78244 248.44438 Z" fill="#38b6ff"/>
+<path d="M 372 176 L 298.78244 248.44438 A 103 103 0 0 1 269.72606 188.20824 Z" fill="#ff58ad"/>
+<path d="M 372 176 L 269.72606 188.20824 A 103 103 0 0 1 302.90236 99.61599 Z" fill="#26efae"/>
 <circle class="surface" cx="372" cy="176" r="69"/>
 <text class="primary" x="372" y="177" text-anchor="middle" font-size="29" font-weight="650">Top 5</text>
 <text class="secondary" x="372" y="198" text-anchor="middle" font-size="13">Languages</text>
-<polyline points="324.69975 84.50308 318.27059 72.06660 235 72.07 211 72.07" fill="none" stroke="#26efae" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="211" cy="72.07" r="2.5" fill="#26efae"/>
-<text class="primary" x="202" y="69.07" text-anchor="end" font-size="16" font-weight="600">Other</text>
-<text class="secondary" x="202" y="86.07" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">15.19%</text>
-<polyline points="273.18117 146.95110 259.74948 143.00270 235 143.00 211 143.00" fill="none" stroke="#ff58ad" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="211" cy="143.00" r="2.5" fill="#ff58ad"/>
-<text class="primary" x="202" y="140.00" text-anchor="end" font-size="16" font-weight="600">Objective-C</text>
-<text class="secondary" x="202" y="157.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">10.52%</text>
-<polyline points="277.98146 218.06560 265.20225 223.78326 235 223.78 211 223.78" fill="none" stroke="#38b6ff" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="211" cy="223.78" r="2.5" fill="#38b6ff"/>
-<text class="primary" x="202" y="220.78" text-anchor="end" font-size="16" font-weight="600">TypeScript</text>
-<text class="secondary" x="202" y="237.78" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">11.97%</text>
-<polyline points="334.06437 271.75953 328.90808 284.77539 235 284.78 211 284.78" fill="none" stroke="#ffe744" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="211" cy="284.78" r="2.5" fill="#ffe744"/>
-<text class="primary" x="202" y="281.78" text-anchor="end" font-size="16" font-weight="600">JavaScript</text>
-<text class="secondary" x="202" y="298.78" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">12.63%</text>
-<polyline points="463.48985 128.68609 475.92537 122.25507 509 122.26 533 122.26" fill="none" stroke="#b580ff" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="533" cy="122.26" r="2.5" fill="#b580ff"/>
-<text class="primary" x="542" y="119.26" text-anchor="start" font-size="16" font-weight="600">CSS</text>
-<text class="secondary" x="542" y="136.26" text-anchor="start" font-family="ui-monospace, monospace" font-size="14">34.81%</text>
-<polyline points="420.21490 267.01826 426.76838 279.38967 509 279.39 533 279.39" fill="none" stroke="#ff7847" stroke-width="1.5" stroke-linejoin="round"/>
-<circle cx="533" cy="279.39" r="2.5" fill="#ff7847"/>
-<text class="primary" x="542" y="276.39" text-anchor="start" font-size="16" font-weight="600">HTML</text>
-<text class="secondary" x="542" y="293.39" text-anchor="start" font-family="ui-monospace, monospace" font-size="14">14.88%</text>
+<polyline class="guide-outline" points="275.54171 139.87800 262.43088 134.96821 235 94.00 211 94.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="275.54171 139.87800 262.43088 134.96821 235 94.00 211 94.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 211 94.00 l 7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="202" y="91.00" text-anchor="end" font-size="16" font-weight="600">Other</text>
+<text class="secondary" x="202" y="108.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">15.19%</text>
+<polyline class="guide-outline" points="279.22923 220.75025 266.61961 226.83281 235 176.00 211 176.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="279.22923 220.75025 266.61961 226.83281 235 176.00 211 176.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 211 176.00 l 7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="202" y="173.00" text-anchor="end" font-size="16" font-weight="600">Objective-C</text>
+<text class="secondary" x="202" y="190.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">10.52%</text>
+<polyline class="guide-outline" points="330.49632 270.26794 324.85504 283.08106 235 258.00 211 258.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="330.49632 270.26794 324.85504 283.08106 235 258.00 211 258.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 211 258.00 l 7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="202" y="255.00" text-anchor="end" font-size="16" font-weight="600">TypeScript</text>
+<text class="secondary" x="202" y="272.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">11.97%</text>
+<polyline class="guide-outline" points="408.10759 79.53632 413.01542 66.42475 509 94.00 533 94.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="408.10759 79.53632 413.01542 66.42475 509 94.00 533 94.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 533 94.00 l -7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="542" y="91.00" text-anchor="start" font-size="16" font-weight="600">CSS</text>
+<text class="secondary" x="542" y="108.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="14">34.81%</text>
+<polyline class="guide-outline" points="468.81547 211.15344 481.97486 215.93157 509 176.00 533 176.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="468.81547 211.15344 481.97486 215.93157 509 176.00 533 176.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 533 176.00 l -7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="542" y="173.00" text-anchor="start" font-size="16" font-weight="600">HTML</text>
+<text class="secondary" x="542" y="190.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="14">14.88%</text>
+<polyline class="guide-outline" points="408.10759 272.46368 413.01542 285.57525 509 258.00 533 258.00" fill="none" stroke-width="3" stroke-linejoin="round"/>
+<polyline points="408.10759 272.46368 413.01542 285.57525 509 258.00 533 258.00" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>
+<path class="arrow" d="M 533 258.00 l -7 -4 v 8 Z" stroke-width="0.8"/>
+<text class="primary" x="542" y="255.00" text-anchor="start" font-size="16" font-weight="600">JavaScript</text>
+<text class="secondary" x="542" y="272.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="14">12.63%</text>
 </g>
 </svg>

@@ -58,8 +58,21 @@ def language_chart(repositories):
         rows.append(('Other', other))
     colors = ['#b580ff', '#ff7847', '#ffe744', '#38b6ff', '#ff58ad']
 
+    middles = []
+    offset = 0
+    for _, size in rows:
+        middles.append((offset + size / 2) / total)
+        offset += size
+    cuts = sorted({0, .5, *(middle % .5 for middle in middles)})
+    rotations = [
+        (right - left, (left + right) / 2)
+        for left, right in zip(cuts, cuts[1:])
+        if abs(2 * sum((middle - (left + right) / 2) % 1 < .5 for middle in middles) - len(rows)) <= 1
+    ]
+    rotation = max(rotations, default=(0, 0))[1]
+
     def point(turn, radius=103):
-        angle = (turn - .25) * tau
+        angle = (turn - rotation - .25) * tau
         return 372 + radius * cos(angle), 176 + radius * sin(angle)
 
     def coordinates(point):
@@ -74,11 +87,14 @@ def language_chart(repositories):
           .surface { fill: #151b23; }
           .border { fill: none; stroke: #303844; }
           .primary { fill: #edf2f7; }
+          .guide-outline { stroke: none; }
+          .arrow { fill: #fff; }
           .secondary { fill: #a8b4c4; }
           @media (prefers-color-scheme: light) {
             .surface { fill: #f6f8fa; }
             .border { stroke: #d0d7de; }
             .primary { fill: #1f2328; }
+            .guide-outline, .arrow { stroke: #59636e; }
             .secondary { fill: #59636e; }
           }
         </style>""",
@@ -105,8 +121,8 @@ def language_chart(repositories):
             middle = (start + end) / 2
         edge = point(middle)
         elbow = point(middle, 117)
-        side = 1 if edge[0] >= 372 else -1
-        labels[side].append((edge, elbow, name, size, color))
+        side = 1 if (middle - rotation) % 1 < .5 else -1
+        labels[side].append((edge, elbow, name, size))
 
     if rows:
         svg.extend([
@@ -117,18 +133,16 @@ def language_chart(repositories):
     for side, entries in labels.items():
         entries.sort(key=lambda entry: entry[1][1])
         anchor = 'start' if side == 1 else 'end'
-        previous_y = 0
-        for index, (edge, elbow, name, size, color) in enumerate(entries):
-            upper_limit = 307 - (len(entries) - index - 1) * 43
-            y = max(45, previous_y + 43, min(elbow[1], upper_limit))
-            previous_y = y
+        for index, (edge, elbow, name, size) in enumerate(entries):
+            y = 176 + (index - (len(entries) - 1) / 2) * 82
             knee_x = 372 + side * 137
             end_x = 372 + side * 161
             text_x = end_x + side * 9
             points = f'{coordinates(edge)} {coordinates(elbow)} {knee_x} {y:.2f} {end_x} {y:.2f}'
             svg.extend([
-                f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="1.5" stroke-linejoin="round"/>',
-                f'<circle cx="{end_x}" cy="{y:.2f}" r="2.5" fill="{color}"/>',
+                f'<polyline class="guide-outline" points="{points}" fill="none" stroke-width="3" stroke-linejoin="round"/>',
+                f'<polyline points="{points}" fill="none" stroke="#fff" stroke-width="1.5" stroke-linejoin="round"/>',
+                f'<path class="arrow" d="M {end_x} {y:.2f} l {-7 * side} -4 v 8 Z" stroke-width="0.8"/>',
                 f'<text class="primary" x="{text_x}" y="{y - 3:.2f}" text-anchor="{anchor}" font-size="16" font-weight="600">{escape(name)}</text>',
                 f'<text class="secondary" x="{text_x}" y="{y + 14:.2f}" text-anchor="{anchor}" font-family="ui-monospace, monospace" font-size="14">{size / total:.2%}</text>',
             ])
