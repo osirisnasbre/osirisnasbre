@@ -125,16 +125,21 @@ for theme, bg, text, label, value, dim, green, red in [
 
     dot = span('. ', dim)
     divider = span(' | ', text)
+    line_width = 75
+    left_width = 33
+    right_width = line_width - len('.  | ') - left_width
+    annual = f' ({contributions_by_year.get(current_year, 0):,} in {current_year})'
+    changes = f' ({added:,}+, {removed:,}-)'
     rows = [
-        dot + metric('Repos:', len(owned), 33)
-        + divider + metric('Stars:', stars, 22),
-        dot + metric('Commits:', commits, 33)
-        + divider + metric('Followers:', followers, 22),
-        dot + metric('PRs merged:', merged_prs, 21)
-        + divider + metric('Contributions:', sum(contributions_by_year.values()), 22)
-        + span(f' ({contributions_by_year.get(current_year, 0):,} in {current_year})', value),
-        dot + metric('Lines of Code on GitHub:', added - removed, 36) + span(' (', dim)
-        + span(f'{added:,}+', green) + span(', ', text)
+        dot + metric('Repos:', len(owned), left_width)
+        + divider + metric('Stars:', stars, right_width),
+        dot + metric('Commits:', commits, left_width)
+        + divider + metric('Followers:', followers, right_width),
+        dot + metric('PRs merged:', merged_prs, left_width)
+        + divider + metric('Contributions:', sum(contributions_by_year.values()), right_width - len(annual))
+        + span(annual, value),
+        dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
+        + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', text),
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
@@ -153,7 +158,7 @@ for theme, bg, text, label, value, dim, green, red in [
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{43 + index * 19}">{dot}'
           f'{span(name + ":", label)}'
-          f'{span(" " + "." * (55 - len(name) - len(handle)) + " ", dim)}'
+          f'{span(" " + "." * (line_width - 5 - len(name) - len(handle)) + " ", dim)}'
           f'{span(handle, value)}</text>'
           for index, (name, handle) in enumerate(contacts)),
         '</g>',
@@ -164,4 +169,4 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v10-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v11-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
