@@ -116,4 +116,4 @@ for theme, bg, text, label, value, dim, green, red in [
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
         '</svg>',
     ]
-    (ROOT / f'github-stats-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'github-stats-v2-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
