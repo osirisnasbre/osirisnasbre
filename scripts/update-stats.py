@@ -56,7 +56,7 @@ def language_chart(repositories):
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
-    colors = ['#8962d0', '#e57953', '#e4b52e', '#4e9edb', '#cf6f9a']
+    colors = ['#b580ff', '#ff7847', '#ffe744', '#38b6ff', '#ff58ad']
 
     def point(turn):
         angle = (turn - .25) * tau
@@ -96,7 +96,7 @@ def language_chart(repositories):
 
     offset = 0
     for index, (name, size) in enumerate(rows):
-        color = '#8793a2' if name == 'Other' else colors[index]
+        color = '#26efae' if name == 'Other' else colors[index]
         start = offset / total
         offset += size
         end = offset / total
