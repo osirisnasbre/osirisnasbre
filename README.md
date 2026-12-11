@@ -7,10 +7,7 @@
 ### My Repository
 
 <a href="https://nasbre.com.br/osiris">
-  <picture>
-    <source media="(prefers-color-scheme: light)" srcset="./nasbre-gray.png">
-    <img src="./nasbre-white.png" alt="NASBRE" width="260">
-  </picture>
+  <img src="./assets/nasbre-logo.svg" alt="NASBRE" width="260">
 </a>
 
 ### Connect with me
