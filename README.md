@@ -1,7 +1,13 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./cat-dark.png">
-  <img alt="Gato em arte ASCII ao lado de um painel com meus interesses e projetos" src="./cat-light.png" width="850">
+  <img alt="Gato em arte ASCII ao lado de um painel pontilhado" src="./cat-light.png" width="850">
 </picture>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./github-stats-dark.svg">
+  <img alt="GitHub statistics: public repositories, stars, followers, profile commits and line changes" src="./github-stats-light.svg" width="850">
+</picture>
+
 
 <p>
   <samp>

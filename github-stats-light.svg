@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="150" viewBox="0 0 850 150" font-family="monospace" font-size="17">
+<rect width="850" height="150" rx="14" fill="#f6f8fa"/>
+<text x="22" y="32" fill="#24292f">- GitHub Stats</text>
+<path d="M171 26H825" stroke="#57606a"/>
+<text x="22" y="64" fill="#57606a">.</text><text x="39" y="64" fill="#953800">Public repos:</text><text x="388" y="64" fill="#0a3069" text-anchor="end">1</text><text x="423" y="64" fill="#57606a">|</text><text x="450" y="64" fill="#953800">Stars:</text><text x="825" y="64" fill="#0a3069" text-anchor="end">0</text>
+<text x="22" y="94" fill="#57606a">.</text><text x="39" y="94" fill="#953800">Profile commits:</text><text x="388" y="94" fill="#0a3069" text-anchor="end">5</text><text x="423" y="94" fill="#57606a">|</text><text x="450" y="94" fill="#953800">Followers:</text><text x="825" y="94" fill="#0a3069" text-anchor="end">2</text>
+<text x="22" y="124" fill="#57606a">.</text><text x="39" y="124" fill="#953800">Profile lines:</text><text x="388" y="124" fill="#0a3069" text-anchor="end">24</text><text x="423" y="124" fill="#57606a">|</text><text x="450" y="124" fill="#953800">Changes:</text><text x="825" y="124" fill="#0a3069" text-anchor="end">+63 / −39</text>
+</svg>
