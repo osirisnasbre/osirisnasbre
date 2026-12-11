@@ -58,9 +58,12 @@ def language_chart(repositories):
         rows.append(('Other', other))
     colors = ['#b580ff', '#ff7847', '#ffe744', '#38b6ff', '#ff58ad']
 
-    def point(turn):
+    def point(turn, radius=103):
         angle = (turn - .25) * tau
-        return f'{165 + 108*cos(angle):.5f} {176 + 108*sin(angle):.5f}'
+        return 372 + radius * cos(angle), 176 + radius * sin(angle)
+
+    def coordinates(point):
+        return f'{point[0]:.5f} {point[1]:.5f}'
 
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
@@ -83,41 +86,52 @@ def language_chart(repositories):
         '<rect class="border" x="0.5" y="0.5" width="743" height="351" rx="15"/>',
         '<g font-family="system-ui, Segoe UI, sans-serif">',
     ]
-    if rows:
-        svg.extend([
-            '<path class="border" d="M315 47V305 M343 86H708"/>',
-            '<g class="secondary" font-size="12" font-weight="600">',
-            '<text x="343" y="71">Language</text>',
-            '<text x="708" y="71" text-anchor="end">Share</text>',
-            '</g>',
-        ])
-    else:
+    if not rows:
         svg.append('<text class="primary" x="372" y="176" text-anchor="middle">No detected languages</text>')
 
     offset = 0
+    labels = {-1: [], 1: []}
     for index, (name, size) in enumerate(rows):
         color = '#26efae' if name == 'Other' else colors[index]
         start = offset / total
         offset += size
         end = offset / total
         if size == total:
-            svg.append(f'<circle cx="165" cy="176" r="108" fill="{color}"/>')
+            svg.append(f'<circle cx="372" cy="176" r="103" fill="{color}"/>')
+            middle = .25
         else:
             large = int(size * 2 > total)
-            svg.append(f'<path d="M 165 176 L {point(start)} A 108 108 0 {large} 1 {point(end)} Z" fill="{color}"/>')
-        y = 112 + index * 33
-        text_class = 'secondary' if name == 'Other' else 'primary'
-        svg.extend([
-            f'<circle cx="350" cy="{y - 5}" r="5" fill="{color}"/>',
-            f'<text class="{text_class}" x="365" y="{y}" font-size="15">{escape(name)}</text>',
-            f'<text class="{text_class}" x="708" y="{y}" text-anchor="end" font-family="ui-monospace, monospace" font-size="14">{size / total:.2%}</text>',
-        ])
+            svg.append(f'<path d="M 372 176 L {coordinates(point(start))} A 103 103 0 {large} 1 {coordinates(point(end))} Z" fill="{color}"/>')
+            middle = (start + end) / 2
+        edge = point(middle)
+        elbow = point(middle, 117)
+        side = 1 if edge[0] >= 372 else -1
+        labels[side].append((edge, elbow, name, size, color))
+
     if rows:
         svg.extend([
-            '<circle class="surface" cx="165" cy="176" r="73"/>',
-            f'<text class="primary" x="165" y="177" text-anchor="middle" font-size="33" font-weight="650">Top 5</text>',
-            '<text class="secondary" x="165" y="198" text-anchor="middle" font-size="13">Languages</text>',
+            '<circle class="surface" cx="372" cy="176" r="69"/>',
+            '<text class="primary" x="372" y="177" text-anchor="middle" font-size="29" font-weight="650">Top 5</text>',
+            '<text class="secondary" x="372" y="198" text-anchor="middle" font-size="13">Languages</text>',
         ])
+    for side, entries in labels.items():
+        entries.sort(key=lambda entry: entry[1][1])
+        anchor = 'start' if side == 1 else 'end'
+        previous_y = 0
+        for index, (edge, elbow, name, size, color) in enumerate(entries):
+            upper_limit = 307 - (len(entries) - index - 1) * 43
+            y = max(45, previous_y + 43, min(elbow[1], upper_limit))
+            previous_y = y
+            knee_x = 372 + side * 137
+            end_x = 372 + side * 161
+            text_x = end_x + side * 9
+            points = f'{coordinates(edge)} {coordinates(elbow)} {knee_x} {y:.2f} {end_x} {y:.2f}'
+            svg.extend([
+                f'<polyline points="{points}" fill="none" stroke="{color}" stroke-width="1.5" stroke-linejoin="round"/>',
+                f'<circle cx="{end_x}" cy="{y:.2f}" r="2.5" fill="{color}"/>',
+                f'<text class="primary" x="{text_x}" y="{y - 3:.2f}" text-anchor="{anchor}" font-size="16" font-weight="600">{escape(name)}</text>',
+                f'<text class="secondary" x="{text_x}" y="{y + 14:.2f}" text-anchor="{anchor}" font-family="ui-monospace, monospace" font-size="14">{size / total:.2%}</text>',
+            ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
 
