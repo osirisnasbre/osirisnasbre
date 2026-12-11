@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./cat-dark.png">
-  <img alt="Gato em arte ASCII ao lado de um painel pontilhado" src="./cat-light.png" width="850">
+  <source media="(prefers-color-scheme: dark)" srcset="./cat-stacked-dark.png">
+  <img alt="Gato em arte ASCII com um painel pontilhado abaixo" src="./cat-stacked-light.png" width="850">
 </picture>
 
 <picture>
