@@ -1,49 +1,49 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 744 360" width="744" height="360" role="img" aria-labelledby="title description">
 <title id="title">Top 10 languages</title>
-<desc id="description">Share of detected bytes across 8 repositories. CSS 34.83%, HTML 14.89%, JavaScript 12.64%, TypeScript 11.98%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.31%, Shell 1.08%, C++ 0.35%, Other 0.45%.</desc>
+<desc id="description">Share of detected bytes across 8 repositories. CSS 34.81%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.04%, QML 5.87%, Python 1.37%, Shell 1.08%, C++ 0.35%, Other 0.45%.</desc>
 <rect width="744" height="360" rx="16" fill="#161b22"/>
 <g font-family="ui-monospace, Menlo, Consolas, monospace" font-size="17" fill="#e6edf3">
-<path d="M 173 180 L 173.00000 61.00000 A 119 119 0 0 1 269.99675 248.93932 Z" fill="#a78bfa"/>
+<path d="M 173 180 L 173.00000 61.00000 A 119 119 0 0 1 270.08803 248.81071 Z" fill="#a78bfa"/>
 <rect x="341" y="42" width="14" height="14" rx="3" fill="#a78bfa"/>
 <text x="366" y="55">CSS</text>
-<text x="694" y="55" text-anchor="end">34.83%</text>
-<path d="M 173 180 L 269.99675 248.93932 A 119 119 0 0 1 175.07018 298.98199 Z" fill="#fb923c"/>
+<text x="694" y="55" text-anchor="end">34.81%</text>
+<path d="M 173 180 L 270.08803 248.81071 A 119 119 0 0 1 175.29526 298.97786 Z" fill="#fb923c"/>
 <rect x="341" y="67" width="14" height="14" rx="3" fill="#fb923c"/>
 <text x="366" y="80">HTML</text>
-<text x="694" y="80" text-anchor="end">14.89%</text>
-<path d="M 173 180 L 175.07018 298.98199 A 119 119 0 0 1 89.55815 264.84372 Z" fill="#facc15"/>
+<text x="694" y="80" text-anchor="end">14.88%</text>
+<path d="M 173 180 L 175.29526 298.97786 A 119 119 0 0 1 89.75970 265.04148 Z" fill="#facc15"/>
 <rect x="341" y="92" width="14" height="14" rx="3" fill="#facc15"/>
 <text x="366" y="105">JavaScript</text>
 <text x="694" y="105" text-anchor="end">12.64%</text>
-<path d="M 173 180 L 89.55815 264.84372 A 119 119 0 0 1 54.10109 184.90405 Z" fill="#60a5fa"/>
+<path d="M 173 180 L 89.75970 265.04148 A 119 119 0 0 1 54.11544 185.24033 Z" fill="#60a5fa"/>
 <rect x="341" y="117" width="14" height="14" rx="3" fill="#60a5fa"/>
 <text x="366" y="130">TypeScript</text>
-<text x="694" y="130" text-anchor="end">11.98%</text>
-<path d="M 173 180 L 54.10109 184.90405 A 119 119 0 0 1 76.18719 110.80261 Z" fill="#f472b6"/>
+<text x="694" y="130" text-anchor="end">11.97%</text>
+<path d="M 173 180 L 54.11544 185.24033 A 119 119 0 0 1 75.96424 111.11560 Z" fill="#f472b6"/>
 <rect x="341" y="142" width="14" height="14" rx="3" fill="#f472b6"/>
 <text x="366" y="155">Objective-C</text>
 <text x="694" y="155" text-anchor="end">10.53%</text>
-<path d="M 173 180 L 76.18719 110.80261 A 119 119 0 0 1 108.75908 79.82963 Z" fill="#2dd4bf"/>
+<path d="M 173 180 L 75.96424 111.11560 A 119 119 0 0 1 108.41294 80.05245 Z" fill="#2dd4bf"/>
 <rect x="341" y="167" width="14" height="14" rx="3" fill="#2dd4bf"/>
 <text x="366" y="180">Java</text>
-<text x="694" y="180" text-anchor="end">6.05%</text>
-<path d="M 173 180 L 108.75908 79.82963 A 119 119 0 0 1 149.21377 63.40148 Z" fill="#a3e635"/>
+<text x="694" y="180" text-anchor="end">6.04%</text>
+<path d="M 173 180 L 108.41294 80.05245 A 119 119 0 0 1 148.78453 63.48987 Z" fill="#a3e635"/>
 <rect x="341" y="192" width="14" height="14" rx="3" fill="#a3e635"/>
 <text x="366" y="205">QML</text>
 <text x="694" y="205" text-anchor="end">5.87%</text>
-<path d="M 173 180 L 149.21377 63.40148 A 119 119 0 0 1 158.91609 61.83637 Z" fill="#f87171"/>
+<path d="M 173 180 L 148.78453 63.48987 A 119 119 0 0 1 158.92458 61.83536 Z" fill="#f87171"/>
 <rect x="341" y="217" width="14" height="14" rx="3" fill="#f87171"/>
 <text x="366" y="230">Python</text>
-<text x="694" y="230" text-anchor="end">1.31%</text>
-<path d="M 173 180 L 158.91609 61.83637 A 119 119 0 0 1 166.97143 61.15280 Z" fill="#38bdf8"/>
+<text x="694" y="230" text-anchor="end">1.37%</text>
+<path d="M 173 180 L 158.92458 61.83536 A 119 119 0 0 1 166.97508 61.15262 Z" fill="#38bdf8"/>
 <rect x="341" y="242" width="14" height="14" rx="3" fill="#38bdf8"/>
 <text x="366" y="255">Shell</text>
 <text x="694" y="255" text-anchor="end">1.08%</text>
-<path d="M 173 180 L 166.97143 61.15280 A 119 119 0 0 1 169.59928 61.04860 Z" fill="#e879f9"/>
+<path d="M 173 180 L 166.97508 61.15262 A 119 119 0 0 1 169.60134 61.04854 Z" fill="#e879f9"/>
 <rect x="341" y="267" width="14" height="14" rx="3" fill="#e879f9"/>
 <text x="366" y="280">C++</text>
 <text x="694" y="280" text-anchor="end">0.35%</text>
-<path d="M 173 180 L 169.59928 61.04860 A 119 119 0 0 1 173.00000 61.00000 Z" fill="#94a3b8"/>
+<path d="M 173 180 L 169.60134 61.04854 A 119 119 0 0 1 173.00000 61.00000 Z" fill="#94a3b8"/>
 <rect x="341" y="292" width="14" height="14" rx="3" fill="#94a3b8"/>
 <text x="366" y="305">Other</text>
 <text x="694" y="305" text-anchor="end">0.45%</text>
