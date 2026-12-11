@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-dark.svg">
-  <img alt="Gato em arte ASCII, painel pontilhado e estatísticas do GitHub" src="./profile-card-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v2-dark.svg">
+  <img alt="Gato em arte ASCII, painel pontilhado, contatos e estatísticas do GitHub" src="./profile-card-v2-light.svg" width="100%">
 </picture>
 
 

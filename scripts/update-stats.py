@@ -82,6 +82,15 @@ for repo in repositories:
         added += commit['additions']
         removed += commit['deletions']
 
+contacts = [
+    ('Reddit', '@osirisnasbre'),
+    ('Instagram', '@osirisnasbre'),
+    ('X', '@osirisnasbre'),
+    ('LinkedIn', 'osirisnasbre'),
+    ('Discord', 'discord.gg/RagE6M4gUn'),
+    ('YouTube', '@osirisnasbre'),
+    ('NameMC', 'rx4d'),
+]
 for theme, bg, text, label, value, dim, green, red in [
     ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
     ('light', '#f6f8fa', '#24292f', '#953800', '#0a3069', '#57606a', '#1a7f37', '#cf222e'),
@@ -107,18 +116,27 @@ for theme, bg, text, label, value, dim, green, red in [
     ]
     cat_png = b64encode((ROOT / f'cat-stacked-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="790" viewBox="0 0 620 790" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="970" viewBox="0 0 620 970" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="790" rx="10" fill="{bg}"/>',
+        f'<rect width="620" height="970" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="699" href="data:image/png;base64,{cat_png}"/>',
         '<g transform="translate(0 686)">',
+        f'<text x="10" y="22" fill="{text}">- Contact</text>',
+        f'<path d="M108 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
+        *(f'<text x="10" y="{43 + index * 19}">{dot}'
+          f'{span(name + ":", label)}'
+          f'{span(" " + "." * (55 - len(name) - len(handle)) + " ", dim)}'
+          f'{span(handle, value)}</text>'
+          for index, (name, handle) in enumerate(contacts)),
+        '</g>',
+        '<g transform="translate(0 866)">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M157 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v2-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
