@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v13-dark.svg?v=larger-cat">
-  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="./profile-card-v13-light.svg?v=larger-cat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/refs/heads/main/profile-card-v13-dark.svg?v=larger-ascii-cat">
+  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/refs/heads/main/profile-card-v13-light.svg?v=larger-ascii-cat" width="100%">
 </picture>
 
 <br>
@@ -86,9 +86,9 @@
 ![Android](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)
 
-## Top Languages
+## Stats
 
-<img src="./assets/profile-language-bars.svg" width="400" alt="CSS 34.80%, HTML 14.87%, JavaScript 12.63%, TypeScript 11.96%, Objective-C 10.52%">
+<p><img src="./assets/profile-language-bars.svg" width="49%" alt="CSS 34.80%, HTML 14.87%, JavaScript 12.63%, TypeScript 11.96%, Objective-C 10.52%"> <img src="./assets/profile-contribution-streak.svg" width="49%" alt="GitHub contribution streak"></p>
 
 <p align="center">
   Visitor count<br>
