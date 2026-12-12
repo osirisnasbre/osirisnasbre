@@ -149,15 +149,15 @@ for theme, bg, text, label, value, dim, green, red in [
         f'<rect width="620" height="532" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
         '<g font-size="13">',
-        f'<text x="311" y="46" fill="{text}">- osiris@nasbre</text>',
-        f'<path d="M436 41H600" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="{311 if first else 327}" y="{y}">{dot if first else ""}{span(line, value)}</text>'
+        f'<text x="10" y="46" fill="{text}">- osiris@nasbre</text>',
+        f'<path d="M135 41H302" stroke="{text}" stroke-dasharray="6 1"/>',
+        *(f'<text x="{10 if first else 26}" y="{y}">{dot if first else ""}{span(line, value)}</text>'
           for y, first, line in (
               (70, True, 'I like Linux, iOS jailbreaking,'),
               (89, False, 'Minecraft servers, and'),
               (108, False, 'electromechanics.'),
-              (136, True, 'Sometimes I make websites and'),
-              (155, False, 'themes for apps.'),
+              (136, True, 'Sometimes I make websites and themes'),
+              (155, False, 'for apps.'),
               (183, True, '(Future mechanical engineer.)'),
           )),
         '</g>',
@@ -177,7 +177,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v14-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v15-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
 
 
 def streaks(days, today):
