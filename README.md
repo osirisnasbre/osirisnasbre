@@ -89,3 +89,8 @@
 ## Top Languages
 
 <img src="./assets/profile-language-bars.svg" width="400" alt="CSS 34.80%, HTML 14.87%, JavaScript 12.63%, TypeScript 11.96%, Objective-C 10.52%">
+
+<p align="center">
+  Visitor count<br>
+  <img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;length=7&amp;color=39ff14&amp;bg=000000" width="184" alt="Visitor count">
+</p>
