@@ -15,7 +15,7 @@
 <br clear="all">
 
 <details>
-<summary><strong>Tech Stack</strong></summary>
+<summary><picture><img align="middle" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
 ### Programming Languages
 
@@ -92,7 +92,7 @@
 </details>
 
 <details>
-<summary><strong>Stats</strong></summary>
+<summary><picture><img align="middle" src="./assets/profile-stats-heading.svg" width="160" height="30" alt="Stats"></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
 <picture><img src="./assets/profile-languages-contiguous.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%"></picture>
 
