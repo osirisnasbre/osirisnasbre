@@ -136,16 +136,16 @@ for theme, bg, text, label, value, dim, green, red in [
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="478" viewBox="0 0 620 478" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="502" viewBox="0 0 620 502" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="478" rx="10" fill="{bg}"/>',
-        f'<image x="0" y="0" width="620" height="244" href="data:image/png;base64,{cat_png}"/>',
-        *(f'<text x="268" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
+        f'<rect width="620" height="502" rx="10" fill="{bg}"/>',
+        f'<image x="0" y="0" width="620" height="268" href="data:image/png;base64,{cat_png}"/>',
+        *(f'<text x="294" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
           for y, line in zip((72, 85, 108, 138), ('I like Linux, iOS jailbreaking, Minecraft servers,', 'and electromechanics.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
-        '<g transform="translate(0 232)" font-size="13">',
+        '<g transform="translate(0 256)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{43 + index * 19}">{dot}'
@@ -154,7 +154,7 @@ for theme, bg, text, label, value, dim, green, red in [
           f'{span(handle, value)}</text>'
           for index, (name, handle) in enumerate(contacts)),
         '</g>',
-        '<g transform="translate(0 374)" font-size="13">',
+        '<g transform="translate(0 398)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M129 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
         *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
