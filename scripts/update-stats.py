@@ -1,9 +1,11 @@
 from base64 import b64encode
+from datetime import datetime, timedelta
 from html import escape
 import json
 import os
 from pathlib import Path
 from urllib.request import Request, urlopen
+from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
@@ -64,6 +66,8 @@ contributed = viewer['repositoriesContributedTo']['totalCount'] - len(owned)
 stars = sum(repo['stargazerCount'] for repo in owned)
 commits = added = removed = 0
 seen = set()
+commit_days = set()
+timezone = ZoneInfo('America/Sao_Paulo')
 for repo in repositories:
     branch = repo['defaultBranchRef']
     if branch is None:
@@ -75,7 +79,7 @@ for repo in repositories:
           object(oid:$tip) {
             ... on Commit {
               history(first:100, after:$cursor, author:{id:$author}) {
-                nodes { oid additions deletions messageHeadline }
+                nodes { oid additions deletions messageHeadline authoredDate }
                 pageInfo { hasNextPage endCursor }
               }
             }
@@ -88,6 +92,7 @@ for repo in repositories:
         if commit['oid'] in seen or commit['messageHeadline'] == 'Refresh GitHub profile stats':
             continue
         seen.add(commit['oid'])
+        commit_days.add(datetime.fromisoformat(commit['authoredDate']).astimezone(timezone).date())
         commits += 1
         added += commit['additions']
         removed += commit['deletions']
@@ -164,3 +169,39 @@ for theme, bg, text, label, value, dim, green, red in [
         '</svg>',
     ]
     (ROOT / f'profile-card-v14-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+
+
+def streaks(days, today):
+    runs = []
+    for day in sorted(day for day in days if day <= today):
+        if runs and day - runs[-1][-1] == timedelta(days=1):
+            runs[-1].append(day)
+        else:
+            runs.append([day])
+    longest = max(runs, key=len, default=[])
+    current = runs[-1] if runs and (today - runs[-1][-1]).days <= 1 else []
+    return current, longest
+
+
+def period(run):
+    if not run:
+        return 'No streak'
+    return f'{run[0]:%b %d} – {run[-1]:%b %d, %Y}'
+
+
+current, longest = streaks(commit_days, datetime.now(timezone).date())
+streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="300" viewBox="0 0 400 300" role="img" aria-label="Streak of authored GitHub commits">
+  <rect x=".5" y=".5" width="399" height="299" rx="14" fill="#161b22" stroke="#30363d"/>
+  <path d="M200 42V258" stroke="#616e7f"/>
+  <g font-family="system-ui,sans-serif" text-anchor="middle">
+    <circle cx="100" cy="105" r="49" fill="none" stroke="#ffa657" stroke-width="5"/>
+    <text x="100" y="119" font-size="40" font-weight="700" fill="#a5d6ff">{len(current)}</text>
+    <text x="300" y="119" font-size="40" font-weight="700" fill="#ffa657">{len(longest)}</text>
+    <text x="100" y="187" font-size="17" font-weight="600" fill="#a5d6ff">Current Streak</text>
+    <text x="300" y="187" font-size="17" font-weight="600" fill="#ffa657">Longest Streak</text>
+    <text x="100" y="217" font-size="13" fill="#c9d1d9">{period(current)}</text>
+    <text x="300" y="217" font-size="13" fill="#c9d1d9">{period(longest)}</text>
+  </g>
+</svg>
+"""
+(ROOT / 'assets/profile-contribution-streak.svg').write_text(streak_svg, encoding='utf-8')
