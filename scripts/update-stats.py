@@ -200,7 +200,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v18-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v19-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
 
 
 def streaks(days, today):
