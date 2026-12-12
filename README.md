@@ -98,7 +98,9 @@
 
 <picture><img src="./assets/profile-commit-hours-full-axis.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone"></picture>
 
-<picture><img src="./assets/profile-commit-distribution.svg" width="100%" alt="Commits by time of day and weekday in the America/Sao_Paulo time zone"></picture>
+<picture><img src="./assets/profile-commit-distribution.svg" width="100%" alt="Commits by time of day in the America/Sao_Paulo time zone"></picture>
+
+<picture><img src="./assets/profile-commit-weekdays.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
 
 <picture><img src="./assets/profile-streak-terminal.svg" width="100%" alt="GitHub contribution streak"></picture>
 

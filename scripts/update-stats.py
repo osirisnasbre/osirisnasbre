@@ -299,9 +299,11 @@ def render_commit_hours(counts):
 )
 
 
-def commit_distribution_panel(title, rows, top, title_end):
+def render_commit_distribution(title, rows, title_end):
     total = sum(count for _, count in rows)
+    top = 10.5
     height = 34 + len(rows) * 21
+    image_height = height + 25
     svg = [
         f'<rect x="9.5" y="{top}" width="831" height="{height}" rx="4" fill="none" stroke="#30363d"/>',
         f'<path d="M21 {top}H{title_end}" stroke="#0d1117" stroke-width="15"/>',
@@ -317,7 +319,16 @@ def commit_distribution_panel(title, rows, top, title_end):
             f'<rect x="353" y="{y - 10}" width="{343 * share:.2f}" height="10" fill="#ffba18"/>',
             f'<text x="815" y="{y}" text-anchor="end" fill="#8b949e">{share:.2%}</text>',
         ])
-    return '\n  '.join(svg)
+    panel = '\n  '.join(svg)
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="{image_height}" viewBox="0 0 850 {image_height}" role="img" aria-labelledby="title desc">
+  <title id="title">{title.capitalize()}</title>
+  <desc id="desc">Authored commits grouped by local time in America/Sao_Paulo. Each bar uses a 0 to 100 percent scale.</desc>
+  <rect width="850" height="{image_height}" fill="#0d1117"/>
+  <g font-family="monospace" font-size="13">
+  {panel}
+  </g>
+</svg>
+'''
 
 
 period_rows = [
@@ -330,14 +341,9 @@ weekday_rows = list(zip(
     ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'),
     commit_weekdays,
 ))
-activity_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="336" viewBox="0 0 850 336" role="img" aria-labelledby="title desc">
-  <title id="title">Commit activity by time of day and weekday</title>
-  <desc id="desc">Authored commits grouped by local time in America/Sao_Paulo. Each bar uses a 0 to 100 percent scale.</desc>
-  <rect width="850" height="336" fill="#0d1117"/>
-  <g font-family="monospace" font-size="13">
-  {commit_distribution_panel('commits by time of day', period_rows, 10.5, 210)}
-  {commit_distribution_panel('commits by weekday', weekday_rows, 143.5, 177)}
-  </g>
-</svg>
-'''
-(ROOT / 'assets/profile-commit-distribution.svg').write_text(activity_svg, encoding='utf-8')
+(ROOT / 'assets/profile-commit-distribution.svg').write_text(
+    render_commit_distribution('commits by time of day', period_rows, 210), encoding='utf-8'
+)
+(ROOT / 'assets/profile-commit-weekdays.svg').write_text(
+    render_commit_distribution('commits by weekday', weekday_rows, 177), encoding='utf-8'
+)
