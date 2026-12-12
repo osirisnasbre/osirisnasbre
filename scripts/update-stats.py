@@ -52,6 +52,10 @@ viewer = graphql("""
 if viewer['login'] != ACCOUNT:
     raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
 followers = viewer['followers']['totalCount']
+merged_prs = graphql(
+    'query($q:String!) { search(query:$q, type:ISSUE, first:1) { issueCount } }',
+    q=f'is:pr is:merged author:{ACCOUNT}',
+)['search']['issueCount']
 repositories = list(pages("""
 query($cursor:String) {
   viewer {
@@ -139,18 +143,19 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Stars:', stars, right_width),
         dot + metric('Commits:', commits, left_width)
         + divider + metric('Followers:', followers, right_width),
+        dot + metric('PRs merged:', merged_prs, line_width - len('. ')),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', dim),
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="532" viewBox="0 0 620 532" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="551" viewBox="0 0 620 551" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="532" rx="10" fill="{bg}"/>',
+        f'<rect width="620" height="551" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
         '<g font-size="13">',
         f'<text x="10" y="46" fill="{text}">- osiris@nasbre</text>',
@@ -177,7 +182,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '<g transform="translate(0 428)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M129 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81), rows)),
+        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81, 100), rows)),
         '</g>',
         '</svg>',
     ]
