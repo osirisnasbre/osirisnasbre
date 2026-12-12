@@ -82,7 +82,9 @@
 [![Framer](https://img.shields.io/static/v1?label=&style=flat&message=Framer&color=25282E&logo=framer&logoColor=white)](https://www.framer.com/)
 [![GIMP](https://img.shields.io/static/v1?label=&style=flat&message=GIMP&color=504637&logo=gimp&logoColor=white)](https://www.gimp.org/)
 [![Coolors](https://img.shields.io/static/v1?label=&style=flat&message=Coolors&color=005ACC)](https://coolors.co/)
-[![Adobe Lightroom](https://img.shields.io/static/v1?label=&style=flat&message=Adobe+Lightroom&color=102E44&logo=adobelightroom&logoColor=white)](https://www.adobe.com/products/photoshop-lightroom.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Adobe Lightroom](https://img.shields.io/static/v1?label=&style=flat&message=Adobe+Lightroom&color=102E44&logo=adobelightroom&logoColor=white)](https://www.adobe.com/products/photoshop-lightroom.html)
+[![Voicemeeter](https://img.shields.io/static/v1?label=&style=flat&message=Voicemeeter&color=265478)](https://vb-audio.com/Voicemeeter/)
+[![Adobe Audition](https://img.shields.io/static/v1?label=&style=flat&message=Adobe+Audition&color=17284F)](https://www.adobe.com/products/audition.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/smartphone.svg" width="18" height="18" alt=""></picture>&ensp;Mobile
 
