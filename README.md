@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v14-dark.svg">
-  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="./profile-card-v14-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v15-dark.svg">
+  <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v15-light.svg" width="100%">
 </picture>
 
 <br>
