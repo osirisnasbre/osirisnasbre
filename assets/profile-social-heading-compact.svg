@@ -4,6 +4,6 @@
     @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
   </style>
   <g font-family="system-ui, sans-serif" font-size="20" font-weight="600">
-    <text x="0" y="21">Connect with me</text>
+    <text x="0" y="32">Connect with me</text>
   </g>
 </svg>
