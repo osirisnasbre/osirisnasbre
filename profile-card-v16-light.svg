@@ -25,7 +25,7 @@
 <text x="10" y="22" fill="#24292f">- GitHub Stats</text>
 <path d="M129 17H600" stroke="#24292f" stroke-dasharray="6 1"/>
 <text x="10" y="43"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Repos:</tspan><tspan fill="#57606a"> ........................ </tspan><tspan fill="#0a3069">8</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Stars:</tspan><tspan fill="#57606a"> ............................ </tspan><tspan fill="#0a3069">8</tspan></text>
-<text x="10" y="62"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Commits:</tspan><tspan fill="#57606a"> .................... </tspan><tspan fill="#0a3069">369</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Followers:</tspan><tspan fill="#57606a"> ........................ </tspan><tspan fill="#0a3069">3</tspan></text>
-<text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Lines of Code on GitHub:</tspan><tspan fill="#57606a"> .................... </tspan><tspan fill="#0a3069">138,243</tspan><tspan fill="#57606a"> (</tspan><tspan fill="#1a7f37">148,590+</tspan><tspan fill="#24292f">, </tspan><tspan fill="#cf222e">10,347-</tspan><tspan fill="#57606a">)</tspan></text>
+<text x="10" y="62"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Commits:</tspan><tspan fill="#57606a"> .................... </tspan><tspan fill="#0a3069">380</tspan><tspan fill="#24292f"> | </tspan><tspan fill="#953800">Followers:</tspan><tspan fill="#57606a"> ........................ </tspan><tspan fill="#0a3069">3</tspan></text>
+<text x="10" y="81"><tspan fill="#57606a">. </tspan><tspan fill="#953800">Lines of Code on GitHub:</tspan><tspan fill="#57606a"> .................... </tspan><tspan fill="#0a3069">138,246</tspan><tspan fill="#57606a"> (</tspan><tspan fill="#1a7f37">148,685+</tspan><tspan fill="#24292f">, </tspan><tspan fill="#cf222e">10,439-</tspan><tspan fill="#57606a">)</tspan></text>
 </g>
 </svg>
