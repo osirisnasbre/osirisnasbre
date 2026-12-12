@@ -91,6 +91,8 @@
 
 </details>
 
+<br>
+
 <details open>
 <summary dir="rtl" title="Expand or collapse Stats"><picture><img align="left" src="./assets/profile-stats-heading.svg" width="160" height="30" alt="Stats"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
