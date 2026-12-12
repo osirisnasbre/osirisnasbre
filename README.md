@@ -3,8 +3,6 @@
   <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v18-light.svg" width="100%">
 </picture>
 
-<p><br></p>
-
 <p align="right">
   <picture><img align="left" src="./assets/profile-repository-heading-spaced.svg" width="260" alt="My Repository"></picture><picture><img align="right" src="./assets/profile-social-heading-spaced.svg" width="232" alt="Connect with me"></picture><br clear="all">
   <a href="https://nasbre.com.br/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="232"></a><picture><img align="left" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><picture><img align="left" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=7" width="304" alt="Open Spotify"></picture></a>
