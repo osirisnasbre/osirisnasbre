@@ -80,6 +80,7 @@ commits = added = removed = 0
 seen = set()
 daily_commits = Counter()
 commit_hours = [0] * 24
+commit_weekdays = [0] * 7
 timezone = ZoneInfo('America/Sao_Paulo')
 for repo in repositories:
     branch = repo['defaultBranchRef']
@@ -108,6 +109,7 @@ for repo in repositories:
         authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
         daily_commits[authored_at.date()] += 1
         commit_hours[authored_at.hour] += 1
+        commit_weekdays[authored_at.weekday()] += 1
         commits += 1
         added += commit['additions']
         removed += commit['deletions']
@@ -293,3 +295,47 @@ def render_commit_hours(counts):
 (ROOT / 'assets/profile-commit-hours-full-axis.svg').write_text(
     render_commit_hours(commit_hours), encoding='utf-8'
 )
+
+
+def commit_distribution_panel(title, rows, top, title_end):
+    total = sum(count for _, count in rows)
+    height = 34 + len(rows) * 21
+    svg = [
+        f'<rect x="9.5" y="{top}" width="831" height="{height}" rx="4" fill="none" stroke="#30363d"/>',
+        f'<path d="M21 {top}H{title_end}" stroke="#0d1117" stroke-width="15"/>',
+        f'<text x="29" y="{top + 5}" fill="#ffba18" font-weight="700">{title}</text>',
+    ]
+    for index, (label, count) in enumerate(rows):
+        y = top + 28 + index * 21
+        share = count / total if total else 0
+        svg.extend([
+            f'<text x="29" y="{y}" fill="#c9d1d9">{label}</text>',
+            f'<text x="325" y="{y}" text-anchor="end" fill="#c9d1d9">{count:,} commits</text>',
+            f'<rect x="353" y="{y - 10}" width="343" height="10" fill="#262e39"/>',
+            f'<rect x="353" y="{y - 10}" width="{343 * share:.2f}" height="10" fill="#ffba18"/>',
+            f'<text x="815" y="{y}" text-anchor="end" fill="#8b949e">{share:.2%}</text>',
+        ])
+    return '\n  '.join(svg)
+
+
+period_rows = [
+    ('Morning (06–11)', sum(commit_hours[6:12])),
+    ('Daytime (12–17)', sum(commit_hours[12:18])),
+    ('Evening (18–23)', sum(commit_hours[18:24])),
+    ('Night (00–05)', sum(commit_hours[:6])),
+]
+weekday_rows = list(zip(
+    ('Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'),
+    commit_weekdays,
+))
+activity_svg = f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="336" viewBox="0 0 850 336" role="img" aria-labelledby="title desc">
+  <title id="title">Commit activity by time of day and weekday</title>
+  <desc id="desc">Authored commits grouped by local time in America/Sao_Paulo. Each bar uses a 0 to 100 percent scale.</desc>
+  <rect width="850" height="336" fill="#0d1117"/>
+  <g font-family="monospace" font-size="13">
+  {commit_distribution_panel('commits by time of day', period_rows, 10.5, 210)}
+  {commit_distribution_panel('commits by weekday', weekday_rows, 143.5, 177)}
+  </g>
+</svg>
+'''
+(ROOT / 'assets/profile-commit-distribution.svg').write_text(activity_svg, encoding='utf-8')
