@@ -1,4 +1,5 @@
 from base64 import b64encode
+from collections import Counter
 from datetime import datetime, timedelta
 from html import escape
 import json
@@ -66,7 +67,7 @@ contributed = viewer['repositoriesContributedTo']['totalCount'] - len(owned)
 stars = sum(repo['stargazerCount'] for repo in owned)
 commits = added = removed = 0
 seen = set()
-commit_days = set()
+daily_commits = Counter()
 commit_hours = [0] * 24
 timezone = ZoneInfo('America/Sao_Paulo')
 for repo in repositories:
@@ -94,7 +95,7 @@ for repo in repositories:
             continue
         seen.add(commit['oid'])
         authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
-        commit_days.add(authored_at.date())
+        daily_commits[authored_at.date()] += 1
         commit_hours[authored_at.hour] += 1
         commits += 1
         added += commit['additions']
@@ -200,18 +201,28 @@ def period(run):
     return f'{run[0]:%b %d} – {run[-1]:%b %d, %Y}'
 
 
-current, longest = streaks(commit_days, datetime.now(timezone).date())
-streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214" viewBox="0 0 400 214" role="img" aria-label="Streak of authored GitHub commits">
-  <rect x=".5" y=".5" width="399" height="213" rx="14" fill="#161b22" stroke="#30363d"/>
-  <path d="M200 24V190" stroke="#616e7f"/>
+today = datetime.now(timezone).date()
+active_days = [day for day in daily_commits if day <= today]
+current, longest = streaks(active_days, today)
+busiest_day = max(active_days, key=lambda day: (daily_commits[day], day), default=None)
+busiest_count = daily_commits[busiest_day]
+busiest_date = f'{busiest_day:%b %d, %Y}' if busiest_day else 'No commits yet'
+streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252" viewBox="0 0 400 252" role="img" aria-label="Streak of authored GitHub commits">
+  <rect x=".5" y=".5" width="399" height="251" rx="14" fill="#161b22" stroke="#30363d"/>
+  <path d="M200 24V230 M24 167H376" stroke="#616e7f"/>
   <g font-family="system-ui,sans-serif" text-anchor="middle">
-    <circle cx="100" cy="72" r="35" fill="none" stroke="#ffa657" stroke-width="5"/>
-    <text x="100" y="83" font-size="32" font-weight="700" fill="#a5d6ff">{len(current)}</text>
-    <text x="300" y="83" font-size="32" font-weight="700" fill="#ffa657">{len(longest)}</text>
-    <text x="100" y="137" font-size="17" font-weight="600" fill="#a5d6ff">Current Streak</text>
-    <text x="300" y="137" font-size="17" font-weight="600" fill="#ffa657">Longest Streak</text>
-    <text x="100" y="163" font-size="13" fill="#c9d1d9">{period(current)}</text>
-    <text x="300" y="163" font-size="13" fill="#c9d1d9">{period(longest)}</text>
+    <circle cx="100" cy="67" r="31" fill="none" stroke="#ffa657" stroke-width="5"/>
+    <text x="100" y="78" font-size="32" font-weight="700" fill="#a5d6ff">{len(current)}</text>
+    <text x="300" y="78" font-size="32" font-weight="700" fill="#ffa657">{len(longest)}</text>
+    <text x="100" y="123" font-size="17" font-weight="600" fill="#a5d6ff">Current Streak</text>
+    <text x="300" y="123" font-size="17" font-weight="600" fill="#ffa657">Longest Streak</text>
+    <text x="100" y="147" font-size="13" fill="#c9d1d9">{period(current)}</text>
+    <text x="300" y="147" font-size="13" fill="#c9d1d9">{period(longest)}</text>
+    <text x="100" y="192" font-size="15" font-weight="600" fill="#a5d6ff">Most Active Day</text>
+    <text x="100" y="213" font-size="14" fill="#c9d1d9">{busiest_count:,} commits</text>
+    <text x="100" y="232" font-size="11" fill="#9da9b8">{busiest_date}</text>
+    <text x="300" y="192" font-size="15" font-weight="600" fill="#ffa657">Active Days</text>
+    <text x="300" y="219" font-size="20" font-weight="700" fill="#c9d1d9">{len(active_days):,}</text>
   </g>
 </svg>
 """
