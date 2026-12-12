@@ -232,32 +232,37 @@ streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252
 def render_commit_hours(counts):
     maximum = max(counts)
     peak = f'peak {counts.index(maximum):02}:00' if maximum else 'no commits'
-    bar_svg = []
+    bars = []
     for hour, count in enumerate(counts):
-        x = 44 + hour * 28
-        height = 64 * count / maximum if count else 2
-        color = '#ffa657' if count else '#30363d'
-        opacity = .45 + .55 * count / maximum if count else 1
-        bar_svg.append(
-            f'<rect x="{x}" y="{98-height:.2f}" width="21" height="{height:.2f}" '
+        x = 61 + hour * 31
+        height = 82 * count / maximum if count else 2
+        top = 99 - height
+        color = '#ffba18' if count else '#30363d'
+        opacity = .35 + .65 * count / maximum if count else 1
+        bars.append(
+            f'<rect x="{x}" y="{top:.2f}" width="23" height="{height:.2f}" '
             f'fill="{color}" opacity="{opacity:.3f}"><title>{hour:02}:00 · {count} commits</title></rect>'
         )
+        for y in range(19, 99, 16):
+            if top < y:
+                bars.append(f'<path d="M{x} {y}h23" stroke="#0d1117" stroke-opacity=".19"/>')
         if hour % 3 == 0:
-            bar_svg.append(f'<text x="{x}" y="113">{hour:02}</text>')
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="144" viewBox="0 0 760 144" role="img" aria-labelledby="title desc">
+            bars.append(f'<text x="{x}" y="112">{hour:02}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="138" viewBox="0 0 850 138" role="img" aria-labelledby="title desc">
   <title id="title">Commits by hour</title>
   <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. {', '.join(map(str, counts))}.</desc>
-  <rect x=".5" y="12" width="759" height="119" rx="8" fill="#161b22" stroke="#30363d"/>
-  <rect x="16" y="4" width="138" height="18" fill="#161b22"/>
-  <g font-family="monospace" font-size="12" fill="#9da9b8">
-    <text x="22" y="17" fill="#ffa657" font-weight="700">commits by hour</text>
-    {"".join(bar_svg)}
-    <text x="731" y="126" text-anchor="end">{peak} · America/Sao_Paulo</text>
+  <rect width="850" height="138" fill="#0d1117"/>
+  <rect x="9.5" y="10.5" width="831" height="113" rx="4" fill="none" stroke="#30363d"/>
+  <path d="M21 10.5H152 M589 123.5H832" stroke="#0d1117" stroke-width="15"/>
+  <g font-family="monospace" font-size="13" fill="#8b949e">
+    <text x="29" y="15" fill="#ffba18" font-weight="700">commits by hour</text>
+    {"".join(bars)}
+    <text x="831" y="128" text-anchor="end">{peak} · America/Sao_Paulo</text>
   </g>
 </svg>
 '''
 
 
-(ROOT / 'assets/profile-commit-hours.svg').write_text(
+(ROOT / 'assets/profile-commit-hours-terminal.svg').write_text(
     render_commit_hours(commit_hours), encoding='utf-8'
 )
