@@ -74,10 +74,15 @@
 [![Tailscale](https://img.shields.io/static/v1?label=&style=flat&message=Tailscale&color=242424&logo=tailscale&logoColor=white)](https://tailscale.com/)
 [![Crafty Controller](https://img.shields.io/static/v1?label=&style=flat&message=Crafty+Controller&color=25686D)](https://craftycontrol.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
-### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design
+### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design and Audiovisual
 
 [![Figma](https://img.shields.io/static/v1?label=&style=flat&message=Figma&color=242424&logo=figma&logoColor=white)](https://www.figma.com/)
-[![Inkscape](https://img.shields.io/static/v1?label=&style=flat&message=Inkscape&color=333333&logo=inkscape&logoColor=white)](https://inkscape.org/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Inkscape](https://img.shields.io/static/v1?label=&style=flat&message=Inkscape&color=333333&logo=inkscape&logoColor=white)](https://inkscape.org/)
+[![Sketch](https://img.shields.io/static/v1?label=&style=flat&message=Sketch&color=9A5D00&logo=sketch&logoColor=white)](https://www.sketch.com/)
+[![Framer](https://img.shields.io/static/v1?label=&style=flat&message=Framer&color=25282E&logo=framer&logoColor=white)](https://www.framer.com/)
+[![GIMP](https://img.shields.io/static/v1?label=&style=flat&message=GIMP&color=504637&logo=gimp&logoColor=white)](https://www.gimp.org/)
+[![Coolors](https://img.shields.io/static/v1?label=&style=flat&message=Coolors&color=005ACC)](https://coolors.co/)
+[![Adobe Lightroom](https://img.shields.io/static/v1?label=&style=flat&message=Adobe+Lightroom&color=102E44&logo=adobelightroom&logoColor=white)](https://www.adobe.com/products/photoshop-lightroom.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/smartphone.svg" width="18" height="18" alt=""></picture>&ensp;Mobile
 
