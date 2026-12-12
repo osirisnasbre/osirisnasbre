@@ -53,11 +53,14 @@ if viewer['login'] != ACCOUNT:
     raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
 followers = viewer['followers']['totalCount']
 activity = graphql("""
-query($prs:String!, $issues:String!) {
-  mergedPRs: search(query:$prs, type:ISSUE, first:1) { issueCount }
+query($prs:String!, $merged:String!, $issues:String!) {
+  authoredPRs: search(query:$prs, type:ISSUE, first:1) { issueCount }
+  mergedPRs: search(query:$merged, type:ISSUE, first:1) { issueCount }
   authoredIssues: search(query:$issues, type:ISSUE, first:1) { issueCount }
 }
-""", prs=f'is:pr is:merged author:{ACCOUNT}', issues=f'is:issue author:{ACCOUNT}')
+""", prs=f'is:pr author:{ACCOUNT}', merged=f'is:pr is:merged author:{ACCOUNT}',
+     issues=f'is:issue author:{ACCOUNT}')
+total_prs = activity['authoredPRs']['issueCount']
 merged_prs = activity['mergedPRs']['issueCount']
 issues = activity['authoredIssues']['issueCount']
 repositories = list(pages("""
@@ -142,11 +145,13 @@ for theme, bg, text, label, value, dim, green, red in [
             + span(' {', dim) + span('contributed:', label)
             + span(f' {contributed:,}', value) + span('}', dim)
         )
+    merged_suffix = f' ({merged_prs:,} merged)'
     rows = [
         dot + repo_metric
         + divider + metric('Commits:', commits, right_width),
         dot + metric('Stars:', stars, left_width)
-        + divider + metric("PR's:", merged_prs, right_width),
+        + divider + metric('PR:', total_prs, right_width - len(merged_suffix))
+        + span(merged_suffix, dim),
         dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
