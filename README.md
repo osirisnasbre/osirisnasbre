@@ -85,3 +85,7 @@
 ![macOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=macOS&color=303030&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)
+
+## Top Languages
+
+<img src="./assets/profile-language-bars.svg" width="400" alt="CSS 34.80%, HTML 14.87%, JavaScript 12.63%, TypeScript 11.96%, Objective-C 10.52%">
