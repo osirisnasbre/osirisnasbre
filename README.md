@@ -15,7 +15,6 @@
 </p>
 
 <br clear="all">
-<p align="right"><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open">Spotify</a></p>
 
 ## Tech Stack
 
