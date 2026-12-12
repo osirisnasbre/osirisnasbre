@@ -183,6 +183,7 @@ for theme, bg, text, label, value, dim, green, red in [
               (183, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
+        (ROOT / "assets/profile-automation-led.svg").read_text(encoding="utf-8").strip(),
         '<g transform="translate(0 286)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
