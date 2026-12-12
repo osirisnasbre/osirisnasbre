@@ -6,11 +6,15 @@
 <p><br></p>
 
 <p>
-  <picture><img align="right" src="./assets/profile-uniform-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><br>
+  <picture><img align="right" src="./assets/profile-readable-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><br>
   <a href="https://nasbre.com.br/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="260"></a>
-  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/reddit.png" width="88" height="27" alt="Reddit"></a> <a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/instagram.png" width="107" height="27" alt="Instagram"></a> <a href="https://x.com/osirisnasbre"><img align="top" src="./assets/social/wordmarks/x.png" width="34" height="27" alt="X"></a><br>
-  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/linkedin.png" width="94" height="27" alt="LinkedIn"></a> <a href="https://discord.gg/RagE6M4gUn"><img align="top" src="./assets/social/wordmarks/discord.png" width="105" height="27" alt="Discord server"></a><br>
-  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.youtube.com/@osirisnasbre"><img align="top" src="./assets/social/wordmarks/youtube.png" width="95" height="27" alt="YouTube"></a> <a href="https://namemc.com/profile/rx4d"><img align="top" src="./assets/social/wordmarks/namemc.png" width="94" height="27" alt="NameMC"></a>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-stacked/reddit.png" width="112" height="31" alt="Reddit"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-stacked/instagram.png" width="112" height="31" alt="Instagram"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://x.com/osirisnasbre"><img align="top" src="./assets/social/wordmarks-stacked/x.png" width="112" height="31" alt="X"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="332" height="1" alt=""><a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-stacked/linkedin.png" width="112" height="31" alt="LinkedIn"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="332" height="1" alt=""><a href="https://discord.gg/RagE6M4gUn"><img align="top" src="./assets/social/wordmarks-stacked/discord.png" width="112" height="31" alt="Discord server"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="332" height="1" alt=""><a href="https://www.youtube.com/@osirisnasbre"><img align="top" src="./assets/social/wordmarks-stacked/youtube.png" width="112" height="31" alt="YouTube"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="332" height="1" alt=""><a href="https://namemc.com/profile/rx4d"><img align="top" src="./assets/social/wordmarks-stacked/namemc.png" width="112" height="31" alt="NameMC"></a>
 </p>
 
 <br clear="all">
