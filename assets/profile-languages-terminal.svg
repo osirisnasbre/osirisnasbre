@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="151" viewBox="0 0 850 151" role="img" aria-labelledby="title desc">
+  <title id="title">Languages</title>
+  <rect width="850" height="151" fill="#0d1117"/>
+  <rect x="9.5" y="10.5" width="831" height="126" rx="4" fill="none" stroke="#30363d"/>
+  <path d="M21 10.5H106 M680 136.5H832" stroke="#0d1117" stroke-width="15"/>
+  <g font-family="monospace" font-size="13">
+    <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>
+    <text x="29" y="49" fill="#c9d1d9">CSS</text>
+    <path d="M135 44.5h221" stroke="#30363d"/>
+    <rect x="135" y="36.5" width="221.00" height="15" fill="#ef487d"/>
+    <text x="410" y="49" text-anchor="end" fill="#8b949e">34.82%</text>
+    <text x="29" y="65" fill="#c9d1d9">HTML</text>
+    <path d="M135 60.5h221" stroke="#30363d"/>
+    <rect x="135" y="52.5" width="189.06" height="15" fill="#7152d6"/>
+    <text x="410" y="65" text-anchor="end" fill="#8b949e">14.88%</text>
+    <text x="29" y="81" fill="#c9d1d9">JavaScript</text>
+    <path d="M135 76.5h221" stroke="#30363d"/>
+    <rect x="135" y="68.5" width="182.94" height="15" fill="#357bc3"/>
+    <text x="410" y="81" text-anchor="end" fill="#8b949e">12.64%</text>
+    <text x="29" y="97" fill="#c9d1d9">TypeScript</text>
+    <path d="M135 92.5h221" stroke="#30363d"/>
+    <rect x="135" y="84.5" width="180.91" height="15" fill="#58a6a6"/>
+    <text x="410" y="97" text-anchor="end" fill="#8b949e">11.97%</text>
+    <text x="29" y="113" fill="#c9d1d9">Objective-C</text>
+    <path d="M135 108.5h221" stroke="#30363d"/>
+    <rect x="135" y="100.5" width="176.11" height="15" fill="#a1b769"/>
+    <text x="410" y="113" text-anchor="end" fill="#8b949e">10.53%</text>
+    <text x="29" y="129" fill="#c9d1d9">Java</text>
+    <path d="M135 124.5h221" stroke="#30363d"/>
+    <rect x="135" y="116.5" width="155.46" height="15" fill="#e0a777"/>
+    <text x="410" y="129" text-anchor="end" fill="#8b949e">6.05%</text>
+    <text x="442" y="49" fill="#c9d1d9">QML</text>
+    <path d="M548 44.5h221" stroke="#30363d"/>
+    <rect x="548" y="36.5" width="154.34" height="15" fill="#eb8e5e"/>
+    <text x="823" y="49" text-anchor="end" fill="#8b949e">5.87%</text>
+    <text x="442" y="65" fill="#c9d1d9">Python</text>
+    <path d="M548 60.5h221" stroke="#30363d"/>
+    <rect x="548" y="52.5" width="100.93" height="15" fill="#e64d29"/>
+    <text x="823" y="65" text-anchor="end" fill="#8b949e">1.35%</text>
+    <text x="442" y="81" fill="#c9d1d9">Shell</text>
+    <path d="M548 76.5h221" stroke="#30363d"/>
+    <rect x="548" y="68.5" width="93.15" height="15" fill="#b982ab"/>
+    <text x="823" y="81" text-anchor="end" fill="#8b949e">1.08%</text>
+    <text x="442" y="97" fill="#c9d1d9">C++</text>
+    <path d="M548 92.5h221" stroke="#30363d"/>
+    <rect x="548" y="84.5" width="56.77" height="15" fill="#7191a8"/>
+    <text x="823" y="97" text-anchor="end" fill="#8b949e">0.35%</text>
+    <text x="442" y="113" fill="#c9d1d9">Other</text>
+    <path d="M548 108.5h221" stroke="#30363d"/>
+    <rect x="548" y="100.5" width="64.34" height="15" fill="#8f99a4"/>
+    <text x="823" y="113" text-anchor="end" fill="#8b949e">0.45%</text>
+    <text x="831" y="141" text-anchor="end" fill="#8b949e">by bytes · log scale</text>
+  </g>
+  <desc id="desc">CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.35%, Shell 1.08%, C++ 0.35%, Other 0.45%</desc>
+</svg>
