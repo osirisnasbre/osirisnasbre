@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/refs/heads/main/profile-card-v13-dark.svg?v=larger-ascii-cat">
-  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/refs/heads/main/profile-card-v13-light.svg?v=larger-ascii-cat" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v14-dark.svg">
+  <img alt="Gato em arte ASCII ao lado do painel osiris@nasbre, contatos e estatísticas do GitHub" src="./profile-card-v14-light.svg" width="100%">
 </picture>
 
 <br>
