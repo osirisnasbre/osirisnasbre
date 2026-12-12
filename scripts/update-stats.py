@@ -143,7 +143,9 @@ for theme, bg, text, label, value, dim, green, red in [
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
         f'<rect width="620" height="532" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
-        *(f'<text x="326" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
+        *(f'<text x="326" y="{y}" font-size="8.8" fill="{dim}">.</text>'
+          for y in (72, 108, 138)),
+        *(f'<text x="337" y="{y}" font-size="8.8" fill="{value}">{escape(line)}</text>'
           for y, line in zip((72, 85, 108, 138), ('I like Linux, iOS jailbreaking, Minecraft servers,', 'and electromechanics.', 'Sometimes I make websites and themes for apps.', '(Future mechanical engineer.)'))),
         '<g transform="translate(0 286)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
