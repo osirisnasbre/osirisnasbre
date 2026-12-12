@@ -6,7 +6,7 @@
 <p><br></p>
 
 <p>
-  <picture><img align="right" src="./assets/profile-readable-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><br>
+  <picture><img align="right" src="./assets/profile-reference-style-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><br>
   <a href="https://nasbre.com.br/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="260"></a>
   <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-stacked/reddit.png" width="112" height="31" alt="Reddit"></a><br>
   <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-stacked/instagram.png" width="112" height="31" alt="Instagram"></a><br>
