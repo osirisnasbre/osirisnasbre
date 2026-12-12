@@ -78,7 +78,7 @@ def language_chart(repositories):
     def coordinates(point):
         return f'{point[0]:.5f} {point[1]:.5f}'
 
-    description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
+    description = ', '.join(name for name, _ in rows)
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="title description">',
         '<title id="title">Most used languages</title>',
@@ -121,7 +121,7 @@ def language_chart(repositories):
             middle = (start + end) / 2
         edge = point(middle)
         side = 1 if (middle - rotation) % 1 < .5 else -1
-        labels[side].append((edge, name, size))
+        labels[side].append((edge, name))
 
     if rows:
         svg.extend([
@@ -132,7 +132,7 @@ def language_chart(repositories):
     for side, entries in labels.items():
         entries.sort(key=lambda entry: entry[0][1])
         anchor = 'start' if side == 1 else 'end'
-        for index, (edge, name, size) in enumerate(entries):
+        for index, (edge, name) in enumerate(entries):
             y = 150 + (index - (len(entries) - 1) / 2) * 70
             end_x = 300 + side * 129
             text_x = end_x + side * 9
@@ -142,8 +142,7 @@ def language_chart(repositories):
                 f'<path class="guide-outline" d="{guide}" fill="none" stroke-width="3"/>',
                 f'<path d="{guide}" fill="none" stroke="#fff" stroke-width="1.5"/>',
                 f'<path class="arrow" d="M {end_x} {y:.2f} l {-6 * side} -3.5 v 7 Z" stroke-width="0.8"/>',
-                f'<text class="primary" x="{text_x}" y="{y - 3:.2f}" text-anchor="{anchor}" font-size="19" font-weight="600">{escape(name)}</text>',
-                f'<text class="secondary" x="{text_x}" y="{y + 14:.2f}" text-anchor="{anchor}" font-family="ui-monospace, monospace" font-size="17">{size / total:.2%}</text>',
+                f'<text class="primary" x="{text_x}" y="{y + 6:.2f}" text-anchor="{anchor}" font-size="19" font-weight="600">{escape(name)}</text>',
             ])
     return '\n'.join(svg + ['</g>', '</svg>']) + '\n'
 
