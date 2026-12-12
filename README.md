@@ -29,6 +29,7 @@
 [![C++](https://img.shields.io/static/v1?label=&style=flat&message=C%2B%2B&color=00599C&logo=cplusplus&logoColor=white)](https://isocpp.org/)
 [![Objective-C](https://img.shields.io/static/v1?label=&style=flat&message=Objective-C&color=484C54)](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
 [![GLSL](https://img.shields.io/static/v1?label=&style=flat&message=GLSL&color=326E93&logo=opengl&logoColor=white)](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![SQL](https://img.shields.io/static/v1?label=&style=flat&message=SQL&color=316192)](https://www.postgresql.org/docs/current/tutorial-sql.html)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/panels-top-left.svg" width="18" height="18" alt=""></picture>&ensp;Front-end & UI
 
@@ -40,6 +41,7 @@
 [![Tailwind CSS](https://img.shields.io/static/v1?label=&style=flat&message=Tailwind+CSS&color=087EA4&logo=tailwindcss&logoColor=white)](https://tailwindcss.com/)
 [![Framer Motion](https://img.shields.io/static/v1?label=&style=flat&message=Framer+Motion&color=5633C9&logo=framer&logoColor=white)](https://motion.dev/docs/react)
 [![Qt / QML](https://img.shields.io/static/v1?label=&style=flat&message=Qt+%2F+QML&color=237D43&logo=qt&logoColor=white)](https://doc.qt.io/qt-6/qmlreference.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Electron](https://img.shields.io/static/v1?label=&style=flat&message=Electron&color=273746&logo=electron&logoColor=9FEAF9)](https://www.electronjs.org/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/database.svg" width="18" height="18" alt=""></picture>&ensp;Databases
 
@@ -47,6 +49,7 @@
 [![MariaDB](https://img.shields.io/static/v1?label=&style=flat&message=MariaDB&color=493026&logo=mariadb&logoColor=white)](https://mariadb.org/)
 [![MySQL](https://img.shields.io/static/v1?label=&style=flat&message=MySQL&color=166087&logo=mysql&logoColor=white)](https://www.mysql.com/)
 [![Redis](https://img.shields.io/static/v1?label=&style=flat&message=Redis&color=A41E11&logo=redis&logoColor=white)](https://redis.io/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![SQLite](https://img.shields.io/static/v1?label=&style=flat&message=SQLite&color=0F5E85&logo=sqlite&logoColor=white)](https://www.sqlite.org/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Development Tools
 
@@ -57,6 +60,7 @@
 [![npm](https://img.shields.io/static/v1?label=&style=flat&message=npm&color=B82D31&logo=npm&logoColor=white)](https://docs.npmjs.com/)
 [![CMake](https://img.shields.io/static/v1?label=&style=flat&message=CMake&color=064F8C&logo=cmake&logoColor=white)](https://cmake.org/)
 [![Clang](https://img.shields.io/static/v1?label=&style=flat&message=Clang&color=294C63&logo=llvm&logoColor=white)](https://clang.llvm.org/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Arduino](https://img.shields.io/static/v1?label=&style=flat&message=Arduino&color=087F85&logo=arduino&logoColor=white)](https://www.arduino.cc/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/cloud.svg" width="18" height="18" alt=""></picture>&ensp;Cloud & Infrastructure
 
