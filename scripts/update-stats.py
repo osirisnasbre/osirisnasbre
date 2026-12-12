@@ -152,7 +152,7 @@ for theme, bg, text, label, value, dim, green, red in [
         dot + repo_metric
         + divider + metric('Commits:', commits, right_width),
         dot + metric('Stars:', stars, left_width)
-        + divider + metric('PR:', total_prs, right_width - len(merged_suffix))
+        + divider + metric("PR's:", total_prs, right_width - len(merged_suffix))
         + span(merged_suffix, dim),
         dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
