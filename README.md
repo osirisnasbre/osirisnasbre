@@ -12,7 +12,7 @@
   <a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/linkedin.png" width="112" height="35" alt="LinkedIn"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://nasbre.com.br/osiris"><img align="top" src="./assets/social/wordmarks-grid/nasbre.png" width="112" height="35" alt="NASBRE website"></a><br>
 </p>
 
-<br clear="all">
+<br clear="all"><br>
 
 <details open>
 <summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
