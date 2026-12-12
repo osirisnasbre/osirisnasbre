@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 300" width="600" height="300" role="img" aria-labelledby="title description">
 <title id="title">Most used languages</title>
-<desc id="description">Share of detected bytes across 8 repositories. CSS 34.81%, HTML 14.88%, JavaScript 12.63%, TypeScript 11.97%, Objective-C 10.52%, Other 15.19%.</desc>
+<desc id="description">Share of detected bytes across 8 repositories. CSS 34.80%, HTML 14.87%, JavaScript 12.63%, TypeScript 11.96%, Objective-C 10.52%, Other 15.21%.</desc>
 <style>
           .surface { fill: #151b23; }
           .border { fill: none; stroke: #303844; }
@@ -19,42 +19,42 @@
 <rect class="surface" x="0.5" y="0.5" width="599" height="299" rx="15"/>
 <rect class="border" x="0.5" y="0.5" width="599" height="299" rx="15"/>
 <g font-family="system-ui, Segoe UI, sans-serif">
-<path d="M 300 150 L 238.95257 82.51510 A 91 91 0 0 1 390.35530 139.18709 Z" fill="#b580ff"/>
-<path d="M 300 150 L 390.35530 139.18709 A 91 91 0 0 1 362.36803 216.26634 Z" fill="#ff7847"/>
-<path d="M 300 150 L 362.36803 216.26634 A 91 91 0 0 1 296.47319 240.93163 Z" fill="#ffe744"/>
-<path d="M 300 150 L 296.47319 240.93163 A 91 91 0 0 1 235.31264 214.00426 Z" fill="#38b6ff"/>
-<path d="M 300 150 L 235.31264 214.00426 A 91 91 0 0 1 209.64147 160.78592 Z" fill="#ff58ad"/>
-<path d="M 300 150 L 209.64147 160.78592 A 91 91 0 0 1 238.95257 82.51510 Z" fill="#26efae"/>
+<path d="M 300 150 L 238.99793 82.47409 A 91 91 0 0 1 390.35568 139.19022 Z" fill="#b580ff"/>
+<path d="M 300 150 L 390.35568 139.19022 A 91 91 0 0 1 362.38378 216.25152 Z" fill="#ff7847"/>
+<path d="M 300 150 L 362.38378 216.25152 A 91 91 0 0 1 296.51583 240.93328 Z" fill="#ffe744"/>
+<path d="M 300 150 L 296.51583 240.93328 A 91 91 0 0 1 235.35670 214.04876 Z" fill="#38b6ff"/>
+<path d="M 300 150 L 235.35670 214.04876 A 91 91 0 0 1 209.65100 160.86550 Z" fill="#ff58ad"/>
+<path d="M 300 150 L 209.65100 160.86550 A 91 91 0 0 1 238.99793 82.47409 Z" fill="#26efae"/>
 <circle class="surface" cx="300" cy="150" r="60"/>
 <text class="primary" x="300" y="151" text-anchor="middle" font-size="29" font-weight="650">Top 5</text>
 <text class="secondary" x="300" y="172" text-anchor="middle" font-size="13">Languages</text>
-<path class="guide-outline" d="M 214.77957 118.08638 H 185 V 80.00 H 171" fill="none" stroke-width="3"/>
-<path d="M 214.77957 118.08638 H 185 V 80.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
+<path class="guide-outline" d="M 214.77624 118.09528 H 185 V 80.00 H 171" fill="none" stroke-width="3"/>
+<path d="M 214.77624 118.09528 H 185 V 80.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 171 80.00 l 6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="162" y="77.00" text-anchor="end" font-size="19" font-weight="600">Other</text>
-<text class="secondary" x="162" y="94.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">15.19%</text>
-<path class="guide-outline" d="M 218.03748 189.53663 H 185 V 150.00 H 171" fill="none" stroke-width="3"/>
-<path d="M 218.03748 189.53663 H 185 V 150.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text class="secondary" x="162" y="94.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">15.21%</text>
+<path class="guide-outline" d="M 218.06852 189.60091 H 185 V 150.00 H 171" fill="none" stroke-width="3"/>
+<path d="M 218.06852 189.60091 H 185 V 150.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 171 150.00 l 6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="162" y="147.00" text-anchor="end" font-size="19" font-weight="600">Objective-C</text>
 <text class="secondary" x="162" y="164.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">10.52%</text>
-<path class="guide-outline" d="M 263.33170 233.28527 H 185 V 220.00 H 171" fill="none" stroke-width="3"/>
-<path d="M 263.33170 233.28527 H 185 V 220.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
+<path class="guide-outline" d="M 263.37989 233.30647 H 185 V 220.00 H 171" fill="none" stroke-width="3"/>
+<path d="M 263.37989 233.30647 H 185 V 220.00 H 171" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 171 220.00 l 6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="162" y="217.00" text-anchor="end" font-size="19" font-weight="600">TypeScript</text>
-<text class="secondary" x="162" y="234.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">11.97%</text>
-<path class="guide-outline" d="M 331.90088 64.77481 H 415 V 80.00 H 429" fill="none" stroke-width="3"/>
-<path d="M 331.90088 64.77481 H 415 V 80.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text class="secondary" x="162" y="234.00" text-anchor="end" font-family="ui-monospace, monospace" font-size="17">11.96%</text>
+<path class="guide-outline" d="M 331.93099 64.78608 H 415 V 80.00 H 429" fill="none" stroke-width="3"/>
+<path d="M 331.93099 64.78608 H 415 V 80.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 429 80.00 l -6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="438" y="77.00" text-anchor="start" font-size="19" font-weight="600">CSS</text>
-<text class="secondary" x="438" y="94.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="17">34.81%</text>
-<path class="guide-outline" d="M 385.53600 181.05789 H 415 V 150.00 H 429" fill="none" stroke-width="3"/>
-<path d="M 385.53600 181.05789 H 415 V 150.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text class="secondary" x="438" y="94.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="17">34.80%</text>
+<path class="guide-outline" d="M 385.53915 181.04921 H 415 V 150.00 H 429" fill="none" stroke-width="3"/>
+<path d="M 385.53915 181.04921 H 415 V 150.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 429 150.00 l -6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="438" y="147.00" text-anchor="start" font-size="19" font-weight="600">HTML</text>
-<text class="secondary" x="438" y="164.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="17">14.88%</text>
-<path class="guide-outline" d="M 331.90088 235.22519 H 415 V 220.00 H 429" fill="none" stroke-width="3"/>
-<path d="M 331.90088 235.22519 H 415 V 220.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
+<text class="secondary" x="438" y="164.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="17">14.87%</text>
+<path class="guide-outline" d="M 331.93099 235.21392 H 415 V 220.00 H 429" fill="none" stroke-width="3"/>
+<path d="M 331.93099 235.21392 H 415 V 220.00 H 429" fill="none" stroke="#fff" stroke-width="1.5"/>
 <path class="arrow" d="M 429 220.00 l -6 -3.5 v 7 Z" stroke-width="0.8"/>
 <text class="primary" x="438" y="217.00" text-anchor="start" font-size="19" font-weight="600">JavaScript</text>
 <text class="secondary" x="438" y="234.00" text-anchor="start" font-family="ui-monospace, monospace" font-size="17">12.63%</text>
