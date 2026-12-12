@@ -86,8 +86,7 @@
 [![Voicemeeter](https://img.shields.io/static/v1?label=&style=flat&message=Voicemeeter&color=265478)](https://vb-audio.com/Voicemeeter/)
 [![Adobe Audition](https://img.shields.io/static/v1?label=&style=flat&message=Adobe+Audition&color=17284F)](https://www.adobe.com/products/audition.html)
 [![Audacity](https://img.shields.io/static/v1?label=&style=flat&message=Audacity&color=263D97&logo=audacity&logoColor=white)](https://www.audacityteam.org/)
-[![FL Studio](https://img.shields.io/static/v1?label=&style=flat&message=FL+Studio&color=A54C14)](https://www.image-line.com/fl-studio/)
-[![Ableton Live](https://img.shields.io/static/v1?label=&style=flat&message=Ableton+Live&color=25282E&logo=abletonlive&logoColor=white)](https://www.ableton.com/en/live/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![FL Studio](https://img.shields.io/static/v1?label=&style=flat&message=FL+Studio&color=A54C14)](https://www.image-line.com/fl-studio/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/smartphone.svg" width="18" height="18" alt=""></picture>&ensp;Mobile
 
