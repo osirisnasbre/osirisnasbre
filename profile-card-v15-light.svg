@@ -6,12 +6,10 @@
 <g font-size="13">
 <text x="10" y="46" fill="#24292f">- osiris@nasbre</text>
 <path d="M135 41H302" stroke="#24292f" stroke-dasharray="6 1"/>
-<text x="10" y="70"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069">I like Linux, iOS jailbreaking,</tspan></text>
-<text x="26" y="89"><tspan fill="#0a3069">Minecraft servers, and</tspan></text>
-<text x="26" y="108"><tspan fill="#0a3069">electromechanics.</tspan></text>
-<text x="10" y="136"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069">Sometimes I make websites and themes</tspan></text>
-<text x="26" y="155"><tspan fill="#0a3069">for apps.</tspan></text>
-<text x="10" y="183"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069">(Future mechanical engineer.)</tspan></text>
+<text x="10" y="70" font-size="12"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069">I like Linux, iOS jailbreaking, Minecraft</tspan></text>
+<text x="24" y="89" font-size="12"><tspan fill="#0a3069">servers, and electromechanics.</tspan></text>
+<text x="10" y="117" font-size="12"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069" textLength="309" lengthAdjust="spacing">Sometimes I make websites and themes for apps.</tspan></text>
+<text x="10" y="145" font-size="12"><tspan fill="#57606a">. </tspan><tspan fill="#0a3069">(Future mechanical engineer.)</tspan></text>
 </g>
 <g transform="translate(0 286)" font-size="13">
 <text x="10" y="22" fill="#24292f">- Contact</text>
