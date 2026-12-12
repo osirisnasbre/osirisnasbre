@@ -6,11 +6,11 @@
 <g font-size="13">
 <text x="10" y="46" fill="#c9d1d9">- osiris@nasbre</text>
 <path d="M135 41H302" stroke="#c9d1d9" stroke-dasharray="6 1"/>
-<text x="10" y="70" font-size="12"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">I like Linux, iOS jailbreaking,</tspan></text>
-<text x="24" y="89" font-size="12"><tspan fill="#a5d6ff">Minecraft servers, automation,</tspan></text>
-<text x="24" y="108" font-size="12"><tspan fill="#a5d6ff">and electromechanics.</tspan></text>
-<text x="10" y="136" font-size="12"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">Sometimes I make websites and themes</tspan></text>
-<text x="24" y="155" font-size="12"><tspan fill="#a5d6ff">for apps.</tspan></text>
+<text x="10" y="70" font-size="12"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">I like Linux, Minecraft, automation,</tspan></text>
+<text x="24" y="89" font-size="12"><tspan fill="#a5d6ff">and electromechanics.</tspan></text>
+<text x="10" y="117" font-size="12"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">Sometimes I make websites, themes for</tspan></text>
+<text x="24" y="136" font-size="12"><tspan fill="#a5d6ff">apps, Minecraft servers, skins,</tspan></text>
+<text x="24" y="155" font-size="12"><tspan fill="#a5d6ff">mods and textures.</tspan></text>
 <text x="10" y="183" font-size="12"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">(Future mechanical engineer.)</tspan></text>
 </g>
 <svg x="26" y="222" width="237" height="44" viewBox="0 0 249 46" overflow="hidden" aria-label="This repository is updated daily by my own automation">
