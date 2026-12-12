@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="260" height="36" viewBox="0 0 260 36">
+<svg xmlns="http://www.w3.org/2000/svg" width="232" height="36" viewBox="0 0 232 36">
   <style>
     text { fill: #1f2328; }
     @media (prefers-color-scheme: dark) { text { fill: #f0f6fc; } }
   </style>
   <g font-family="system-ui, sans-serif" font-size="20" font-weight="600">
-    <text x="0" y="32">My Repository</text>
+    <text x="0" y="25">Connect with me</text>
   </g>
 </svg>
