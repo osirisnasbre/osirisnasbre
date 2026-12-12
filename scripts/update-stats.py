@@ -144,10 +144,10 @@ for theme, bg, text, label, value, dim, green, red in [
         )
     rows = [
         dot + repo_metric
-        + divider + metric('Stars:', stars, right_width),
-        dot + metric('Commits:', commits, left_width)
-        + divider + metric('Followers:', followers, right_width),
-        dot + metric('PRs merged:', merged_prs, left_width)
+        + divider + metric('Commits:', commits, right_width),
+        dot + metric('Stars:', stars, left_width)
+        + divider + metric("PR's:", merged_prs, right_width),
+        dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
