@@ -3,15 +3,17 @@
   <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v16-light.svg" width="100%">
 </picture>
 
-<br>
-
-<p><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><img align="top" src="./assets/profile-link-gap.svg" width="24" height="1" alt=""><picture><img align="top" src="./assets/profile-uniform-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture></p>
+<p><br></p>
 
 <p>
-  <a href="https://nasbre.com.br/osiris"><img align="top" src="./assets/nasbre-logo.svg" alt="NASBRE" width="260"></a><img align="top" src="./assets/profile-link-gap.svg" width="72" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" alt="Reddit" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/reddit.svg"></a> <a href="https://www.instagram.com/osirisnasbre/"><img align="top" alt="Instagram" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/instagram.svg"></a> <a href="https://x.com/osirisnasbre"><img align="top" alt="X" width="32" height="32" src="./assets/social/x.svg"></a> <a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" alt="LinkedIn" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/linkedin.svg"></a> <a href="https://discord.gg/RagE6M4gUn"><img align="top" alt="Discord server" width="32" height="32" src="./assets/social/discord.svg"></a> <a href="https://www.youtube.com/@osirisnasbre"><img align="top" alt="YouTube" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a> <a href="https://namemc.com/profile/rx4d"><img align="top" alt="NameMC" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
+  <picture><img align="right" src="./assets/profile-uniform-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><br>
+  <a href="https://nasbre.com.br/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="260"></a>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/reddit.png" width="88" height="27" alt="Reddit"></a> <a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/instagram.png" width="107" height="27" alt="Instagram"></a> <a href="https://x.com/osirisnasbre"><img align="top" src="./assets/social/wordmarks/x.png" width="34" height="27" alt="X"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" src="./assets/social/wordmarks/linkedin.png" width="94" height="27" alt="LinkedIn"></a> <a href="https://discord.gg/RagE6M4gUn"><img align="top" src="./assets/social/wordmarks/discord.png" width="105" height="27" alt="Discord server"></a><br>
+  <img align="top" src="./assets/profile-link-gap.svg" width="52" height="1" alt=""><a href="https://www.youtube.com/@osirisnasbre"><img align="top" src="./assets/social/wordmarks/youtube.png" width="95" height="27" alt="YouTube"></a> <a href="https://namemc.com/profile/rx4d"><img align="top" src="./assets/social/wordmarks/namemc.png" width="94" height="27" alt="NameMC"></a>
 </p>
 
-<br>
+<br clear="all">
 
 ## Tech Stack
 
