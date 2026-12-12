@@ -88,4 +88,6 @@
 
 ## Stats
 
-<p><img src="./assets/profile-language-bars.svg" width="49%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.35%, Shell 1.08%, C++ 0.35%, Other 0.45%"> <img src="./assets/profile-contribution-streak.svg" width="49%" alt="GitHub contribution streak"></p>
+<p><img src="./assets/profile-language-breakdown.svg" width="49%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.35%, Shell 1.08%, C++ 0.35%, Other 0.45%"> <img src="./assets/profile-contribution-streak.svg" width="49%" alt="GitHub contribution streak"></p>
+
+<img src="./assets/profile-commit-hours.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone">
