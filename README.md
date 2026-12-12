@@ -14,7 +14,8 @@
 
 <br clear="all">
 
-## Tech Stack
+<details>
+<summary><strong>Tech Stack</strong></summary>
 
 ### Programming Languages
 
@@ -88,7 +89,10 @@
 [![Android](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)](https://www.android.com/)
 [![iOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)](https://developer.apple.com/ios/)
 
-## Stats
+</details>
+
+<details>
+<summary><strong>Stats</strong></summary>
 
 <picture><img src="./assets/profile-languages-contiguous.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%"></picture>
 
@@ -97,3 +101,5 @@
 <picture><img src="./assets/profile-commit-distribution.svg" width="100%" alt="Commits by time of day and weekday in the America/Sao_Paulo time zone"></picture>
 
 <picture><img src="./assets/profile-streak-terminal.svg" width="100%" alt="GitHub contribution streak"></picture>
+
+</details>
