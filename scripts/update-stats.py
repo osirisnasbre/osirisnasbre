@@ -161,4 +161,4 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v13-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v14-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
