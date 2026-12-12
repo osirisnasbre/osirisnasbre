@@ -61,6 +61,7 @@
 
 ### Cloud & Infrastructure
 
+[![AWS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=AWS&color=232F3E)](https://aws.amazon.com/)
 [![Docker](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Docker&color=1261A0&logo=docker&logoColor=white)](https://www.docker.com/)
 [![ngrok](https://img.shields.io/static/v1?label=&style=for-the-badge&message=ngrok&color=19243D&logo=ngrok&logoColor=white)](https://ngrok.com/)
 [![Cloudflare](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Cloudflare&color=B45309&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
