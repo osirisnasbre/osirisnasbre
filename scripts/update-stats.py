@@ -256,9 +256,10 @@ def render_commit_hours(counts):
         for y in range(19, 99, 16):
             if top < y:
                 bars.append(f'<path d="M{x} {y}h23" stroke="#0d1117" stroke-opacity=".19"/>')
-        bars.append(
-            f'<text x="{x + 11.5}" y="116" text-anchor="middle" font-size="11">{hour:02}</text>'
-        )
+        if hour % 3 == 0:
+            bars.append(
+                f'<text x="{x + 11.5}" y="116" text-anchor="middle" font-size="11">{hour:02}</text>'
+            )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="146" viewBox="0 0 850 146" role="img" aria-labelledby="title desc">
   <title id="title">Commits by hour</title>
   <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. {', '.join(map(str, counts))}.</desc>
