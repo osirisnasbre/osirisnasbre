@@ -5,7 +5,7 @@
 
 <br>
 
-<p><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><img align="top" src="./assets/profile-link-gap.svg" width="24" height="1" alt=""><img align="top" src="./assets/profile-rounded-led.gif" width="249" alt="This repository is updated daily by my own automation"></p>
+<p><img align="top" src="./assets/profile-link-headings.svg" width="572" alt="My Repository and Connect with me"><img align="top" src="./assets/profile-link-gap.svg" width="24" height="1" alt=""><picture><img align="top" src="./assets/profile-rounded-led.gif" width="249" alt="This repository is updated daily by my own automation"></picture></p>
 
 <p>
   <a href="https://nasbre.com.br/osiris"><img align="top" src="./assets/nasbre-logo.svg" alt="NASBRE" width="260"></a><img align="top" src="./assets/profile-link-gap.svg" width="72" height="1" alt=""><a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" alt="Reddit" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/reddit.svg"></a> <a href="https://www.instagram.com/osirisnasbre/"><img align="top" alt="Instagram" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/instagram.svg"></a> <a href="https://x.com/osirisnasbre"><img align="top" alt="X" width="32" height="32" src="./assets/social/x.svg"></a> <a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" alt="LinkedIn" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/linkedin.svg"></a> <a href="https://discord.gg/RagE6M4gUn"><img align="top" alt="Discord server" width="32" height="32" src="./assets/social/discord.svg"></a> <a href="https://www.youtube.com/@osirisnasbre"><img align="top" alt="YouTube" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/youtube.svg"></a> <a href="https://namemc.com/profile/rx4d"><img align="top" alt="NameMC" width="32" height="32" src="https://raw.githubusercontent.com/edent/SuperTinyIcons/master/images/svg/minecraft.svg"></a>
@@ -17,16 +17,16 @@
 
 ### Programming Languages
 
-![TypeScript](https://img.shields.io/static/v1?label=&style=for-the-badge&message=TypeScript&color=3178C6&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/static/v1?label=&style=for-the-badge&message=JavaScript&color=323330&logo=javascript&logoColor=F7DF1E)
-![Python](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Python&color=3776AB&logo=python&logoColor=white)
-![Java](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Java&color=A14700&logo=openjdk&logoColor=white)
-![PHP](https://img.shields.io/static/v1?label=&style=for-the-badge&message=PHP&color=555C8D&logo=php&logoColor=white)
-![Bash](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Bash&color=303846&logo=gnubash&logoColor=white)
-![C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C&color=A8B9CC&logo=c&logoColor=252A34)
-![C++](https://img.shields.io/static/v1?label=&style=for-the-badge&message=C%2B%2B&color=00599C&logo=cplusplus&logoColor=white)
-![Objective-C](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Objective-C&color=484C54)
-![GLSL](https://img.shields.io/static/v1?label=&style=for-the-badge&message=GLSL&color=326E93&logo=opengl&logoColor=white)
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=TypeScript&amp;color=3178C6&amp;logo=typescript&amp;logoColor=white" alt="TypeScript"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=JavaScript&amp;color=323330&amp;logo=javascript&amp;logoColor=F7DF1E" alt="JavaScript"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=Python&amp;color=3776AB&amp;logo=python&amp;logoColor=white" alt="Python"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=Java&amp;color=A14700&amp;logo=openjdk&amp;logoColor=white" alt="Java"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=PHP&amp;color=555C8D&amp;logo=php&amp;logoColor=white" alt="PHP"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=Bash&amp;color=303846&amp;logo=gnubash&amp;logoColor=white" alt="Bash"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=C&amp;color=A8B9CC&amp;logo=c&amp;logoColor=252A34" alt="C"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=C%2B%2B&amp;color=00599C&amp;logo=cplusplus&amp;logoColor=white" alt="C++"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=Objective-C&amp;color=484C54" alt="Objective-C"></picture>
+<picture><img src="https://img.shields.io/static/v1?label=&amp;style=for-the-badge&amp;message=GLSL&amp;color=326E93&amp;logo=opengl&amp;logoColor=white" alt="GLSL"></picture>
 
 ### Front-end & UI
 
