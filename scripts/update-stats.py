@@ -151,14 +151,13 @@ for theme, bg, text, label, value, dim, green, red in [
         '<g font-size="13">',
         f'<text x="10" y="46" fill="{text}">- osiris@nasbre</text>',
         f'<path d="M135 41H302" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="{10 if first else 26}" y="{y}">{dot if first else ""}{span(line, value)}</text>'
-          for y, first, line in (
-              (70, True, 'I like Linux, iOS jailbreaking,'),
-              (89, False, 'Minecraft servers, and'),
-              (108, False, 'electromechanics.'),
-              (136, True, 'Sometimes I make websites and themes'),
-              (155, False, 'for apps.'),
-              (183, True, '(Future mechanical engineer.)'),
+        *(f'<text x="{10 if first else 24}" y="{y}" font-size="12">'
+          f'{dot if first else ""}<tspan fill="{value}"{fit}>{escape(line)}</tspan></text>'
+          for y, first, line, fit in (
+              (70, True, 'I like Linux, iOS jailbreaking, Minecraft', ''),
+              (89, False, 'servers, and electromechanics.', ''),
+              (117, True, 'Sometimes I make websites and themes for apps.', ' textLength="309" lengthAdjust="spacing"'),
+              (145, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
         '<g transform="translate(0 286)" font-size="13">',
