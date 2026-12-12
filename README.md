@@ -91,7 +91,7 @@
 
 ## Stats
 
-<picture><img src="./assets/profile-languages-linear.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%"></picture>
+<picture><img src="./assets/profile-languages-linguist.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%"></picture>
 
 <picture><img src="./assets/profile-commit-hours-full-axis.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone"></picture>
 
