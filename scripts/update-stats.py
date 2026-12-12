@@ -160,8 +160,9 @@ for theme, bg, text, label, value, dim, green, red in [
           for y, first, line, fit in (
               (70, True, 'I like Linux, iOS jailbreaking, Minecraft', ''),
               (89, False, 'servers, and electromechanics.', ''),
-              (117, True, 'Sometimes I make websites and themes for apps.', ' textLength="309" lengthAdjust="spacing"'),
-              (145, True, '(Future mechanical engineer.)', ''),
+              (117, True, 'Sometimes I make websites and themes', ''),
+              (136, False, 'for apps.', ''),
+              (164, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
         '<g transform="translate(0 286)" font-size="13">',
@@ -180,7 +181,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '</g>',
         '</svg>',
     ]
-    (ROOT / f'profile-card-v15-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
+    (ROOT / f'profile-card-v16-{theme}.svg').write_text('\n'.join(svg) + '\n', encoding='utf-8')
 
 
 def streaks(days, today):
@@ -207,26 +208,35 @@ current, longest = streaks(active_days, today)
 busiest_day = max(active_days, key=lambda day: (daily_commits[day], day), default=None)
 busiest_count = daily_commits[busiest_day]
 busiest_date = f'{busiest_day:%b %d, %Y}' if busiest_day else 'No commits yet'
-streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="252" viewBox="0 0 400 252" role="img" aria-label="Streak of authored GitHub commits">
-  <rect x=".5" y=".5" width="399" height="251" rx="14" fill="#161b22" stroke="#30363d"/>
-  <path d="M200 24V230 M24 167H376" stroke="#616e7f"/>
-  <g font-family="system-ui,sans-serif" text-anchor="middle">
-    <circle cx="100" cy="67" r="31" fill="none" stroke="#ffa657" stroke-width="5"/>
-    <text x="100" y="78" font-size="32" font-weight="700" fill="#a5d6ff">{len(current)}</text>
-    <text x="300" y="78" font-size="32" font-weight="700" fill="#ffa657">{len(longest)}</text>
-    <text x="100" y="123" font-size="17" font-weight="600" fill="#a5d6ff">Current Streak</text>
-    <text x="300" y="123" font-size="17" font-weight="600" fill="#ffa657">Longest Streak</text>
-    <text x="100" y="147" font-size="13" fill="#c9d1d9">{period(current)}</text>
-    <text x="300" y="147" font-size="13" fill="#c9d1d9">{period(longest)}</text>
-    <text x="100" y="192" font-size="15" font-weight="600" fill="#a5d6ff">Most Active Day</text>
-    <text x="100" y="213" font-size="14" fill="#c9d1d9">{busiest_count:,} commits</text>
-    <text x="100" y="232" font-size="11" fill="#9da9b8">{busiest_date}</text>
-    <text x="300" y="192" font-size="15" font-weight="600" fill="#ffa657">Active Days</text>
-    <text x="300" y="219" font-size="20" font-weight="700" fill="#c9d1d9">{len(active_days):,}</text>
+streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title">
+  <title id="title">GitHub commit streak</title>
+  <rect width="850" height="119" fill="#0d1117"/>
+  <rect x="9.5" y="10.5" width="831" height="94" rx="4" fill="none" stroke="#30363d"/>
+  <path d="M21 10.5H90" stroke="#0d1117" stroke-width="15"/>
+  <path d="M218 32V90 M425 32V90 M632 32V90" stroke="#30363d"/>
+  <g font-family="monospace" font-size="13">
+    <text x="29" y="15" fill="#ffba18" font-weight="700">streak</text>
+    <g text-anchor="middle" fill="#c9d1d9">
+      <text x="114" y="38">Current Streak</text>
+      <text x="321" y="38">Longest Streak</text>
+      <text x="528" y="38">Most Active Day</text>
+      <text x="735" y="38">Active Days</text>
+      <g fill="#ffba18" font-size="21" font-weight="700">
+        <text x="114" y="67">{len(current)}</text>
+        <text x="321" y="67">{len(longest)}</text>
+        <text x="528" y="67">{busiest_count:,} commits</text>
+        <text x="735" y="67">{len(active_days):,}</text>
+      </g>
+      <g fill="#8b949e" font-size="12">
+        <text x="114" y="87">{period(current)}</text>
+        <text x="321" y="87">{period(longest)}</text>
+        <text x="528" y="87">{busiest_date}</text>
+      </g>
+    </g>
   </g>
 </svg>
 """
-(ROOT / 'assets/profile-contribution-streak.svg').write_text(streak_svg, encoding='utf-8')
+(ROOT / 'assets/profile-streak-terminal.svg').write_text(streak_svg, encoding='utf-8')
 
 
 def render_commit_hours(counts):

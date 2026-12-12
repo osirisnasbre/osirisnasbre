@@ -1,6 +1,6 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v15-dark.svg">
-  <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v15-light.svg" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v16-dark.svg">
+  <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v16-light.svg" width="100%">
 </picture>
 
 <br>
@@ -88,8 +88,8 @@
 
 ## Stats
 
-<img src="./assets/profile-languages-terminal.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Python 1.35%, Shell 1.08%, C++ 0.35%, Other 0.45%">
+<img src="./assets/profile-languages-four-per-column.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%">
 
 <img src="./assets/profile-commit-hours-terminal.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone">
 
-<p align="center"><img src="./assets/profile-contribution-streak.svg" width="49%" alt="GitHub contribution streak"></p>
+<img src="./assets/profile-streak-terminal.svg" width="100%" alt="GitHub contribution streak">
