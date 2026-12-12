@@ -74,7 +74,12 @@
 [![ngrok](https://img.shields.io/static/v1?label=&style=flat&message=ngrok&color=19243D&logo=ngrok&logoColor=white)](https://ngrok.com/)
 [![Cloudflare](https://img.shields.io/static/v1?label=&style=flat&message=Cloudflare&color=B45309&logo=cloudflare&logoColor=white)](https://www.cloudflare.com/)
 [![Cloudflare Tunnel](https://img.shields.io/static/v1?label=&style=flat&message=Cloudflare+Tunnel&color=C65B09&logo=cloudflare&logoColor=white)](https://developers.cloudflare.com/tunnel/)
-[![Tailscale](https://img.shields.io/static/v1?label=&style=flat&message=Tailscale&color=242424&logo=tailscale&logoColor=white)](https://tailscale.com/)
+[![Tailscale](https://img.shields.io/static/v1?label=&style=flat&message=Tailscale&color=242424&logo=tailscale&logoColor=white)](https://tailscale.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/minecraft-block.svg" width="18" height="18" alt=""></picture>&ensp;Minecraft
+
+[![Blockbench](https://img.shields.io/static/v1?label=&style=flat&message=Blockbench&color=2166A1&logo=blockbench&logoColor=white)](https://www.blockbench.net/)
+[![Modrinth](https://img.shields.io/static/v1?label=&style=flat&message=Modrinth&color=1A6D47&logo=modrinth&logoColor=white)](https://modrinth.com/)
 [![Crafty Controller](./assets/tech-badges/crafty-controller.svg)](https://craftycontrol.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design and Audiovisual

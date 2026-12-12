@@ -1,0 +1,17 @@
+<svg
+  xmlns="http://www.w3.org/2000/svg"
+  width="24"
+  height="24"
+  viewBox="0 0 24 24"
+  fill="none"
+  stroke="currentColor"
+  stroke-width="2"
+  stroke-linecap="round"
+  stroke-linejoin="round"
+>
+  <style>
+    svg { color: #475569; }
+    @media (prefers-color-scheme: dark) { svg { color: #a9bdd4; } }
+  </style>
+  <path d="m12 2 9 5v10l-9 5-9-5V7zm0 10 9-5m-9 5L3 7m9 5v10M3 11l4 2v3l3 2m11-7-4 2v3l-3 2" />
+</svg>
