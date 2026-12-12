@@ -67,6 +67,7 @@ stars = sum(repo['stargazerCount'] for repo in owned)
 commits = added = removed = 0
 seen = set()
 commit_days = set()
+commit_hours = [0] * 24
 timezone = ZoneInfo('America/Sao_Paulo')
 for repo in repositories:
     branch = repo['defaultBranchRef']
@@ -92,7 +93,9 @@ for repo in repositories:
         if commit['oid'] in seen or commit['messageHeadline'] == 'Refresh GitHub profile stats':
             continue
         seen.add(commit['oid'])
-        commit_days.add(datetime.fromisoformat(commit['authoredDate']).astimezone(timezone).date())
+        authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
+        commit_days.add(authored_at.date())
+        commit_hours[authored_at.hour] += 1
         commits += 1
         added += commit['additions']
         removed += commit['deletions']
@@ -213,3 +216,37 @@ streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="400" height="214
 </svg>
 """
 (ROOT / 'assets/profile-contribution-streak.svg').write_text(streak_svg, encoding='utf-8')
+
+
+def render_commit_hours(counts):
+    maximum = max(counts)
+    peak = f'peak {counts.index(maximum):02}:00' if maximum else 'no commits'
+    bar_svg = []
+    for hour, count in enumerate(counts):
+        x = 44 + hour * 28
+        height = 64 * count / maximum if count else 2
+        color = '#ffa657' if count else '#30363d'
+        opacity = .45 + .55 * count / maximum if count else 1
+        bar_svg.append(
+            f'<rect x="{x}" y="{98-height:.2f}" width="21" height="{height:.2f}" '
+            f'fill="{color}" opacity="{opacity:.3f}"><title>{hour:02}:00 · {count} commits</title></rect>'
+        )
+        if hour % 3 == 0:
+            bar_svg.append(f'<text x="{x}" y="113">{hour:02}</text>')
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="760" height="144" viewBox="0 0 760 144" role="img" aria-labelledby="title desc">
+  <title id="title">Commits by hour</title>
+  <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. {', '.join(map(str, counts))}.</desc>
+  <rect x=".5" y="12" width="759" height="119" rx="8" fill="#161b22" stroke="#30363d"/>
+  <rect x="16" y="4" width="138" height="18" fill="#161b22"/>
+  <g font-family="monospace" font-size="12" fill="#9da9b8">
+    <text x="22" y="17" fill="#ffa657" font-weight="700">commits by hour</text>
+    {"".join(bar_svg)}
+    <text x="731" y="126" text-anchor="end">{peak} · America/Sao_Paulo</text>
+  </g>
+</svg>
+'''
+
+
+(ROOT / 'assets/profile-commit-hours.svg').write_text(
+    render_commit_hours(commit_hours), encoding='utf-8'
+)
