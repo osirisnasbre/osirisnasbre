@@ -85,9 +85,3 @@
 ![macOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=macOS&color=303030&logo=apple&logoColor=white)
 ![Android](https://img.shields.io/static/v1?label=&style=for-the-badge&message=Android&color=216A46&logo=android&logoColor=white)
 ![iOS](https://img.shields.io/static/v1?label=&style=for-the-badge&message=iOS&color=222222&logo=ios&logoColor=white)
-
-## Most Used Languages
-
-Share of code by bytes detected by GitHub. “Other” groups languages outside the top 5.
-
-<img src="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/refs/heads/main/assets/top-languages.svg?v=labels-only" width="49%" alt="Donut chart showing the five most used languages">
