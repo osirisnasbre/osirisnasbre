@@ -7,10 +7,10 @@
 <text x="326" y="46" fill="#c9d1d9">- osiris@nasbre</text>
 <path d="M451 41H600" stroke="#c9d1d9" stroke-dasharray="6 1"/>
 <text x="326" y="70"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">I like Linux, iOS jailbreaking,</tspan></text>
-<text x="326" y="89"><tspan fill="#616e7f">  </tspan><tspan fill="#a5d6ff">Minecraft servers, and</tspan></text>
-<text x="326" y="108"><tspan fill="#616e7f">  </tspan><tspan fill="#a5d6ff">electromechanics.</tspan></text>
+<text x="342" y="89"><tspan fill="#a5d6ff">Minecraft servers, and</tspan></text>
+<text x="342" y="108"><tspan fill="#a5d6ff">electromechanics.</tspan></text>
 <text x="326" y="136"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">Sometimes I make websites and</tspan></text>
-<text x="326" y="155"><tspan fill="#616e7f">  </tspan><tspan fill="#a5d6ff">themes for apps.</tspan></text>
+<text x="342" y="155"><tspan fill="#a5d6ff">themes for apps.</tspan></text>
 <text x="326" y="183"><tspan fill="#616e7f">. </tspan><tspan fill="#a5d6ff">(Future mechanical engineer.)</tspan></text>
 </g>
 <g transform="translate(0 286)" font-size="13">

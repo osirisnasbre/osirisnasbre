@@ -151,7 +151,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '<g font-size="13">',
         f'<text x="326" y="46" fill="{text}">- osiris@nasbre</text>',
         f'<path d="M451 41H600" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="326" y="{y}">{dot if first else span("  ", dim)}{span(line, value)}</text>'
+        *(f'<text x="{326 if first else 342}" y="{y}">{dot if first else ""}{span(line, value)}</text>'
           for y, first, line in (
               (70, True, 'I like Linux, iOS jailbreaking,'),
               (89, False, 'Minecraft servers, and'),
