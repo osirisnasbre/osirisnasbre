@@ -46,7 +46,8 @@ def read_profile_views():
     # Odo increments the README image request. Stats only reads the counter.
     url = f'https://odo.umt0x.workers.dev/@{ACCOUNT}?theme=flat&render=true&animation=none'
     try:
-        with urlopen(url, timeout=10) as response:
+        request = Request(url, headers={'User-Agent': 'GitHubProfileStats/1.0'})
+        with urlopen(request, timeout=10) as response:
             badge = ElementTree.fromstring(response.read(64 * 1024))
         label = badge.findtext('.//{http://www.w3.org/2000/svg}text', '').strip()
         if label.isdecimal():
