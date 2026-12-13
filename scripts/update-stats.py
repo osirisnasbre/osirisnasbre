@@ -1,6 +1,6 @@
 from base64 import b64encode
 from collections import Counter
-from datetime import datetime, timedelta
+from datetime import datetime, timedelta, timezone
 from html import escape
 import json
 import os
@@ -45,6 +45,7 @@ viewer = graphql("""
     id
     login
     followers { totalCount }
+    contributionsCollection { contributionYears }
     repositoriesContributedTo(first:1, includeUserRepositories:true) { totalCount }
   }
 }
@@ -52,6 +53,22 @@ viewer = graphql("""
 if viewer['login'] != ACCOUNT:
     raise RuntimeError('The stats credential must belong to ' + ACCOUNT)
 followers = viewer['followers']['totalCount']
+now_utc = datetime.now(timezone.utc)
+review_years = viewer['contributionsCollection']['contributionYears']
+code_reviews = 0
+for year in review_years:
+    start = datetime(year, 1, 1, tzinfo=timezone.utc)
+    end = min(now_utc, start.replace(year=year + 1) - timedelta(seconds=1))
+    result = graphql("""
+    query($start:DateTime!, $end:DateTime!) {
+      viewer {
+        contributionsCollection(from:$start, to:$end) {
+          totalPullRequestReviewContributions
+        }
+      }
+    }
+    """, start=start.isoformat(), end=end.isoformat())
+    code_reviews += result['viewer']['contributionsCollection']['totalPullRequestReviewContributions']
 activity = graphql("""
 query($prs:String!, $merged:String!, $issues:String!) {
   authoredPRs: search(query:$prs, type:ISSUE, first:1) { issueCount }
@@ -129,7 +146,7 @@ for theme, bg, text, label, value, dim, green, red in [
         return f'<tspan fill="{color}">{escape(str(content))}</tspan>'
 
     def metric(name, number, width):
-        number = f'{number:,}'
+        number = 'N/A' if number is None else f'{number:,}'
         leader = ' ' + '.' * max(0, width - len(name) - len(number) - 2) + ' '
         return span(name, label) + span(leader, dim) + span(number, value)
 
@@ -156,18 +173,20 @@ for theme, bg, text, label, value, dim, green, red in [
         + span(merged_suffix, dim),
         dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
+        dot + metric('Profile Views:', None, left_width)
+        + divider + metric('Code Reviews:', code_reviews, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', dim),
     ]
     cat_png = b64encode((ROOT / f'cat-side-{theme}.png').read_bytes()).decode('ascii')
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="551" viewBox="0 0 620 551" '
+        '<svg xmlns="http://www.w3.org/2000/svg" width="620" height="570" viewBox="0 0 620 570" '
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
         'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
-        f'<rect width="620" height="551" rx="10" fill="{bg}"/>',
+        f'<rect width="620" height="570" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
         '<g font-size="13">',
         f'<text x="10" y="46" fill="{text}">- osiris@nasbre</text>',
@@ -196,7 +215,7 @@ for theme, bg, text, label, value, dim, green, red in [
         '<g transform="translate(0 428)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- GitHub Stats</text>',
         f'<path d="M129 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
-        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81, 100), rows)),
+        *(f'<text x="10" y="{y}">{row}</text>' for y, row in zip((43, 62, 81, 100, 119), rows)),
         '</g>',
         '</svg>',
     ]
