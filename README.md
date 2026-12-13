@@ -4,8 +4,9 @@
 </picture><img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;scale=0.1" width="1" height="1" align="right" alt="">
 
 <p align="right">
-  <picture><img align="left" src="./assets/profile-portfolio-heading-aligned.svg" width="232" alt="My Portfolio"></picture><picture><img align="left" src="./assets/profile-spotify-on-tape.svg" width="282" alt="Spotify · Live"></picture><picture><img align="right" src="./assets/profile-social-heading-spaced.svg" width="232" alt="Connect with me"></picture><br clear="all">
-  <a href="https://nasbre.com.br/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="232"></a><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><picture><img align="left" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=12" width="338" alt="Open Spotify"></picture></a>
+  <picture><img align="left" src="./assets/profile-portfolio-heading-aligned.svg" width="232" alt="My Portfolio"></picture><picture><source media="(max-width: 1279px)" srcset="./assets/profile-collapsed.svg"><img align="left" src="./assets/profile-spotify-on-tape.svg" alt="Spotify · Live"></picture><picture><source media="(max-width: 1279px)" srcset="./assets/profile-collapsed.svg"><img align="right" src="./assets/profile-social-heading-spaced.svg" alt="Connect with me"></picture><br clear="all">
+  <a href="https://caution-meetings-location-swaziland.trycloudflare.com/osiris"><img align="left" src="./assets/nasbre-logo.svg" alt="NASBRE" width="232"></a><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><picture><source media="(max-width: 1279px)" srcset="./assets/profile-link-gap.svg"><img align="left" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=12" width="38%" alt="Open Spotify"></picture></a>
+  <picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-mobile-break.svg" alt=""></picture><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-spotify-on-tape.svg" alt="Spotify · Live"></picture><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-mobile-break.svg" alt=""></picture><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=12" alt="Open Spotify"></picture></a><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-mobile-break.svg" alt=""></picture><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-social-heading-spaced.svg" alt="Connect with me"></picture><picture><source media="(min-width: 1280px)" srcset="./assets/profile-collapsed.svg"><img align="top" src="./assets/profile-mobile-break.svg" alt=""></picture>
   <a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/reddit-orange.png" width="112" height="35" alt="Reddit"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://discord.gg/RagE6M4gUn"><img align="top" src="./assets/social/wordmarks-grid/discord.png" width="112" height="35" alt="Discord server"></a><br>
   <a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/instagram.png" width="112" height="35" alt="Instagram"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://www.youtube.com/@osirisnasbre"><img align="top" src="./assets/social/wordmarks-grid/youtube.png" width="112" height="35" alt="YouTube"></a><br>
   <a href="https://x.com/osirisnasbre"><img align="top" src="./assets/social/wordmarks-grid/x.png" width="112" height="35" alt="X"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://namemc.com/profile/rx4d"><img align="top" src="./assets/social/wordmarks-grid/namemc.png" width="112" height="35" alt="NameMC"></a><br>
@@ -15,7 +16,7 @@
 <br clear="all"><br>
 
 <details open>
-<summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="left" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
+<summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/code-xml.svg" width="18" height="18" alt=""></picture>&ensp;Programming Languages
 
@@ -83,7 +84,7 @@
 [![Modrinth](https://img.shields.io/static/v1?label=&style=flat&message=Modrinth&color=1A6D47&logo=modrinth&logoColor=white)](https://modrinth.com/user/osirisnasbre)
 [![Crafty Controller](./assets/tech-badges/crafty-controller.svg)](https://craftycontrol.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
-### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design and Audiovisual
+### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design & Audiovisual
 
 [![Figma](https://img.shields.io/static/v1?label=&style=flat&message=Figma&color=242424&logo=figma&logoColor=white)](https://www.figma.com/)
 [![Inkscape](https://img.shields.io/static/v1?label=&style=flat&message=Inkscape&color=333333&logo=inkscape&logoColor=white)](https://inkscape.org/)
@@ -120,7 +121,7 @@
 <details open>
 <summary dir="rtl" title="Expand or collapse Stats"><picture><img align="left" src="./assets/profile-stats-heading.svg" width="160" height="30" alt="Stats"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
-<picture><img src="./assets/profile-languages-contiguous.svg" width="100%" alt="CSS 34.82%, HTML 14.88%, JavaScript 12.64%, TypeScript 11.97%, Objective-C 10.53%, Java 6.05%, QML 5.87%, Other 3.24%"></picture>
+<picture><img src="./assets/profile-languages-contiguous.svg" width="100%" alt="Most used languages by bytes across my repositories"></picture>
 
 <picture><img src="./assets/profile-commit-hours-full-axis.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone"></picture>
 
