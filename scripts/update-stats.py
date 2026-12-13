@@ -1,11 +1,14 @@
 from base64 import b64encode
 from collections import Counter
+from decimal import Decimal, InvalidOperation
 from datetime import datetime, timedelta, timezone
 from html import escape
 import json
 import os
+import sys
 from pathlib import Path
 from urllib.request import Request, urlopen
+from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -39,6 +42,25 @@ def pages(query, select, **variables):
         cursor = info['endCursor']
 
 
+def read_profile_views():
+    # Odo increments the README image request. Stats only reads the counter.
+    url = f'https://odo.umt0x.workers.dev/@{ACCOUNT}?theme=flat&render=true&animation=none'
+    try:
+        with urlopen(url, timeout=10) as response:
+            badge = ElementTree.fromstring(response.read(64 * 1024))
+        label = badge.findtext('.//{http://www.w3.org/2000/svg}text', '').strip()
+        if label.isdecimal():
+            return int(label)
+        # Preserve Odo's abbreviation once the flat badge rounds the count.
+        if label[-1:] in ('K', 'M', 'B') and Decimal(label[:-1]).is_finite():
+            return label
+        raise ValueError(f'unexpected view count: {label!r}')
+    except (OSError, ElementTree.ParseError, InvalidOperation, ValueError) as error:
+        print(f'Could not read Odo counter: {error}', file=sys.stderr)
+        return None
+
+
+profile_views = read_profile_views()
 viewer = graphql("""
 {
   viewer {
@@ -146,7 +168,7 @@ for theme, bg, text, label, value, dim, green, red in [
         return f'<tspan fill="{color}">{escape(str(content))}</tspan>'
 
     def metric(name, number, width):
-        number = 'N/A' if number is None else f'{number:,}'
+        number = f'{number:,}' if isinstance(number, int) else number or 'N/A'
         leader = ' ' + '.' * max(0, width - len(name) - len(number) - 2) + ' '
         return span(name, label) + span(leader, dim) + span(number, value)
 
@@ -173,7 +195,7 @@ for theme, bg, text, label, value, dim, green, red in [
         + span(merged_suffix, dim),
         dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
-        dot + metric('Profile Views:', None, left_width)
+        dot + metric('Profile Views:', profile_views, left_width)
         + divider + metric('Code Reviews:', code_reviews, right_width),
         dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)

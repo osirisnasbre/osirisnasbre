@@ -1,7 +1,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="./profile-card-v19-dark.svg">
   <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v19-light.svg" width="100%">
-</picture>
+</picture><img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;scale=0.1" width="1" height="1" align="right" alt="">
 
 <p align="right">
   <picture><img align="left" src="./assets/profile-portfolio-heading-aligned.svg" width="232" alt="My Portfolio"></picture><picture><img align="left" src="./assets/profile-spotify-on-tape.svg" width="282" alt="Spotify · Live"></picture><picture><img align="right" src="./assets/profile-social-heading-spaced.svg" width="232" alt="Connect with me"></picture><br clear="all">
