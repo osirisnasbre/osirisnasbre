@@ -7,6 +7,8 @@ import json
 import os
 import sys
 from pathlib import Path
+from time import sleep
+from urllib.error import HTTPError
 from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
@@ -24,8 +26,15 @@ def graphql(query, **variables):
             'Content-Type': 'application/json',
         },
     )
-    with urlopen(request, timeout=45) as response:
-        payload = json.load(response)
+    for attempt in range(3):
+        try:
+            with urlopen(request, timeout=45) as response:
+                payload = json.load(response)
+            break
+        except HTTPError as error:
+            if error.code not in (500, 502, 503, 504) or attempt == 2:
+                raise
+            sleep(2 ** attempt)
     if payload.get('errors'):
         raise RuntimeError('GitHub GraphQL failed: ' + payload['errors'][0]['message'])
     return payload['data']
@@ -69,7 +78,7 @@ viewer = graphql("""
     login
     followers { totalCount }
     contributionsCollection { contributionYears }
-    repositoriesContributedTo(first:1, includeUserRepositories:true) { totalCount }
+    repositoriesContributedTo(first:1, includeUserRepositories:false) { totalCount }
   }
 }
 """)['viewer']
@@ -107,52 +116,87 @@ repositories = list(pages("""
 query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
-      nodes { id stargazerCount owner { login } defaultBranchRef { target { oid } } }
+      nodes { id nameWithOwner stargazerCount owner { login } }
       pageInfo { hasNextPage endCursor }
     }
   }
 }
 """, lambda data: data['viewer']['repositories']))
 owned = [repo for repo in repositories if repo['owner']['login'] == ACCOUNT]
-contributed = viewer['repositoriesContributedTo']['totalCount'] - len(owned)
+contributed = viewer['repositoriesContributedTo']['totalCount']
 stars = sum(repo['stargazerCount'] for repo in owned)
-commits = added = removed = 0
+commits = external_commits = added = removed = 0
 seen = set()
 daily_commits = Counter()
 commit_hours = [0] * 24
 commit_weekdays = [0] * 7
 timezone = ZoneInfo('America/Sao_Paulo')
-for repo in repositories:
-    branch = repo['defaultBranchRef']
-    if branch is None:
-        continue
-    for commit in pages("""
-    query($repo:ID!, $tip:GitObjectID!, $author:ID!, $cursor:String) {
+branch_tips = set()
+external = {repo['id']: repo for repo in repositories if repo['owner']['login'] != ACCOUNT}
+for repo in pages("""
+query($cursor:String) {
+  viewer {
+    repositoriesContributedTo(first:100, after:$cursor, includeUserRepositories:false, contributionTypes:[COMMIT]) {
+      nodes { id nameWithOwner }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}
+""", lambda data: data['viewer']['repositoriesContributedTo']):
+    external[repo['id']] = repo
+
+# Process owned repositories first so shared history counts only once.
+for repo in [*owned, *external.values()]:
+    branches = pages("""
+    query($repo:ID!, $cursor:String) {
       node(id:$repo) {
         ... on Repository {
-          object(oid:$tip) {
-            ... on Commit {
-              history(first:100, after:$cursor, author:{id:$author}) {
-                nodes { oid additions deletions messageHeadline authoredDate }
-                pageInfo { hasNextPage endCursor }
-              }
-            }
+          refs(refPrefix:"refs/heads/", first:100, after:$cursor) {
+            nodes { target { oid } }
+            pageInfo { hasNextPage endCursor }
           }
         }
       }
     }
-    """, lambda data: data['node']['object']['history'],
-        repo=repo['id'], tip=branch['target']['oid'], author=viewer['id']):
-        if commit['oid'] in seen or commit['messageHeadline'] == 'Refresh GitHub profile stats':
+    """, lambda data: data['node']['refs'], repo=repo['id'])
+    for branch in branches:
+        tip = branch['target']['oid']
+        if tip in branch_tips:
             continue
-        seen.add(commit['oid'])
-        authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
-        daily_commits[authored_at.date()] += 1
-        commit_hours[authored_at.hour] += 1
-        commit_weekdays[authored_at.weekday()] += 1
-        commits += 1
-        added += commit['additions']
-        removed += commit['deletions']
+        branch_tips.add(tip)
+        for commit in pages("""
+        query($repo:ID!, $tip:GitObjectID!, $author:ID!, $cursor:String) {
+          node(id:$repo) {
+            ... on Repository {
+              object(oid:$tip) {
+                ... on Commit {
+                  history(first:100, after:$cursor, author:{id:$author}) {
+                    nodes { oid additions deletions messageHeadline authoredDate }
+                    pageInfo { hasNextPage endCursor }
+                  }
+                }
+              }
+            }
+          }
+        }
+        """, lambda data: data['node']['object']['history'],
+            repo=repo['id'], tip=tip, author=viewer['id']):
+            if commit['oid'] in seen:
+                continue
+            if (repo['nameWithOwner'] == f'{ACCOUNT}/{ACCOUNT}'
+                    and commit['messageHeadline'] == 'Refresh GitHub profile stats'):
+                continue
+            seen.add(commit['oid'])
+            authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
+            daily_commits[authored_at.date()] += 1
+            commit_hours[authored_at.hour] += 1
+            commit_weekdays[authored_at.weekday()] += 1
+            if repo['id'] in external:
+                external_commits += 1
+            else:
+                commits += 1
+            added += commit['additions']
+            removed += commit['deletions']
 
 contacts = [
     ('Reddit', '@osirisnasbre'),
@@ -188,17 +232,19 @@ for theme, bg, text, label, value, dim, green, red in [
             + span(f' {contributed:,}', value) + span('}', dim)
         )
     merged_suffix = f' ({merged_prs:,} merged)'
+    external_suffix = f' ({external_commits:,} contributed)' if external_commits else ''
     rows = [
         dot + repo_metric
-        + divider + metric('Commits:', commits, right_width),
+        + divider + metric('Commits:', commits, right_width - len(external_suffix))
+        + span(external_suffix, dim),
         dot + metric('Stars:', stars, left_width)
-        + divider + metric("PR's:", total_prs, right_width - len(merged_suffix))
+        + divider + metric('PRs:', total_prs, right_width - len(merged_suffix))
         + span(merged_suffix, dim),
         dot + metric('Followers:', followers, left_width)
         + divider + metric('Issues:', issues, right_width),
         dot + metric('Profile Views:', profile_views, left_width)
         + divider + metric('Code Reviews:', code_reviews, right_width),
-        dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
+        dot + metric('Lines of Code (net):', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', dim),
     ]
@@ -208,7 +254,7 @@ for theme, bg, text, label, value, dim, green, red in [
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
-        'Commits and line changes are from default-branch histories on accessible repositories.</desc>',
+        'Unique authored commits and net line changes across all accessible branches, excluding automatic profile updates.</desc>',
         f'<rect width="620" height="570" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
         '<g font-size="13">',
@@ -269,7 +315,21 @@ current, longest = streaks(active_days, today)
 busiest_day = max(active_days, key=lambda day: (daily_commits[day], day), default=None)
 busiest_count = daily_commits[busiest_day]
 busiest_date = f'{busiest_day:%b %d, %Y}' if busiest_day else 'No commits yet'
+LIGHT_THEME = '''<style>
+  @media (prefers-color-scheme: light) {
+    [fill="#0d1117"] { fill: #ffffff }
+    [stroke="#0d1117"] { stroke: #ffffff }
+    [stroke="#30363d"] { stroke: #b7c1cc }
+    [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
+    [fill="#c9d1d9"] { fill: #1f2328 }
+    [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#ffba18"] { fill: #945600 }
+  }
+</style>'''
+
+
 streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title">
+  {LIGHT_THEME}
   <title id="title">GitHub commit streak</title>
   <rect width="850" height="119" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="94" rx="4" fill="none" stroke="#30363d"/>
@@ -322,6 +382,7 @@ def render_commit_hours(counts):
                 f'<text x="{x + 11.5}" y="116" text-anchor="middle" font-size="11">{hour:02}</text>'
             )
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="146" viewBox="0 0 850 146" role="img" aria-labelledby="title desc">
+  {LIGHT_THEME}
   <title id="title">Commits by hour</title>
   <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. {', '.join(map(str, counts))}.</desc>
   <rect width="850" height="146" fill="#0d1117"/>
@@ -363,6 +424,7 @@ def render_commit_distribution(title, rows, title_end):
         ])
     panel = '\n  '.join(svg)
     return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="{image_height}" viewBox="0 0 850 {image_height}" role="img" aria-labelledby="title desc">
+  {LIGHT_THEME}
   <title id="title">{title.capitalize()}</title>
   <desc id="desc">Authored commits grouped by local time in America/Sao_Paulo. Each bar uses a 0 to 100 percent scale.</desc>
   <rect width="850" height="{image_height}" fill="#0d1117"/>
@@ -388,4 +450,106 @@ weekday_rows = list(zip(
 )
 (ROOT / 'assets/profile-commit-weekdays.svg').write_text(
     render_commit_distribution('commits by weekday', weekday_rows, 177), encoding='utf-8'
+)
+
+
+LANGUAGE_QUERY = """
+query($cursor: String) {
+  viewer {
+    login
+    repositories(first: 50, after: $cursor, affiliations: [OWNER]) {
+      nodes {
+        id
+        languages(first: 100) {
+          edges { size node { name color } }
+          pageInfo { hasNextPage endCursor }
+        }
+      }
+      pageInfo { hasNextPage endCursor }
+    }
+  }
+}
+"""
+MORE_LANGUAGES = """
+query($id: ID!, $cursor: String!) {
+  node(id: $id) {
+    ... on Repository {
+      languages(first: 100, after: $cursor) {
+        edges { size node { name color } }
+        pageInfo { hasNextPage endCursor }
+      }
+    }
+  }
+}
+"""
+
+
+def aggregate_languages():
+    totals = Counter()
+    colors = {}
+    cursor = None
+    while True:
+        viewer = graphql(LANGUAGE_QUERY, cursor=cursor)['viewer']
+        if viewer['login'] != 'osirisnasbre':
+            raise RuntimeError('Wrong GitHub account for profile statistics')
+        repos = viewer['repositories']
+        for repo in repos['nodes']:
+            languages = repo['languages']
+            while True:
+                for edge in languages['edges']:
+                    name = edge['node']['name']
+                    totals[name] += edge['size']
+                    colors[name] = edge['node']['color'] or '#8b949e'
+                page = languages['pageInfo']
+                if not page['hasNextPage']:
+                    break
+                languages = graphql(MORE_LANGUAGES, id=repo['id'], cursor=page['endCursor'])['node']['languages']
+        if not repos['pageInfo']['hasNextPage']:
+            return totals, colors
+        cursor = repos['pageInfo']['endCursor']
+
+
+def render_languages(totals, colors):
+    total = sum(totals.values())
+    if not total:
+        raise ValueError('No language bytes returned. Keeping the previous chart.')
+    rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:7]
+    other = total - sum(size for _, size in rows)
+    if other:
+        rows.append(('Other', other))
+    peak = max(size for _, size in rows)
+    description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
+    svg = [
+        '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title desc">',
+        LIGHT_THEME,
+        '  <title id="title">Languages</title>',
+        f'  <desc id="desc">{escape(description)}</desc>',
+        '  <rect width="850" height="119" fill="#0d1117"/>',
+        '  <rect x="9.5" y="10.5" width="831" height="94" rx="4" fill="none" stroke="#30363d"/>',
+        '  <path d="M21 10.5H106 M648 104.5H832" stroke="#0d1117" stroke-width="15"/>',
+        '  <g font-family="monospace" font-size="13">',
+        '    <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>',
+    ]
+    for index, (name, size) in enumerate(rows):
+        column, row = divmod(index, 4)
+        x = 29 + 413 * column
+        y = 41 + 16 * row
+        fit = ' textLength="100" lengthAdjust="spacingAndGlyphs"' if len(name) > 12 else ''
+        color = colors.get(name, '#8b949e')
+        svg.extend([
+            f'    <text x="{x}" y="{y}" fill="#c9d1d9"{fit}>{escape(name)}</text>',
+            f'    <path d="M{x + 106} {y - 4.5}h221" stroke="#30363d"/>',
+            f'    <rect x="{x + 106}" y="{y - 12.5}" width="{221 * size / peak:.2f}" height="16" fill="{color}"/>',
+            f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
+        ])
+    svg.extend([
+        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">by bytes · linear scale</text>',
+        '  </g>',
+        '</svg>',
+    ])
+    return '\n'.join(svg) + '\n'
+
+
+(ROOT / 'assets/profile-languages-contiguous.svg').write_text(
+    render_languages(*aggregate_languages()), encoding='utf-8'
 )
