@@ -110,7 +110,7 @@ def evolution(rows, width, style, today=None):
       .period,.timer {display:none}
       .year {display:inline;opacity:1}
     }""" % (100/count, 100/seconds, count*seconds, seconds, seconds)
-    svg = frame(width, 223, "code evolution", "", "lines per day or month · linear scale", style)
+    svg = frame(width, 251 if small else 223, "code evolution", "", "lines per day or month · linear scale", style)
     timer = ET.SubElement(svg, "g", {"class":"timer"})
     _box(timer, right-88, 3, 94, 17, BG)
     _box(timer, right-80, 10, 48, 3, TRACK)
@@ -141,10 +141,15 @@ def evolution(rows, width, style, today=None):
         for series, (color, text) in enumerate(((green, "Added"), (red, "Removed"))):
             sign = "-" if series else "+"
             total = sum(pair[series] for pair in groups.values())
-            pos = right if small else right - 210*(1-series)
-            line = 31 + 15*series if small else 39
-            _label(g, pos, line, f"{sign} {text}", color, "end", 11 if small else 12, True)
+            pos = 85 + 150*series if small else right - 210*(1-series)
+            line = 55 if small else 39
+            _label(g, pos, line, f"{sign} {text}", color, "middle" if small else "end", 12, True)
+            if small:
+                _label(g, pos, 70, f"(total: {sign}{total:,})", "#818b98", "middle", 11)
+                continue
             ET.SubElement(g[-1], "tspan", fill="#818b98", **{"font-weight":"400", "font-size":"11"}).text = f" (total: {sign}{total:,})"
+        if small:
+            g = ET.SubElement(g, "g", transform="translate(0 28)")
         peak = max(max(pair) for pair in groups.values())
         raw = max(1, ceil(peak/5))
         base = 10**(len(str(raw))-1)
