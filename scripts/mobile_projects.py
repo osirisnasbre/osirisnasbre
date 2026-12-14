@@ -45,20 +45,39 @@ def _svg(src, w, h, content):
             f'{content}</svg>\n')
 
 
-def _tile(svg, width, heading):
-    # Retain the generated project's icon and light/dark palette.
-    group = svg.find("{*}g")
-    for old in group.findall("{*}text"):
-        group.remove(old)
-    if not heading:
-        group.find("{*}rect").set("width", str(width-6))
-    x = 41 if heading else 33
-    lines = _lines(svg.findtext("{*}title"), (width-x-13)//8)
+def _tile(svg, heading, total):
+    """One full-width link per row, with a distinct heading for every group."""
+    label = svg.findtext("{*}title")
+    if heading:
+        group = svg.find("{*}g")
+        for old in group.findall("{*}text"):
+            group.remove(old)
+        for path in group.findall("{*}path"):
+            path.set("stroke", "currentColor")
+            path.set("style", "fill:none")
+            path.set("class", "accent")
+        icon = ET.tostring(group, encoding="unicode").replace("ns0:", "").replace(
+            ' xmlns:ns0="http://www.w3.org/2000/svg"', '')
+        body = (
+            '<rect class="band" y="8" width="320" height="48" rx="10"/>'
+            + icon +
+            f'<text x="54" y="38" style="font-size:17px">{escape(label)}</text>'
+            '<rect class="accent" x="274" y="20" width="32" height="24" rx="12" opacity=".14"/>'
+            f'<text class="accent" x="290" y="37" text-anchor="middle">{total}</text>'
+        )
+        return _svg(svg, 320, 58, body)
+
+    lines = _lines(label, 30)
+    height = 44 if len(lines) == 1 else 62
+    mid = height // 2
+    body = [
+        f'<rect x="8" y="2" width="304" height="{height-4}" rx="8"/>',
+        f'<path transform="translate(13 {mid-23})" d="M7 30a2 2 0 0 1 0-4h10V15H7a2 2 0 0 0-2 2v11m2 2h1m6 0h3v-4M10 28v4l1-1 1 1v-4" stroke-width="1.5" stroke-linejoin="round" fill="none"/>',
+        f'<path d="M291 {mid-5}l5 5-5 5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/>',
+    ]
     for i, line in enumerate(lines):
-        ET.SubElement(group, "text", x=str(x), y=str(28 if len(lines)==1 else 20+16*i),
-                      style="font-size:14px").text = line
-    icon = ET.tostring(group, encoding="unicode").replace("ns0:", "").replace(' xmlns:ns0="http://www.w3.org/2000/svg"', '')
-    return _svg(svg, width, 64, f'<rect class="band" x="0" y="4" width="{width}" height="56" rx="8"/>'+icon)
+        body.append(f'<text x="43" y="{27+i*18}" style="font-size:15px">{escape(line)}</text>')
+    return _svg(svg, 320, height, "".join(body))
 
 
 def render(root: Path):
@@ -86,9 +105,8 @@ def render(root: Path):
                     data, size = _card(src, w), str(w)
                 else:
                     first = match.start() == IMAGES.search(row).start()
-                    wide = first and count % 2 == 1
-                    data = _tile(src, 340 if wide else 170, first)
-                    size = "100%" if wide else "50%"
+                    data = _tile(src, first, count - 1)
+                    size = "100%"
                 ET.fromstring(data)
                 dest = FOLDER / name
                 assets[dest] = data
