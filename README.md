@@ -1,6 +1,6 @@
 <picture>
-  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/mobile-dark.svg?v=earpods7">
-  <source media="(max-width: 767px)" srcset="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/mobile-light.svg?v=paper12">
+  <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/mobile-panel/dark.svg">
+  <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/mobile-panel/light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/desktop-dark.svg?v=earpods8">
   <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/desktop-light.svg?v=paper12" width="100%">
 </picture><img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;scale=0.1" width="1" height="1" align="right" alt="">
