@@ -132,7 +132,7 @@
 <details open>
 <summary dir="rtl" title="Expand or collapse Stats"><picture><img align="left" src="./assets/profile-stats-heading.svg" width="160" height="30" alt="Stats"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
-<picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-languages-contiguous.svg"><img src="./assets/profile-languages-contiguous.svg" width="100%" alt="Most used languages by bytes across my repositories"></picture>
+<picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-languages-contiguous.svg?v=percent"><img src="./assets/profile-languages-contiguous.svg?v=percent" width="100%" alt="Most used languages by bytes across my repositories"></picture>
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-commit-hours-full-axis.svg"><img src="./assets/profile-commit-hours-full-axis.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone"></picture>
 
