@@ -151,27 +151,12 @@
 
 ### Projects by Category
 
-<table>
-  <tr>
-    <td width="155"><a href="https://github.com/users/osirisnasbre/projects/6"><img src="./assets/directory/themes.svg" width="20" height="20" align="middle" alt=""> &nbsp;<strong>Themes</strong></a></td>
-    <td width="690"><a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><code>CachyOS Liquid Glass</code></a> &nbsp; <a href="https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase"><code>Galaxy A11 Liquid Glass</code></a> &nbsp; <a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><code>iPad mini Liquid Glass</code></a><br><a href="https://github.com/osirisnasbre/spotify-liquid-glass-showcase"><code>Spotify Liquid Glass</code></a> &nbsp; <a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><code>Discord Liquid Glass</code></a></td>
-  </tr>
-  <tr>
-    <td width="155"><a href="https://github.com/users/osirisnasbre/projects/7"><img src="./assets/directory/systems.svg" width="20" height="20" align="middle" alt=""> &nbsp;<strong>Systems</strong></a></td>
-    <td width="690"><a href="https://github.com/osirisnasbre/standby-clock-showcase"><code>Standby Clock</code></a> &nbsp; <a href="https://github.com/osirisnasbre/reset-notifier-showcase"><code>Reset Notifier</code></a><br><a href="https://github.com/osirisnasbre/nasbre-git-guard-showcase"><code>Git Guard</code></a> &nbsp; <a href="https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase"><code>Network Sharing</code></a></td>
-  </tr>
-  <tr>
-    <td width="155"><a href="https://github.com/users/osirisnasbre/projects/8"><img src="./assets/directory/minecraft.svg" width="20" height="20" align="middle" alt=""> &nbsp;<strong>Minecraft</strong></a></td>
-    <td width="690"><a href="https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase"><code>Minecraft Alpha Player Sync</code></a></td>
-  </tr>
-  <tr>
-    <td width="155"><a href="https://github.com/users/osirisnasbre/projects/9"><img src="./assets/directory/web.svg" width="20" height="20" align="middle" alt=""> &nbsp;<strong>Web</strong></a></td>
-    <td width="690"><a href="https://github.com/osirisnasbre/nasbre-website-showcase"><code>NASBRE Website</code></a></td>
-  </tr>
-  <tr>
-    <td width="155"><a href="https://github.com/users/osirisnasbre/projects/10"><img src="./assets/directory/github.svg" width="20" height="20" align="middle" alt=""> &nbsp;<strong>GitHub</strong></a></td>
-    <td width="690"><a href="https://github.com/osirisnasbre/github-readme-automations-showcase"><code>GitHub README Automations</code></a></td>
-  </tr>
-</table>
+<p>
+<a href="https://github.com/users/osirisnasbre/projects/6"><img src="./assets/directory/themes-label.svg" width="20%" alt="Themes"></a><a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img src="./assets/directory/themes-1.svg" width="16%" alt="CachyOS Liquid Glass"></a><a href="https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase"><img src="./assets/directory/themes-2.svg" width="16%" alt="Galaxy A11 Liquid Glass"></a><a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><img src="./assets/directory/themes-3.svg" width="16%" alt="iPad mini Liquid Glass"></a><a href="https://github.com/osirisnasbre/spotify-liquid-glass-showcase"><img src="./assets/directory/themes-4.svg" width="16%" alt="Spotify Liquid Glass"></a><a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img src="./assets/directory/themes-5.svg" width="16%" alt="Discord Liquid Glass"></a><br>
+<a href="https://github.com/users/osirisnasbre/projects/7"><img src="./assets/directory/systems-label.svg" width="20%" alt="Systems"></a><a href="https://github.com/osirisnasbre/standby-clock-showcase"><img src="./assets/directory/systems-1.svg" width="20%" alt="Standby Clock"></a><a href="https://github.com/osirisnasbre/reset-notifier-showcase"><img src="./assets/directory/systems-2.svg" width="20%" alt="Reset Notifier"></a><a href="https://github.com/osirisnasbre/nasbre-git-guard-showcase"><img src="./assets/directory/systems-3.svg" width="20%" alt="Git Guard"></a><a href="https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase"><img src="./assets/directory/systems-4.svg" width="20%" alt="Network Sharing"></a><br>
+<a href="https://github.com/users/osirisnasbre/projects/8"><img src="./assets/directory/minecraft-label.svg" width="20%" alt="Minecraft"></a><a href="https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase"><img src="./assets/directory/minecraft-1.svg" width="80%" alt="Minecraft Alpha Player Sync"></a><br>
+<a href="https://github.com/users/osirisnasbre/projects/9"><img src="./assets/directory/web-label.svg" width="20%" alt="Web"></a><a href="https://github.com/osirisnasbre/nasbre-website-showcase"><img src="./assets/directory/web-1.svg" width="80%" alt="NASBRE Website"></a><br>
+<a href="https://github.com/users/osirisnasbre/projects/10"><img src="./assets/directory/github-label.svg" width="20%" alt="GitHub"></a><a href="https://github.com/osirisnasbre/github-readme-automations-showcase"><img src="./assets/directory/github-1.svg" width="80%" alt="GitHub README Automations"></a>
+</p>
 
 </details>

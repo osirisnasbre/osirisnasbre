@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="46" viewBox="0 0 170 46">
+<title>Systems</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
+.accent{color:#72baff;fill:#72baff}.tile{fill:#161b22;stroke:#30363d}.detail{fill:#a8b3c0;font-size:13px;font-weight:400}
+@media(prefers-color-scheme:light){text{fill:#1f2328}.accent{color:#0969da;fill:#0969da}.tile{fill:#f6f8fa;stroke:#d1d9e0}.detail{fill:#57606a}}
+</style>
+<rect x="1" y="7" width="32" height="32" rx="8" class="accent" opacity=".14"/>
+<path transform="translate(7 13) scale(.83)" d="M3 4h18v12H3z M8 20h8M12 16v4M7 8l2 2-2 2m5 0h4" stroke="#72baff" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="28" style="font-size:16px">Systems</text>
+</svg>
