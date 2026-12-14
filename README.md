@@ -123,7 +123,7 @@
 <details open>
 <summary dir="rtl" title="Expand or collapse Hardware &amp; Setup"><picture><img align="left" src="./assets/profile-hardware-heading.svg" width="235" height="30" alt="Hardware &amp; Setup"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
-<picture><source media="(max-width: 767px)" srcset="./assets/mobile/setup.svg?v=2"><img src="./assets/setup.svg?v=2" width="100%" alt="Workstation and home server specifications"></picture>
+<picture><source media="(max-width: 767px)" srcset="./assets/mobile/setup.svg?v=3"><img src="./assets/setup.svg?v=3" width="100%" alt="Workstation and home server specifications"></picture>
 
 </details>
 
