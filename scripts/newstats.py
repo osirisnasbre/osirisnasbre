@@ -94,19 +94,21 @@ def evolution(rows, width, style, today=None):
         ("This Year", month.replace(month=1)),
     ]
     small = width == 320
+    order = (0, 2, 3) if small else (0, 1, 2, 3)
+    count = len(order)
     left, right = (68, 301) if small else (100, 814)
     style += """
-    @keyframes period {0% {opacity:1} 25%,100% {opacity:0}}
-    @keyframes digit {0% {opacity:1} 20%,100% {opacity:0}}
+    @keyframes period {0%% {opacity:1} %g%%,100%% {opacity:0}}
+    @keyframes digit {0%% {opacity:1} 20%%,100%% {opacity:0}}
     @keyframes drain {from {transform:scaleX(1)} to {transform:scaleX(0)}}
-    .period {animation: period 20s steps(1,end) infinite}
+    .period {animation: period %ds steps(1,end) infinite}
     .digit {animation: digit 5s steps(1,end) infinite}
     .meter {transform-box:fill-box;transform-origin:left;animation:drain 5s linear infinite}
     @media (prefers-reduced-motion: reduce) {
       .period,.digit,.meter {animation:none}
       .period,.timer {display:none}
       .year {display:inline;opacity:1}
-    }"""
+    }""" % (100/count, count*5)
     svg = frame(width, 223, "code evolution", "", "lines per day or month · linear scale", style)
     timer = ET.SubElement(svg, "g", {"class":"timer"})
     _box(timer, right-88, 3, 94, 17, BG)
@@ -117,9 +119,10 @@ def evolution(rows, width, style, today=None):
                                      "style":f"animation-delay:{-((5-i)%5)}s"})
         _label(g, right, 16, f"{5-i}s", GOLD, "end", 12, True)
     desc = []
-    for index, (label, start) in enumerate(periods):
+    for slot, index in enumerate(order):
+        label, start = periods[index]
         g = ET.SubElement(svg, "g", {"class":"period year" if index==3 else "period",
-                          "opacity":str(int(index==0)), "style":f"animation-delay:{-((4-index)%4)*5}s"})
+                          "opacity":str(int(index==0)), "style":f"animation-delay:{-((count-slot)%count)*5}s"})
         span = (today-start).days+1
         # One equally spaced column per calendar day or calendar month.
         def bucket(day):
@@ -166,18 +169,9 @@ def evolution(rows, width, style, today=None):
                               **{"stroke-dasharray":"2 4"})
                 if index != 1:
                     _label(g,cx,187,tick,DIM,"middle",11 if small else 12)
-                elif not small:
+                else:
                     _label(g,cx,182,day.strftime("%b"),DIM,"middle",10)
                     _label(g,cx,196,str(day.day),size=12,anchor="middle")
-                else:
-                    # Stagger adjacent days and center the month over its dates.
-                    _label(g,cx,179+11*(i%2),str(day.day),size=10,anchor="middle")
-                    if i == 0 or day.day == 1:
-                        end = max(j for j,d in enumerate(groups) if d.month == day.month)
-                        center = min(right-9,max(left+9,(cx+x(end))/2))
-                        _label(g,center,200,day.strftime("%b"),DIM,"middle",10)
-                    if day.day == 1 and i:
-                        _box(g,x(i-.5),57,1,144,DIM,opacity=".5")
         for series, color in enumerate((green, red)):
             points = [(x(i), y(pair[series])) for i, pair in enumerate(groups.values())]
             if len(points) == 1:
