@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="165" viewBox="0 0 850 165" role="img" aria-labelledby="title desc">
+<title id="title">most starred</title><desc id="desc">CachyOS Liquid Glass 1 star, Discord Liquid Glass 1 star, Galaxy A11 Liquid Glass 1 star, Git Guard 1 star, GitHub README Automations 1 star</desc>
+<style>
+@media (prefers-color-scheme: light) {
+ [fill="#0d1117"] { fill:#fff }
+ [stroke="#0d1117"] { stroke:#fff }
+ [stroke="#30363d"] { stroke:#b7c1cc }
+ [fill="#262e39"] { fill:#d0d7de }
+ [fill="#c9d1d9"] { fill:#1f2328 }
+ [fill="#a9b3be"] { fill:#475569 }
+ text[fill="#ffba18"] { fill:#945600 }
+}
+</style>
+<rect width="850" height="165" fill="#0d1117"/>
+<rect x="9.5" y="10.5" width="831" height="140" rx="4" fill="none" stroke="#30363d"/>
+<path d="M21 10.5H133 M547 150.5H834" stroke="#0d1117" stroke-width="16"/>
+<g font-family="monospace" font-size="13">
+<text x="29" y="15" fill="#ffba18" font-weight="700">most starred</text>
+<text x="29" y="40" fill="#c9d1d9">CachyOS Liquid Glass</text>
+<rect x="284" y="31" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="31" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="40" fill="#a9b3be" text-anchor="end">1 star</text>
+<text x="29" y="62" fill="#c9d1d9">Discord Liquid Glass</text>
+<rect x="284" y="53" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="53" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="62" fill="#a9b3be" text-anchor="end">1 star</text>
+<text x="29" y="84" fill="#c9d1d9">Galaxy A11 Liquid Glass</text>
+<rect x="284" y="75" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="75" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="84" fill="#a9b3be" text-anchor="end">1 star</text>
+<text x="29" y="106" fill="#c9d1d9">Git Guard</text>
+<rect x="284" y="97" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="97" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="106" fill="#a9b3be" text-anchor="end">1 star</text>
+<text x="29" y="128" fill="#c9d1d9">GitHub README Automations</text>
+<rect x="284" y="119" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="119" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="128" fill="#a9b3be" text-anchor="end">1 star</text>
+<text x="826" y="155" text-anchor="end" fill="#a9b3be">All 12 tied · first 5 alphabetically</text>
+</g>
+</svg>

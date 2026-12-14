@@ -138,14 +138,20 @@
 <details open>
 <summary dir="rtl" title="Expand or collapse Projects"><picture><img align="left" src="./assets/profile-projects-heading.svg" width="160" height="30" alt="Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
-**[Themes](https://github.com/users/osirisnasbre/projects/6)** — Liquid Glass themes for KDE Plasma, Android, iOS, Spotify and Discord.
+<picture><img src="./assets/profile-projects-stars.svg" width="100%" alt="Most Starred — Top 5"></picture>
 
-**[Systems](https://github.com/users/osirisnasbre/projects/7)** — Standby Clock, Reset Notifier, Git Guard and Network Sharing.
+<picture><img src="./assets/profile-projects-activity.svg" width="100%" alt="Most Recently Active — Top 5"></picture>
 
-**[Minecraft](https://github.com/users/osirisnasbre/projects/8)** — A prototype for syncing Minecraft Alpha player saves across sessions.
+<picture><img src="./assets/profile-projects-size.svg" width="100%" alt="Largest Projects — Top 5"></picture>
 
-**[Web](https://github.com/users/osirisnasbre/projects/9)** — The bilingual NASBRE website and portfolio.
+**[Themes](https://github.com/users/osirisnasbre/projects/6)** — [CachyOS Liquid Glass](https://github.com/osirisnasbre/cachyos-liquid-glass-showcase) · [Galaxy A11 Liquid Glass](https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase) · [iPad mini Liquid Glass](https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase) · [Spotify Liquid Glass](https://github.com/osirisnasbre/spotify-liquid-glass-showcase) · [Discord Liquid Glass](https://github.com/osirisnasbre/discord-liquid-glass-showcase)
 
-**[GitHub](https://github.com/users/osirisnasbre/projects/10)** — My profile README, live Spotify cassette and automated stats.
+**[Systems](https://github.com/users/osirisnasbre/projects/7)** — [Standby Clock](https://github.com/osirisnasbre/standby-clock-showcase) · [Reset Notifier](https://github.com/osirisnasbre/reset-notifier-showcase) · [Git Guard](https://github.com/osirisnasbre/nasbre-git-guard-showcase) · [Network Sharing](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase)
+
+**[Minecraft](https://github.com/users/osirisnasbre/projects/8)** — [Minecraft Alpha Player Sync](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase)
+
+**[Web](https://github.com/users/osirisnasbre/projects/9)** — [NASBRE Website](https://github.com/osirisnasbre/nasbre-website-showcase)
+
+**[GitHub](https://github.com/users/osirisnasbre/projects/10)** — [GitHub README Automations](https://github.com/osirisnasbre/github-readme-automations-showcase)
 
 </details>
