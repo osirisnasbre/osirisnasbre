@@ -108,7 +108,7 @@ def render(root: Path):
                     data = _tile(src, first, count - 1)
                     size = "100%"
                 ET.fromstring(data)
-                dest = FOLDER / name
+                dest = FOLDER / (name if part == "rankings" else "row-" + name)
                 assets[dest] = data
                 version = sha256(data.encode()).hexdigest()[:12]
                 return (f'<picture><source media="{MEDIA}" width="{size}" '
