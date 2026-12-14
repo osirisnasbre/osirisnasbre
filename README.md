@@ -129,7 +129,7 @@
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-commit-distribution.svg"><img src="./assets/profile-commit-distribution.svg" width="100%" alt="Commits by time of day in the America/Sao_Paulo time zone"></picture>
 
-<picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-commit-weekday-bars.svg"><img src="./assets/profile-commit-weekday-bars.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
+<picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-weekday-totals.svg"><img src="./assets/profile-weekday-totals.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-streak-terminal.svg"><img src="./assets/profile-streak-terminal.svg" width="100%" alt="GitHub contribution streak"></picture>
 

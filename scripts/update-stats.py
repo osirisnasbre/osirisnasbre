@@ -362,46 +362,56 @@ streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119
 
 def render_commit_bars(counts, days=None):
     weekly = days is not None
-    width, gap = (80, 110) if weekly else (23, 31)
+    width, gap = (38, 110) if weekly else (23, 31)
     title = 'Commits by weekday' if weekly else 'Commits by hour'
     axis = 'weekday from Monday to Sunday' if weekly else 'hour from 00 to 23'
 
+    baseline = 119 if weekly else 99
+    canvas = 184 if weekly else 146
+    total = sum(counts)
     maximum = max(counts)
     peak = f'peak {counts.index(maximum):02}:00' if maximum else 'no commits'
     if weekly and maximum:
         peak = 'peak ' + days[counts.index(maximum)]
     bars = []
     for index, count in enumerate(counts):
-        x = (55 if weekly else 57) + index * gap
+        x = (76 if weekly else 57) + index * gap
         label = days[index] if weekly else f'{index:02}'
         detail = label if weekly else label + ':00'
-        percent = f' · {100 * count / sum(counts):.2f}%' if weekly and maximum else ''
+        share = f'{100 * count / total:.2f}%' if total else '0.00%'
+        percent = f' · {share}' if weekly else ''
         height = 82 * count / maximum if count else 2
-        top = 99 - height
+        top = baseline - height
         color = '#ffba18' if count else '#30363d'
         opacity = .35 + .65 * count / maximum if count else 1
         bars.append(
             f'<rect x="{x}" y="{top:.2f}" width="{width}" height="{height:.2f}" '
             f'fill="{color}" opacity="{opacity:.3f}"><title>{detail} · {count} commits{percent}</title></rect>'
         )
-        for y in range(19, 99, 16):
+        for y in range(baseline - 80, baseline, 16):
             if top < y:
                 bars.append(f'<path d="M{x} {y}h{width}" stroke="#0d1117" stroke-opacity=".19"/>')
         if weekly or index % 3 == 0:
             bars.append(
-                f'<text x="{x + width/2}" y="116" text-anchor="middle" font-size="{13 if weekly else 11}">{label}</text>'
+                f'<text x="{x + width/2}" y="{baseline+17}" text-anchor="middle" font-size="{13 if weekly else 11}">{label}</text>'
             )
-    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="146" viewBox="0 0 850 146" role="img" aria-labelledby="title desc">
+        if weekly:
+            center = x + width / 2
+            bars.append(
+                f'<text x="{center}" y="{top-7:.2f}" text-anchor="middle" fill="#c9d1d9" font-weight="700">{count:,}</text>'
+                f'<text x="{center}" y="153" text-anchor="middle" font-size="12">{share}</text>'
+            )
+    return f'''<svg xmlns="http://www.w3.org/2000/svg" width="850" height="{canvas}" viewBox="0 0 850 {canvas}" role="img" aria-labelledby="title desc">
   {LIGHT_THEME}
   <title id="title">{title}</title>
   <desc id="desc">Authored commits by local {axis}, America/Sao_Paulo. {', '.join(map(str, counts))}.</desc>
-  <rect width="850" height="146" fill="#0d1117"/>
-  <rect x="9.5" y="10.5" width="831" height="121" rx="4" fill="none" stroke="#30363d"/>
-  <path d="M21 10.5H{177 if weekly else 152} M{552 if weekly else 589} 131.5H832" stroke="#0d1117" stroke-width="15"/>
+  <rect width="850" height="{canvas}" fill="#0d1117"/>
+  <rect x="9.5" y="10.5" width="831" height="{canvas-25}" rx="4" fill="none" stroke="#30363d"/>
+  <path d="M21 10.5H{177 if weekly else 152} M{552 if weekly else 589} {canvas-14.5}H832" stroke="#0d1117" stroke-width="15"/>
   <g font-family="monospace" font-size="13" fill="#8b949e">
     <text x="29" y="15" fill="#ffba18" font-weight="700">{title.lower()}</text>
     {"".join(bars)}
-    <text x="831" y="136" text-anchor="end">{peak} · America/Sao_Paulo</text>
+    <text x="831" y="{canvas-10}" text-anchor="end">{peak} · America/Sao_Paulo</text>
   </g>
 </svg>
 '''
@@ -454,7 +464,7 @@ period_rows = [
 (ROOT / 'assets/profile-commit-distribution.svg').write_text(
     render_commit_distribution('commits by time of day', period_rows, 210), encoding='utf-8'
 )
-(ROOT / 'assets/profile-commit-weekday-bars.svg').write_text(
+(ROOT / 'assets/profile-weekday-totals.svg').write_text(
     render_commit_bars(commit_weekdays, (
         'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'
     )), encoding='utf-8'

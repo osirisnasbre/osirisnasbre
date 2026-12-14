@@ -80,18 +80,24 @@ def _distribution(source, labels):
 def _bars(source, labels):
     bars = [node for node in source.findall(".//{*}rect") if node.find("{*}title") is not None]
     weekly = len(bars) == 7
-    if (len(bars), len(labels)) not in ((7, 9), (24, 10)):
+    if (len(bars), len(labels)) not in ((7, 23), (24, 10)):
         raise ValueError("Unexpected bar chart layout")
-    svg = _frame(source, labels[0], 169, labels[-1])
+    svg = _frame(source, labels[0], 197 if weekly else 169, labels[-1])
     peak = max(float(bar.get("height")) for bar in bars)
-    width, step = (30, 42) if weekly else (9, 12)
+    width, step = (16, 42) if weekly else (9, 12)
     for index, bar in enumerate(bars):
-        x = (19 if weekly else 17.5) + step * index
+        x = (26 if weekly else 17.5) + step * index
         h = round(88 * float(bar.get("height")) / peak, 2) if bar.get("fill") == GOLD else 2
-        rect = _box(svg, x, 116 - h, width, h, bar.get("fill"), opacity=bar.get("opacity"))
+        base = 126 if weekly else 116
+        rect = _box(svg, x, base - h, width, h, bar.get("fill"), opacity=bar.get("opacity"))
         ET.SubElement(rect, "title").text = bar.findtext("{*}title")
         if weekly:
-            _label(svg, x + width/2, 136, labels[1 + index][:3], DIM, "middle", 12)
+            day, count, share = labels[1 + index*3:4 + index*3]
+            center = x + width/2
+            _label(svg, center, base - h - 6, count, TEXT, "middle", min(12, 60 / len(count)), True)
+            _label(svg, center, 144, day[:3], DIM, "middle", 12)
+            percent = float(share.rstrip("%"))
+            _label(svg, center, 160, f"{percent:.1f}%", DIM, "middle", 11)
         elif index % 3 == 0:
             _label(svg, x + 4.5, 136, labels[1 + index//3], DIM, "middle", 12)
     return svg
@@ -122,7 +128,7 @@ def render(root: Path) -> None:
         "profile-languages-contiguous.svg": _languages,
         "profile-commit-hours-full-axis.svg": _bars,
         "profile-commit-distribution.svg": _distribution,
-        "profile-commit-weekday-bars.svg": _bars,
+        "profile-weekday-totals.svg": _bars,
         "profile-streak-terminal.svg": _streak,
     }
     output = {}
