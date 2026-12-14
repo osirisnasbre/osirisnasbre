@@ -136,7 +136,9 @@
 <br><br>
 
 <details open>
-<summary dir="rtl" title="Expand or collapse Projects"><picture><img align="left" src="./assets/profile-projects-heading.svg" width="160" height="30" alt="Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
+<summary dir="rtl" title="Expand or collapse Repositories &amp; Projects"><picture><img align="left" src="./assets/profile-projects-heading.svg" width="304" height="30" alt="Repositories &amp; Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
+
+### Repository Stats
 
 <!-- rankings:start -->
 
@@ -148,6 +150,8 @@
 <sub>Lines show current source size. Green and red counts show my historical additions and deletions. Activity covers the last 30 days and gives more weight to recent events. All 12 projects are tied on stars. The first three appear alphabetically.</sub>
 
 <!-- rankings:end -->
+
+### Projects by Category
 
 **[Themes](https://github.com/users/osirisnasbre/projects/6)** — [CachyOS Liquid Glass](https://github.com/osirisnasbre/cachyos-liquid-glass-showcase) · [Galaxy A11 Liquid Glass](https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase) · [iPad mini Liquid Glass](https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase) · [Spotify Liquid Glass](https://github.com/osirisnasbre/spotify-liquid-glass-showcase) · [Discord Liquid Glass](https://github.com/osirisnasbre/discord-liquid-glass-showcase)
 
