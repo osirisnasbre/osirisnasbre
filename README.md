@@ -15,9 +15,6 @@
 
 <br clear="all"><br>
 
-<p align="center"><a href="https://github.com/users/osirisnasbre/projects/6">Themes</a> &nbsp;·&nbsp; <a href="https://github.com/users/osirisnasbre/projects/7">Systems</a> &nbsp;·&nbsp; <a href="https://github.com/users/osirisnasbre/projects/8">Minecraft</a> &nbsp;·&nbsp; <a href="https://github.com/users/osirisnasbre/projects/9">Web</a> &nbsp;·&nbsp; <a href="https://github.com/users/osirisnasbre/projects/10">GitHub</a><br>
-<sub>Explore the portfolio by category. Each showcase explains the project and why its source stays private.</sub></p>
-
 <details open>
 <summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
