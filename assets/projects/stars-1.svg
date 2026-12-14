@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="414" height="88" viewBox="0 0 414 88">
+<title>CachyOS Liquid Glass · ★  1 star</title>
+<style>
+text{font-family:Arial,sans-serif}
+.border{stroke:#3d444d} .name{fill:#4493f8} .secondary{fill:#9198a1} .primary{fill:#f0f6fc}
+@media(prefers-color-scheme:light){.border{stroke:#d1d9e0} .name{fill:#0969da} .secondary{fill:#59636e} .primary{fill:#1f2328}}
+</style>
+<rect x=".5" y=".5" width="413" height="87" fill="none" rx="7" class="border"/>
+<path class="secondary" fill-rule="evenodd" d="M20 18h12v17H19a3 3 0 0 1-3-3V22a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v7h12v-9zm-1 11a1 1 0 0 0 0 2h11v-2z"/>
+<text x="41" y="32" class="name" font-size="16" font-weight="bold">CachyOS Liquid Glass</text>
+<rect x="354" y="15" width="42" height="22" rx="11" fill="none" class="border"/>
+<text x="375" y="30" text-anchor="middle" class="secondary" font-size="13">#1</text>
+<text x="18" y="66" font-size="14" class="primary">★  1 star</text></svg>
