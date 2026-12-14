@@ -191,7 +191,7 @@ def publish(rows, root):
     for folder, width in ((assets, 850), (assets/"mobile", 320)):
         folder.mkdir(exist_ok=True)
         for name, chart in (("activity-category", lines_by_category(counts, width, style)),
-                            ("evolution", evolution(rows, width, style))):
+                            ("code-evolution", evolution(rows, width, style))):
             ET.indent(chart)
             (folder / (name+".svg")).write_text(ET.tostring(chart, encoding="unicode")+"\n")
 
