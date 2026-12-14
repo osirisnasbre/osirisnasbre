@@ -200,7 +200,7 @@ for repo in [*owned, *external.values()]:
                 commits += 1
             added += commit['additions']
             removed += commit['deletions']
-            trend.append((repo["nameWithOwner"], authored_at.date(), commit["additions"], commit["deletions"]))
+            trend.append((repo["nameWithOwner"], authored_at, commit["additions"], commit["deletions"]))
 
 contacts = [
     ('Reddit', '@osirisnasbre'),

@@ -1,6 +1,6 @@
 """Aggregate profile trends from the commit stream already used for GitHub Stats."""
 from collections import Counter
-from datetime import date, timedelta
+from datetime import datetime, timedelta
 from pathlib import Path
 import sys
 import xml.etree.ElementTree as ET
@@ -74,7 +74,6 @@ def lines_by_category(counts, width, style):
 
 
 def evolution(rows, width, style, today=None):
-    from datetime import datetime
     from zoneinfo import ZoneInfo
     from math import ceil
     today = today or datetime.now(ZoneInfo("America/Sao_Paulo")).date()
@@ -86,10 +85,10 @@ def evolution(rows, width, style, today=None):
     for _ in range(5):
         sixth = (sixth-timedelta(days=1)).replace(day=1)
     periods = [
-        ("This week", today-timedelta(days=today.weekday())),
-        ("This month", month),
-        ("Last 6 months", sixth),
-        ("This year", month.replace(month=1)),
+        ("Last 7 Days", today-timedelta(days=6)),
+        ("Last 30 Days", today-timedelta(days=29)),
+        ("Last 6 Months", sixth),
+        ("This Year", month.replace(month=1)),
     ]
     small = width == 320
     left, right = (68, 301) if small else (100, 814)
@@ -119,11 +118,24 @@ def evolution(rows, width, style, today=None):
         g = ET.SubElement(svg, "g", {"class":"period year" if index==3 else "period",
                           "opacity":str(int(index==0)), "style":f"animation-delay:{-((4-index)%4)*5}s"})
         values = [0]
+        span = (today-start).days+1
+        positions = []
+        for stamp, change in sorted(changes.items()):
+            if start <= stamp.date() <= today and change:
+                positions.append((stamp.date()-start).days +
+                                 (stamp.hour*3600+stamp.minute*60+stamp.second)/86400)
+                values.append(values[-1]+change)
         groups = {}
         for i in range((today-start).days+1):
             day = start + timedelta(days=i)
-            values.append(values[-1]+changes[day])
-            key = ("W"+str(i//7+1) if index==1 else day.strftime("%b"))
+            if index == 0:
+                key = day.strftime("%a")
+            elif index == 1:
+                if (29-i)%7:
+                    continue
+                key = f"-{(29-i)//7}w" if i<29 else "Now"
+            else:
+                key = day.strftime("%b")
             groups.setdefault(key, []).append(i)
         desc.append(f"{label}: {values[-1]:+,} lines")
         _label(g, 18 if small else 29, 39, label, GOLD, size=13, bold=True)
@@ -136,13 +148,15 @@ def evolution(rows, width, style, today=None):
         lo = min(values)//step*step
         hi = max(lo+step,ceil(max(values)/step)*step)
         def x(i):
-            return round(left+i*(right-left)/(len(values)-1),2)
+            return round(left+i*(right-left)/span,2)
         def y(v):
             return round(167-110*(v-lo)/(hi-lo),2)
         for level in range(lo, hi+1, step):
             _box(g,left,y(level),right-left,1,EDGE if level==0 else TRACK)
             _label(g,left-7,y(level)+4,f"{level:,}",DIM,"end",11 if small else 12)
-        path = "M"+" L".join(f"{x(i)} {y(v)}" for i,v in enumerate(values))
+        path = f"M{left} {y(0)}" + "".join(
+            f" H{x(t)} V{y(v)}" for t,v in zip(positions,values[1:])
+        ) + f" H{right}"
         ET.SubElement(g,"path",d=path+f" V{y(0)} H{left} Z",fill=GOLD,opacity=".10")
         ET.SubElement(g,"path",d=path,fill="none",stroke=GOLD,
                       **{"stroke-width":"2","stroke-linejoin":"round"})
@@ -171,5 +185,5 @@ def publish(rows, root):
 if __name__ == "__main__":
     # Optional replay of a local JSON stream for layout tests.
     import json
-    rows = [(repo, date.fromisoformat(day), plus, minus) for repo, day, plus, minus in json.load(sys.stdin)]
+    rows = [(repo, datetime.fromisoformat(day), plus, minus) for repo, day, plus, minus in json.load(sys.stdin)]
     publish(rows, Path(__file__).resolve().parents[1])
