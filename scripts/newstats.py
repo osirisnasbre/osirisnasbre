@@ -193,24 +193,6 @@ def evolution(rows, width, style, today=None):
     return svg
 
 
-def static_charts(chart, assets):
-    """Freeze each desktop period without the auto timer or animation."""
-    from copy import deepcopy
-    folder = assets / "periods"
-    folder.mkdir(exist_ok=True)
-    for key, group in zip(("7d", "30d", "6m", "year"), chart.findall("g")[1:], strict=True):
-        output = deepcopy(chart)
-        for g in output.findall("g"):
-            output.remove(g)
-        output.find("style").text = chart.findtext("style").split("@keyframes")[0].rstrip()
-        chosen = deepcopy(group)
-        chosen.attrib.clear()
-        output.append(chosen)
-        output.find("desc").text = chosen.findtext("text") + " · lines added and removed"
-        ET.indent(output)
-        (folder / (key + ".svg")).write_text(ET.tostring(output, encoding="unicode") + "\n")
-
-
 def publish(rows, root):
     assets = root / "assets"
     style = ET.parse(assets / "profile-commit-hours-full-axis.svg").getroot().findtext("{*}style")
@@ -219,8 +201,6 @@ def publish(rows, root):
         folder.mkdir(exist_ok=True)
         for name, chart in (("activity-category", lines_by_category(counts, width, style)),
                             ("code-evolution-totals", evolution(rows, width, style))):
-            if width == 850 and name == "code-evolution-totals":
-                static_charts(chart, assets)
             ET.indent(chart)
             (folder / (name+".svg")).write_text(ET.tostring(chart, encoding="unicode")+"\n")
 
