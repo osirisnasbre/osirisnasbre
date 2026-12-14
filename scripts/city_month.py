@@ -125,7 +125,8 @@ def render(daily, today, light=None, mobile=False):
             roof = ground-floors*step
             if not count:
                 continue
-            add(f'<g><title>{start.isoformat()} · {count:,} commits</title>')
+            unit = "commit" if count == 1 else "commits"
+            add(f'<g><title>{start.isoformat()} · {count:,} {unit}</title>')
             box(x-pitch/2+1,roof,pitch-2,ground-roof,'sky')
             for side in (-1,1):
                 box(x+side*(pitch/2-1.5),roof,1,ground-roof,'line')

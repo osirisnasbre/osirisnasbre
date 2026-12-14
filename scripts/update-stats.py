@@ -396,9 +396,10 @@ def render_commit_bars(counts, days=None):
         top = baseline - height
         color = '#ffba18' if count else '#30363d'
         opacity = .72 + .28 * count / maximum if count else 1
+        unit = "commit" if count == 1 else "commits"
         bars.append(
             f'<rect x="{x}" y="{top:.2f}" width="{width}" height="{height:.2f}" '
-            f'fill="{color}" opacity="{opacity:.3f}"><title>{detail} · {count} commits{percent}</title></rect>'
+            f'fill="{color}" opacity="{opacity:.3f}"><title>{detail} · {count} {unit}{percent}</title></rect>'
         )
         for y in range(baseline - 80, baseline, 16):
             if top < y:
