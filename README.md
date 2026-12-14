@@ -140,7 +140,7 @@
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-weekday-totals.svg"><img src="./assets/profile-weekday-totals.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
 
-<picture><source media="(min-width: 768px) and (pointer: fine), (min-width: 1100px)" srcset="./assets/code-evolution-timed.svg"><img src="./assets/mobile/code-evolution-timed.svg" width="100%" alt="Lines added and removed per day or month"></picture>
+<picture><source media="(min-width: 768px) and (pointer: fine), (min-width: 1100px)" srcset="./assets/code-evolution-totals.svg"><img src="./assets/mobile/code-evolution-totals.svg" width="100%" alt="Lines added and removed per day or month"></picture>
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/activity-category.svg?v=2"><img src="./assets/activity-category.svg?v=2" width="100%" alt="Lines added minus lines removed by project category"></picture>
 
