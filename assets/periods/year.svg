@@ -1,0 +1,70 @@
+<svg width="850" height="223" viewBox="0 0 850 223" role="img" font-family="monospace" aria-labelledby="title desc" xmlns="http://www.w3.org/2000/svg">
+  <title id="title">Code evolution</title>
+  <desc id="desc">This Year · lines added and removed</desc>
+  <style>
+  @media (prefers-color-scheme: light) {
+    [fill="#0d1117"] { fill: #ffffff }
+    [stroke="#0d1117"] { stroke: #ffffff }
+    [stroke="#30363d"] { stroke: #b7c1cc }
+    [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
+    [fill="#c9d1d9"] { fill: #1f2328 }
+    [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#ffba18"] { fill: #945600 }
+  }
+
+    @media (prefers-color-scheme: light) {
+      [fill="#3fb950"] {fill:#137333} [stroke="#3fb950"] {stroke:#137333}
+      [fill="#ff6464"] {fill:#cf222e} [stroke="#ff6464"] {stroke:#cf222e}
+    }</style>
+  <rect x="0" y="0" width="850" height="223" fill="#0d1117" />
+  <rect x="9.5" y="11" width="831.0" height="199" fill="none" rx="4" stroke="#30363d" />
+  <rect x="22" y="3" width="134.39999999999998" height="16" fill="#0d1117" />
+  <text x="29" y="16" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">code evolution</text>
+  <rect x="522.7" y="202" width="307.3" height="17" fill="#0d1117" />
+  <text x="823" y="214" fill="#a9b3be" text-anchor="end" font-size="13">lines per day or month · linear scale</text>
+  <g>
+    <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
+    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">+ Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: +207,609)</tspan>
+    </text>
+    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">- Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: -48,460)</tspan>
+    </text>
+    <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
+    <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
+    <rect x="100" y="145.0" width="714" height="1" fill="#262e39" />
+    <text x="93" y="149.0" fill="#a9b3be" text-anchor="end" font-size="12">40,000</text>
+    <rect x="100" y="123.0" width="714" height="1" fill="#262e39" />
+    <text x="93" y="127.0" fill="#a9b3be" text-anchor="end" font-size="12">80,000</text>
+    <rect x="100" y="101.0" width="714" height="1" fill="#262e39" />
+    <text x="93" y="105.0" fill="#a9b3be" text-anchor="end" font-size="12">120,000</text>
+    <rect x="100" y="79.0" width="714" height="1" fill="#262e39" />
+    <text x="93" y="83.0" fill="#a9b3be" text-anchor="end" font-size="12">160,000</text>
+    <rect x="100" y="57.0" width="714" height="1" fill="#262e39" />
+    <text x="93" y="61.0" fill="#a9b3be" text-anchor="end" font-size="12">200,000</text>
+    <path d="M129.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="129.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Jan</text>
+    <path d="M189.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="189.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Feb</text>
+    <path d="M248.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="248.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Mar</text>
+    <path d="M308.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="308.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Apr</text>
+    <path d="M367.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="367.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">May</text>
+    <path d="M427.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="427.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Jun</text>
+    <path d="M486.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="486.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Jul</text>
+    <path d="M546.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="546.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Aug</text>
+    <path d="M605.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="605.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Sep</text>
+    <path d="M665.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="665.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Oct</text>
+    <path d="M724.75 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="724.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Nov</text>
+    <path d="M784.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
+    <text x="784.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Dec</text>
+    <path d="M129.75 167.0 L189.25 167.0 L248.75 167.0 L308.25 167.0 L367.75 167.0 L427.25 167.0 L486.75 167.0 L546.25 159.15 L605.75 163.5 L665.25 167.0 L724.75 155.53 L784.25 75.64" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M129.75 167.0 L189.25 167.0 L248.75 167.0 L308.25 167.0 L367.75 167.0 L427.25 167.0 L486.75 167.0 L546.25 166.66 L605.75 165.98 L665.25 167.0 L724.75 166.78 L784.25 141.93" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+  </g>
+</svg>
