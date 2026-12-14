@@ -42,7 +42,8 @@ def _frame(source, heading, height, footer=None):
 
 
 def _languages(source, labels):
-    bars = source.findall(".//{*}g/{*}rect")[1::2]
+    rects = source.findall(".//{*}g/{*}rect")
+    bars = rects[1::2]
     if not bars or len(labels) != 2 + 2 * len(bars):
         raise ValueError("Unexpected language chart layout")
     svg = _frame(source, labels[0], 53 + 22 * len(bars), labels[-1])
@@ -53,8 +54,8 @@ def _languages(source, labels):
         name, percentage = labels[1 + 2*i:3 + 2*i]
         y = 40 + i * 22
         _label(svg, 16, y, name, size=min(13, (left - 22) / (len(name) * .61)))
-        _box(svg, left, y - 10, width, 11, TRACK)
-        _box(svg, left, y - 10, round(width * float(percentage.rstrip("%")) / 100, 2),
+        _box(svg, left, y - 5, width, 1, EDGE)
+        _box(svg, left, y - 10, round(width * float(bar.get("width")) / float(rects[2*i].get("width")), 2),
              11, bar.get("fill"))
         _label(svg, 304, y, percentage, DIM, "end")
     return svg

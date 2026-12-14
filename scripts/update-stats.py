@@ -544,6 +544,7 @@ def render_languages(totals, colors):
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
+    peak = max(size for _, size in rows)
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title desc">',
@@ -564,12 +565,12 @@ def render_languages(totals, colors):
         color = colors.get(name, '#8b949e')
         svg.extend([
             f'    <text x="{x}" y="{y}" fill="#c9d1d9"{fit}>{escape(name)}</text>',
-            f'    <rect x="{x + 106}" y="{y - 12.5}" width="221" height="16" fill="#262e39"/>',
-            f'    <rect x="{x + 106}" y="{y - 12.5}" width="{221 * size / total:.2f}" height="16" fill="{color}"/>',
+            f'    <rect x="{x + 106}" y="{y - 5}" width="221" height="1" fill="#30363d"/>',
+            f'    <rect x="{x + 106}" y="{y - 12.5}" width="{221 * size / peak:.2f}" height="16" fill="{color}"/>',
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
-        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">by bytes · linear scale</text>',
+        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">by bytes · relative bars</text>',
         '  </g>',
         '</svg>',
     ])
