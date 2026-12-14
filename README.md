@@ -149,7 +149,7 @@
 
 <!-- rankings:end -->
 
-### Projects by Category
+### Repositories by Category
 
 <p>
 <a href="https://github.com/users/osirisnasbre/projects/6"><img src="./assets/category-rows/themes-label.svg" width="20%" alt="Themes"></a><a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img src="./assets/category-rows/repo-themes-1.svg" width="16%" alt="CachyOS Liquid Glass"></a><a href="https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase"><img src="./assets/category-rows/repo-themes-2.svg" width="16%" alt="Galaxy A11 Liquid Glass"></a><a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><img src="./assets/category-rows/repo-themes-3.svg" width="16%" alt="iPad mini Liquid Glass"></a><a href="https://github.com/osirisnasbre/spotify-liquid-glass-showcase"><img src="./assets/category-rows/repo-themes-4.svg" width="16%" alt="Spotify Liquid Glass"></a><a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img src="./assets/category-rows/repo-themes-5.svg" width="16%" alt="Discord Liquid Glass"></a><br>
