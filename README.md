@@ -136,7 +136,7 @@
 <br><br>
 
 <details open>
-<summary dir="rtl" title="Expand or collapse Repositories &amp; Projects"><picture><img align="left" src="./assets/profile-projects-heading.svg" width="304" height="30" alt="Repositories &amp; Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
+<summary dir="rtl" title="Expand or collapse Repositories &amp; Projects"><picture><img align="left" src="./assets/profile-repositories-and-projects.svg" width="304" height="30" alt="Repositories &amp; Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
 ### Repository Stats
 
