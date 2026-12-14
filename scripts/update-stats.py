@@ -249,7 +249,7 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Issues:', issues, right_width),
         dot + metric('Profile Views:', profile_views, left_width)
         + divider + metric('Code Reviews:', code_reviews, right_width),
-        dot + metric('Lines of Code (net):', added - removed, line_width - len('. ') - len(changes))
+        dot + metric('Lines of Code:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', dim),
     ]
@@ -259,7 +259,7 @@ for theme, bg, text, label, value, dim, green, red in [
         'font-family="monospace" font-size="16" xml:space="preserve">',
         '<title>GitHub Stats</title>',
         '<desc>GitHub account statistics. '
-        'Unique authored commits and net line changes across all accessible branches, excluding automatic profile updates.</desc>',
+        'Unique authored commits and lines added minus lines removed across all accessible branches, excluding automatic profile updates.</desc>',
         f'<rect width="620" height="570" rx="10" fill="{bg}"/>',
         f'<image x="0" y="0" width="620" height="298" href="data:image/png;base64,{cat_png}"/>',
         '<g font-size="13">',
