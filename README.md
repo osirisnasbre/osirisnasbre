@@ -2,7 +2,7 @@
   <source media="(max-width: 767px) and (prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/mobile-panel/dark.svg">
   <source media="(max-width: 767px)" srcset="https://raw.githubusercontent.com/osirisnasbre/osirisnasbre/mobile-panel/light.svg">
   <source media="(prefers-color-scheme: dark)" srcset="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/desktop-dark.svg?v=earpods8">
-  <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/desktop-light.svg?v=paper14" width="100%">
+  <img alt="osiris@nasbre profile with an ASCII cat, contact details and GitHub statistics" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/profile/desktop-light.svg?v=paper14" width="100%">
 </picture><img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;scale=0.1" width="1" height="1" align="right" alt="">
 
 <p align="center">
@@ -145,7 +145,7 @@
 
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/activity-category.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/activity-category.svg?v=2"><img src="./assets/activity-category.svg?v=2" width="100%" alt="Lines added minus lines removed by project category"></picture>
 
-<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-streak-grid.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-streak-grid.svg"><img src="./assets/profile-streak-grid.svg" width="100%" alt="GitHub contribution streak"></picture>
+<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-streak-grid.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-streak-grid.svg"><img src="./assets/profile-streak-grid.svg" width="100%" alt="Commit streaks, active days and busiest day, excluding automated profile updates"></picture>
 
 </details>
 
