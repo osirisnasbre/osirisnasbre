@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="344" viewBox="0 0 320 344" role="img" font-family="monospace" aria-labelledby="title desc">
   <title id="title">Lines by category</title>
-  <desc id="desc">Added minus removed lines by primary project category. Themes: 56,617, Web: 35,213, Systems: 25,279, iOS Jailbreaking: 21,714, Mobile Modding: 9,481, GitHub: 7,192, Minecraft: 2,264, Other: 1,110</desc>
+  <desc id="desc">Added minus removed lines by primary project category. Themes: 56,617, Web: 35,309, Systems: 24,777, iOS Jailbreaking: 21,714, Mobile Modding: 9,481, GitHub: 7,479, Minecraft: 2,264, Other: 1,612</desc>
   <style>
   @media (prefers-color-scheme: light) {
     [fill="#0d1117"] { fill: #ffffff }
@@ -17,45 +17,45 @@
   <rect x="11" y="3" width="160.2" height="16" fill="#0d1117" />
   <text x="18" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">lines by category</text>
   <rect x="106.39999999999998" y="323" width="204.60000000000002" height="17" fill="#0d1117" />
-  <text x="304" y="335" fill="#a9b3be" text-anchor="end" font-size="12">158,870 lines · all time</text>
+  <text x="304" y="335" fill="#a9b3be" text-anchor="end" font-size="12">159,253 lines · all time</text>
   <text x="16" y="41" fill="#c9d1d9" text-anchor="start" font-size="12">Themes</text>
   <text x="235" y="41" fill="#a9b3be" text-anchor="end" font-size="12">56,617 lines</text>
-  <text x="304" y="41" fill="#a9b3be" text-anchor="end" font-size="12">35.64%</text>
+  <text x="304" y="41" fill="#a9b3be" text-anchor="end" font-size="12">35.55%</text>
   <rect x="16" y="47" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="47" width="102.64" height="7" fill="#ffba18" />
+  <rect x="16" y="47" width="102.39" height="7" fill="#ffba18" />
   <text x="16" y="78" fill="#c9d1d9" text-anchor="start" font-size="12">Web</text>
-  <text x="235" y="78" fill="#a9b3be" text-anchor="end" font-size="12">35,213 lines</text>
-  <text x="304" y="78" fill="#a9b3be" text-anchor="end" font-size="12">22.16%</text>
+  <text x="235" y="78" fill="#a9b3be" text-anchor="end" font-size="12">35,309 lines</text>
+  <text x="304" y="78" fill="#a9b3be" text-anchor="end" font-size="12">22.17%</text>
   <rect x="16" y="84" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="84" width="63.83" height="7" fill="#ffba18" />
+  <rect x="16" y="84" width="63.85" height="7" fill="#ffba18" />
   <text x="16" y="115" fill="#c9d1d9" text-anchor="start" font-size="12">Systems</text>
-  <text x="235" y="115" fill="#a9b3be" text-anchor="end" font-size="12">25,279 lines</text>
-  <text x="304" y="115" fill="#a9b3be" text-anchor="end" font-size="12">15.91%</text>
+  <text x="235" y="115" fill="#a9b3be" text-anchor="end" font-size="12">24,777 lines</text>
+  <text x="304" y="115" fill="#a9b3be" text-anchor="end" font-size="12">15.56%</text>
   <rect x="16" y="121" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="121" width="45.83" height="7" fill="#ffba18" />
+  <rect x="16" y="121" width="44.81" height="7" fill="#ffba18" />
   <text x="16" y="152" fill="#c9d1d9" text-anchor="start" font-size="12">iOS Jailbreaking</text>
   <text x="235" y="152" fill="#a9b3be" text-anchor="end" font-size="12">21,714 lines</text>
-  <text x="304" y="152" fill="#a9b3be" text-anchor="end" font-size="12">13.67%</text>
+  <text x="304" y="152" fill="#a9b3be" text-anchor="end" font-size="12">13.63%</text>
   <rect x="16" y="158" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="158" width="39.36" height="7" fill="#ffba18" />
+  <rect x="16" y="158" width="39.27" height="7" fill="#ffba18" />
   <text x="16" y="189" fill="#c9d1d9" text-anchor="start" font-size="12">Mobile Modding</text>
   <text x="235" y="189" fill="#a9b3be" text-anchor="end" font-size="12">9,481 lines</text>
-  <text x="304" y="189" fill="#a9b3be" text-anchor="end" font-size="12">5.97%</text>
+  <text x="304" y="189" fill="#a9b3be" text-anchor="end" font-size="12">5.95%</text>
   <rect x="16" y="195" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="195" width="17.19" height="7" fill="#ffba18" />
+  <rect x="16" y="195" width="17.15" height="7" fill="#ffba18" />
   <text x="16" y="226" fill="#c9d1d9" text-anchor="start" font-size="12">GitHub</text>
-  <text x="235" y="226" fill="#a9b3be" text-anchor="end" font-size="12">7,192 lines</text>
-  <text x="304" y="226" fill="#a9b3be" text-anchor="end" font-size="12">4.53%</text>
+  <text x="235" y="226" fill="#a9b3be" text-anchor="end" font-size="12">7,479 lines</text>
+  <text x="304" y="226" fill="#a9b3be" text-anchor="end" font-size="12">4.70%</text>
   <rect x="16" y="232" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="232" width="13.04" height="7" fill="#ffba18" />
+  <rect x="16" y="232" width="13.53" height="7" fill="#ffba18" />
   <text x="16" y="263" fill="#c9d1d9" text-anchor="start" font-size="12">Minecraft</text>
   <text x="235" y="263" fill="#a9b3be" text-anchor="end" font-size="12">2,264 lines</text>
-  <text x="304" y="263" fill="#a9b3be" text-anchor="end" font-size="12">1.43%</text>
+  <text x="304" y="263" fill="#a9b3be" text-anchor="end" font-size="12">1.42%</text>
   <rect x="16" y="269" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="269" width="4.1" height="7" fill="#ffba18" />
+  <rect x="16" y="269" width="4.09" height="7" fill="#ffba18" />
   <text x="16" y="300" fill="#c9d1d9" text-anchor="start" font-size="12">Other</text>
-  <text x="235" y="300" fill="#a9b3be" text-anchor="end" font-size="12">1,110 lines</text>
-  <text x="304" y="300" fill="#a9b3be" text-anchor="end" font-size="12">0.70%</text>
+  <text x="235" y="300" fill="#a9b3be" text-anchor="end" font-size="12">1,612 lines</text>
+  <text x="304" y="300" fill="#a9b3be" text-anchor="end" font-size="12">1.01%</text>
   <rect x="16" y="306" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="306" width="2.01" height="7" fill="#ffba18" />
+  <rect x="16" y="306" width="2.92" height="7" fill="#ffba18" />
 </svg>

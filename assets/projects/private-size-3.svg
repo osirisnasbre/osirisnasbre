@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="314" height="98" viewBox="0 0 314 98">
+<svg xmlns="http://www.w3.org/2000/svg" width="322" height="98" viewBox="0 0 322 98">
 <title>Standby Clock · 11,379 lines of code · (19,366+, 4-)</title>
 <style>
 svg{font-family:Arial,sans-serif;font-size:15px}
@@ -6,9 +6,10 @@ svg{font-family:Arial,sans-serif;font-size:15px}
 .plus{fill:#3fb950} .minus{fill:#f85149}
 @media(prefers-color-scheme:light){.border{stroke:#d1d9e0} .name{fill:#0969da} .secondary{fill:#59636e} .primary{fill:#1f2328} .plus{fill:#1a7f37} .minus{fill:#cf222e}}
 </style>
+<g transform="translate(4 0)">
 <rect x=".5" y=".5" width="313" height="97" rx="7" fill="none" class="border"/>
 <path class="secondary" fill-rule="evenodd" d="M15 7h10v15H14a3 3 0 0 1-3-3V11a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v6h10V9zm-1 10a1 1 0 0 0 0 2h9v-2z"/>
 <text x="31" y="19" class="secondary" font-size="13">Private repository</text>
 <text x="301" y="19" text-anchor="end" class="secondary" font-size="14">#3</text>
 <text x="12" y="42" class="name" font-size="17" font-weight="bold">Standby Clock</text>
-<text x="12" y="64" class="primary">11,379 lines of code</text><text x="12" y="85" class="secondary" font-family="monospace">(<tspan class="plus">19,366+</tspan>, <tspan class="minus">4-</tspan>)</text></svg>
+<text x="12" y="64" class="primary">11,379 lines of code</text><text x="12" y="85" class="secondary" font-family="monospace">(<tspan class="plus">19,366+</tspan>, <tspan class="minus">4-</tspan>)</text></g></svg>

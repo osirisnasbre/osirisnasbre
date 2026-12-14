@@ -1,9 +1,9 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="207" height="30" viewBox="0 0 207 30">
+<svg xmlns="http://www.w3.org/2000/svg" width="246" height="30" viewBox="0 0 246 30">
   <style>
     text { fill: #1f2328; }
     @media (prefers-color-scheme: dark) {
       text { fill: #f0f6fc; }
     }
   </style>
-  <text x="0" y="21" font-family="system-ui, sans-serif" font-size="15" font-weight="600">Repositories &amp; Projects</text>
+  <text x="0" y="22" font-family="system-ui, sans-serif" font-size="19" font-weight="600" textLength="236" lengthAdjust="spacingAndGlyphs">Repositories &amp; Projects</text>
 </svg>

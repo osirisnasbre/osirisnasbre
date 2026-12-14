@@ -1,4 +1,4 @@
-"""Add narrow-screen artwork to the two generated repository sections."""
+"""Add narrow-screen artwork to the repository directory."""
 from hashlib import sha256
 from html import escape
 from pathlib import Path
@@ -7,36 +7,13 @@ import textwrap
 from xml.etree import ElementTree as ET
 
 MEDIA = "(max-width: 767px)"
-IMAGES = re.compile(r'<img [^>]*src="\./assets/(projects|category-rows)/([\w-]+\.svg)(?:\?[^"]*)?"[^>]*>')
+IMAGES = re.compile(r'<img [^>]*src="\./assets/category-rows/([\w-]+\.svg)(?:\?[^"]*)?"[^>]*>')
 FOLDER = Path("assets/mobile/projects")
 
 
 def _lines(label, limit):
     return textwrap.wrap(label, limit, break_on_hyphens=False,
                          max_lines=2, placeholder="…") or [label]
-
-
-def _card(svg, width):
-    """Reflow the existing public card. Preserve rank, visibility and both metrics."""
-    tag, rank, name, metric, extra = svg.findall("{*}text")
-    title = svg.findtext("{*}title")
-    label = title.split(" · ")[0]
-    # First column has a shorter heading and can get considerably narrower.
-    small = width == 120
-    height = 138 if small else 120
-    body = [f'<rect class="border" x=".5" y=".5" width="{width-1}" height="{height-1}" rx="7" fill="none"/>',
-            f'<text class="secondary" x="9" y="19" font-size="13">{escape(tag.text.split()[0])}</text>',
-            f'<text class="secondary" x="{width-9}" y="19" text-anchor="end" font-size="13">{escape(rank.text)}</text>']
-    lines = textwrap.wrap(label, 12 if small else 19, max_lines=3 if small else 2,
-                          break_on_hyphens=False, placeholder="…")
-    for i, line in enumerate(lines):
-        body.append(f'<text class="name" x="9" y="{41+i*17}" font-size="14" font-weight="bold">{escape(line)}</text>')
-    body.append(f'<text class="primary" x="9" y="{height-34}" font-size="14">{escape(metric.text)}</text>')
-    detail = escape(extra.text or "")
-    for span in extra:
-        detail += f'<tspan class="{span.attrib["class"]}">{escape(span.text)}</tspan>{escape(span.tail or "")}'
-    body.append(f'<text class="secondary" x="9" y="{height-12}" font-size="13">{detail}</text>')
-    return _svg(svg, width, height, "".join(body))
 
 
 def _svg(src, w, h, content):
@@ -88,36 +65,25 @@ def render(root: Path):
     path = root / "README.md"
     original = text = path.read_text()
     assets = {}
-    for part in ("rankings", "directory"):
-        start, end = f"<!-- {part}:start -->", f"<!-- {part}:end -->"
-        before, body = text.split(start)
-        body, after = body.split(end)
-        body = re.sub(r'<picture><source media="\(max-width: 767px\)" [^>]+>(<img [^>]+>)</picture>', r'\1', body)
-        if part == "rankings":
-            # GitHub scrolls wide tables within the README. Avoid breaking a title
-            # into four tiny words and shrinking its illustration to match.
-            body = body.replace('<th width="33%">', '<th width="33%" nowrap>')
-        rows = []
-        for row in body.split("\n"):
-            count = len(IMAGES.findall(row))
-            def adapt(match):
-                directory, name = match.groups()
-                src = ET.parse(root / "assets" / directory / name).getroot()
-                if part == "rankings":
-                    w = 120 if name.startswith("stars-") else 190
-                    data, size = _card(src, w), str(w)
-                else:
-                    first = match.start() == IMAGES.search(row).start()
-                    data = _tile(src, first, count - 1)
-                    size = "100%"
-                ET.fromstring(data)
-                dest = FOLDER / (name if part == "rankings" else "row-" + name)
-                assets[dest] = data
-                version = sha256(data.encode()).hexdigest()[:12]
-                return (f'<picture><source media="{MEDIA}" width="{size}" '
-                        f'srcset="./{dest}?v={version}">{match.group()}</picture>')
-            rows.append(IMAGES.sub(adapt, row))
-        text = before + start + "\n".join(rows) + end + after
+    start, end = "<!-- directory:start -->", "<!-- directory:end -->"
+    before, body = text.split(start)
+    body, after = body.split(end)
+    body = re.sub(r'<picture><source media="\(max-width: 767px\)" [^>]+>(<img [^>]+>)</picture>', r'\1', body)
+    rows = []
+    for row in body.split("\n"):
+        count = len(IMAGES.findall(row))
+        def adapt(match):
+            name = match.group(1)
+            src = ET.parse(root / "assets" / "category-rows" / name).getroot()
+            data = _tile(src, match.start() == IMAGES.search(row).start(), count - 1)
+            ET.fromstring(data)
+            dest = FOLDER / ("row-" + name)
+            assets[dest] = data
+            version = sha256(data.encode()).hexdigest()[:12]
+            return (f'<picture><source media="{MEDIA}" width="100%" '
+                    f'srcset="./{dest}?v={version}">{match.group()}</picture>')
+        rows.append(IMAGES.sub(adapt, row))
+    text = before + start + "\n".join(rows) + end + after
     folder = root / FOLDER
     folder.mkdir(parents=True, exist_ok=True)
     for file, data in assets.items():
@@ -125,6 +91,8 @@ def render(root: Path):
             (root/file).write_text(data)
     if text != original:
         path.write_text(text)
-    for old in folder.glob("*.svg"):
+    # Retain legacy cards if the ranking refresh failed this cycle.
+    pattern = "row-*.svg" if "assets/mobile/projects/stars-" in text else "*.svg"
+    for old in folder.glob(pattern):
         if old.relative_to(root) not in assets:
             old.unlink()
