@@ -60,17 +60,3 @@ def render(template, stamp):
                       dur=f'{cycle}s', repeatCount='indefinite', values='0;1;0;0',
                       keyTimes=f'0;{start/cycle:.9f};{stop/cycle:.9f};1')
     return ET.tostring(root, encoding='unicode')
-
-
-def light_panel(markup):
-    """Use a pale housing and dark red pixels without changing the animation."""
-    filters = (
-        '<defs><filter id="housing" color-interpolation-filters="sRGB">'
-        '<feColorMatrix values="-.32 .16 0 0 .97  -.47 .25 0 0 .98  -.48 .32 0 0 .99  0 0 0 1 0"/>'
-        '</filter><filter id="pixels" color-interpolation-filters="sRGB">'
-        '<feColorMatrix values="0 0 0 0 .62  0 0 0 0 .045  0 0 0 0 .08  0 0 0 1 0"/>'
-        '</filter></defs>'
-    )
-    return (markup.replace('<image width="249"', filters + '<image filter="url(#housing)" width="249"')
-            .replace('<image width="1310"', '<image filter="url(#pixels)" width="1310"')
-            .replace('#ff0000', '#9e0b14'))

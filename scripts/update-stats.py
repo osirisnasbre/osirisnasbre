@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
-from led import light_panel, render as render_led
+from led import render as render_led
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
@@ -276,7 +276,7 @@ for theme, bg, text, label, value, dim, green, red in [
               (183, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
-        light_panel(marquee) if theme == "light" else marquee,
+        marquee,
         '<g transform="translate(0 286)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
