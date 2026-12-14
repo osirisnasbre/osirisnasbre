@@ -140,9 +140,9 @@
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-weekday-totals.svg"><img src="./assets/profile-weekday-totals.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
 
-<picture><source media="(max-width: 767px)" srcset="./assets/mobile/evolution.svg"><img src="./assets/evolution.svg" width="100%" alt="Code evolution over time"></picture>
+<picture><source media="(max-width: 767px)" srcset="./assets/mobile/evolution.svg?v=2"><img src="./assets/evolution.svg?v=2" width="100%" alt="Code evolution over time"></picture>
 
-<picture><source media="(max-width: 767px)" srcset="./assets/mobile/activity-category.svg"><img src="./assets/activity-category.svg" width="100%" alt="Commits by project category"></picture>
+<picture><source media="(max-width: 767px)" srcset="./assets/mobile/activity-category.svg?v=2"><img src="./assets/activity-category.svg?v=2" width="100%" alt="Lines added minus lines removed by project category"></picture>
 
 <picture><source media="(max-width: 767px)" srcset="./assets/mobile/profile-streak-grid.svg"><img src="./assets/profile-streak-grid.svg" width="100%" alt="GitHub contribution streak"></picture>
 

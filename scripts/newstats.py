@@ -24,7 +24,10 @@ def category_counts(rows):
                 assignments.setdefault(f"{catalog.OWNER}/{key}", name)
         if name == "GitHub":
             assignments[f"{catalog.OWNER}/{catalog.OWNER}"] = name
-    return Counter(assignments.get(repo, "Other") for repo, *_ in rows)
+    counts = Counter()
+    for repo, _, added, removed in rows:
+        counts[assignments.get(repo, "Other")] += added - removed
+    return counts
 
 
 def frame(width, height, title, description, footer, style):
@@ -47,25 +50,26 @@ def frame(width, height, title, description, footer, style):
     return svg
 
 
-def activity(counts, width, style):
+def lines_by_category(counts, width, style):
     small = width == 320
     total = sum(counts.values())
+    scale = max(1, sum(map(abs, counts.values())))
     items = sorted(counts.items(), key=lambda c: (c[0] == "Other", -c[1], c[0]))
-    desc = "Authored commits by primary project category. " + ", ".join(
+    desc = "Added minus removed lines by primary project category. " + ", ".join(
         f"{label}: {value:,}" for label, value in items)
     step = 37 if small else 22
-    svg = frame(width, 48+step*len(items), "activity by category", desc,
-                f"{total:,} commits · all time", style)
+    svg = frame(width, 48+step*len(items), "lines by category", desc,
+                f"{total:,} lines · all time", style)
     for index, (name, count) in enumerate(items):
         y = 41 + index*step
         x, w, h = (16, 288, 7) if small else (360, 344, 10)
         _label(svg, 16 if small else 29, y, name if len(name) <= 20 else name[:19]+"…",
                size=12 if small else 13)
-        _label(svg, 235 if small else 325, y, f"{count:,} commits", DIM, "end", 12 if small else 13)
-        _label(svg, width-(16 if small else 29), y, f"{count/total:.2%}", DIM, "end", 12 if small else 13)
+        _label(svg, 235 if small else 325, y, f"{count:,} lines", DIM, "end", 12 if small else 13)
+        _label(svg, width-(16 if small else 29), y, f"{count/scale:.2%}", DIM, "end", 12 if small else 13)
         top = y+6 if small else y-9
         _box(svg, x, top, w, h, TRACK)
-        _box(svg, x, top, round(w*count/total, 2), h, GOLD)
+        _box(svg, x, top, round(w*abs(count)/scale, 2), h, GOLD if count >= 0 else "#ef5350")
     return svg
 
 
@@ -82,29 +86,43 @@ def evolution(rows, width, style):
         values.append(values[-1] + changes[start+timedelta(days=i)])
     small = width == 320
     desc = (f"Cumulative additions minus deletions from authored commits. "
-            f"{start} to {last}: {balance:,} to {values[-1]:,} net lines.")
-    svg = frame(width, 198, "code evolution", desc, "cumulative additions − deletions", style)
-    _label(svg, width-(16 if small else 29), 39, f"{values[-1]:,} net lines", GOLD, "end", 13, True)
-    left, right = (65, 286) if small else (100, 790)
-    low, high = min(0, min(values)), max(1, max(values))
-    for i in range(5):
-        y = 55+22*i
+            f"{start:%b %Y} to {last:%b %Y}. Line balance: {values[-1]:,}.")
+    levels = [0, 1000, 10000, 50000, 100000, 200000, 300000]
+    if min(values) < 0:
+        levels.insert(0, min(values))
+    if max(values) > levels[-1]:
+        levels.append(100000*((max(values)+99999)//100000))
+    bottom = 53 + 19*(len(levels)-1)
+    svg = frame(width, bottom+56, "code evolution", desc, "added − removed · nonlinear scale", style)
+    _label(svg, width-(16 if small else 29), 34, f"Line balance: {values[-1]:,}", GOLD, "end", 13, True)
+    left, right = (65, 300) if small else (100, 814)
+    for i, level in enumerate(levels):
+        y = bottom-19*i
         _box(svg, left, y, right-left, 1, TRACK)
-        _label(svg, left-7, y+4, f"{round(high-(high-low)*i/4):,}", DIM, "end", 11 if small else 12)
+        _label(svg, left-7, y+4, f"{level:,}", DIM, "end", 11 if small else 12)
+
     def point(i):
-        return (round(left + i*(right-left)/span, 2),
-                round(55 + 88*(high-values[i])/(high-low), 2))
+        v = values[i]
+        for j, (lo, hi) in enumerate(zip(levels, levels[1:])):
+            if v <= hi:
+                return (round(left+i*(right-left)/span, 2),
+                        round(bottom-19*(j+(v-lo)/(hi-lo)), 2))
+
     path = "M" + " L".join(f"{x} {y}" for x, y in map(point, range(span+1)))
-    ET.SubElement(svg, "path", d=path+f" V143 H{left} Z", fill=GOLD, opacity=".10")
+    baseline = bottom-19*levels.index(0)
+    ET.SubElement(svg, "path", d=path+f" V{baseline} H{left} Z", fill=GOLD, opacity=".10")
     ET.SubElement(svg, "path", d=path, fill="none", stroke=GOLD,
                   **{"stroke-width": "2", "stroke-linejoin": "round"})
-    ticks = min(span, 2 if small else 6)
-    for i in range(ticks+1):
-        index = round(span*i/ticks)
-        x, y = point(index)
-        day = start + timedelta(days=index)
-        ET.SubElement(svg, "circle", cx=str(x), cy=str(y), r="3.5", fill=GOLD, stroke=BG)
-        _label(svg, x, 164, day.strftime("%b %d"), DIM, "middle", 12)
+    months = {}
+    for i in range(span+1):
+        day = start + timedelta(days=i)
+        months.setdefault(day.replace(day=1), []).append(i)
+    previous = -100
+    for month, indices in months.items():
+        x = (point(indices[0])[0]+point(indices[-1])[0])/2
+        if x-previous >= 34:
+            _label(svg, x, bottom+20, month.strftime("%b"), DIM, "middle", 12)
+            previous = x
     return svg
 
 
@@ -114,7 +132,7 @@ def publish(rows, root):
     counts = category_counts(rows)
     for folder, width in ((assets, 850), (assets/"mobile", 320)):
         folder.mkdir(exist_ok=True)
-        for name, chart in (("activity-category", activity(counts, width, style)),
+        for name, chart in (("activity-category", lines_by_category(counts, width, style)),
                             ("evolution", evolution(rows, width, style))):
             ET.indent(chart)
             (folder / (name+".svg")).write_text(ET.tostring(chart, encoding="unicode")+"\n")
