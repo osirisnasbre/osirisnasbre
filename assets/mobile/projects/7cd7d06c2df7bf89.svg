@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="64" viewBox="0 0 170 64"><title>Mobile Modding</title><style>
+.band{fill:#161b22}
+text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
+.accent{color:#65d6e9;fill:#65d6e9}.tile{fill:#161b22;stroke:#30363d}.detail{fill:#a8b3c0;font-size:13px;font-weight:400}
+@media(prefers-color-scheme:light){.band{fill:#f3f5f7}text{fill:#1f2328}.accent{color:#087f94;fill:#087f94}.tile{fill:#f6f8fa;stroke:#d1d9e0}.detail{fill:#57606a}}
+</style><rect class="band" x="0" y="4" width="170" height="56" rx="8"/><g transform="translate(10 9)">
+<rect x="1" y="7" width="32" height="32" rx="8" class="accent" opacity=".14" />
+<path transform="translate(7 13) scale(.83)" d="M7 2h10q2 0 2 2v16q0 2-2 2H7q-2 0-2-2V4q0-2 2-2ZM10 18h4" stroke="#65d6e9" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round" />
+<text x="41" y="28" style="font-size:14px">Mobile Modding</text></g></svg>
