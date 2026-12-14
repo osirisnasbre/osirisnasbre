@@ -73,56 +73,86 @@ def lines_by_category(counts, width, style):
     return svg
 
 
-def evolution(rows, width, style):
+def evolution(rows, width, style, today=None):
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    from math import ceil
+    today = today or datetime.now(ZoneInfo("America/Sao_Paulo")).date()
     changes = Counter()
     for _, day, added, removed in rows:
         changes[day] += added - removed
-    first, last = min(changes), max(changes)
-    start = max(first - timedelta(days=1), last - timedelta(days=365))
-    span = (last-start).days
-    balance = sum(v for day, v in changes.items() if day <= start)
-    values = [balance]
-    for i in range(1, span+1):
-        values.append(values[-1] + changes[start+timedelta(days=i)])
+    month = today.replace(day=1)
+    sixth = month
+    for _ in range(5):
+        sixth = (sixth-timedelta(days=1)).replace(day=1)
+    periods = [
+        ("This week", today-timedelta(days=today.weekday())),
+        ("This month", month),
+        ("Last 6 months", sixth),
+        ("This year", month.replace(month=1)),
+    ]
     small = width == 320
-    desc = (f"Cumulative additions minus deletions from authored commits. "
-            f"{start:%b %Y} to {last:%b %Y}. Line balance: {values[-1]:,}.")
-    levels = [0, 1000, 10000, 50000, 100000, 200000, 300000]
-    if min(values) < 0:
-        levels.insert(0, min(values))
-    if max(values) > levels[-1]:
-        levels.append(100000*((max(values)+99999)//100000))
-    bottom = 53 + 19*(len(levels)-1)
-    svg = frame(width, bottom+56, "code evolution", desc, "added − removed · nonlinear scale", style)
-    _label(svg, width-(16 if small else 29), 34, f"Line balance: {values[-1]:,}", GOLD, "end", 13, True)
-    left, right = (65, 300) if small else (100, 814)
-    for i, level in enumerate(levels):
-        y = bottom-19*i
-        _box(svg, left, y, right-left, 1, TRACK)
-        _label(svg, left-7, y+4, f"{level:,}", DIM, "end", 11 if small else 12)
-
-    def point(i):
-        v = values[i]
-        for j, (lo, hi) in enumerate(zip(levels, levels[1:])):
-            if v <= hi:
-                return (round(left+i*(right-left)/span, 2),
-                        round(bottom-19*(j+(v-lo)/(hi-lo)), 2))
-
-    path = "M" + " L".join(f"{x} {y}" for x, y in map(point, range(span+1)))
-    baseline = bottom-19*levels.index(0)
-    ET.SubElement(svg, "path", d=path+f" V{baseline} H{left} Z", fill=GOLD, opacity=".10")
-    ET.SubElement(svg, "path", d=path, fill="none", stroke=GOLD,
-                  **{"stroke-width": "2", "stroke-linejoin": "round"})
-    months = {}
-    for i in range(span+1):
-        day = start + timedelta(days=i)
-        months.setdefault(day.replace(day=1), []).append(i)
-    previous = -100
-    for month, indices in months.items():
-        x = (point(indices[0])[0]+point(indices[-1])[0])/2
-        if x-previous >= 34:
-            _label(svg, x, bottom+20, month.strftime("%b"), DIM, "middle", 12)
-            previous = x
+    left, right = (68, 301) if small else (100, 814)
+    style += """
+    @keyframes period {0% {opacity:1} 25%,100% {opacity:0}}
+    @keyframes digit {0% {opacity:1} 20%,100% {opacity:0}}
+    @keyframes drain {from {transform:scaleX(1)} to {transform:scaleX(0)}}
+    .period {animation: period 20s steps(1,end) infinite}
+    .digit {animation: digit 5s steps(1,end) infinite}
+    .meter {transform-box:fill-box;transform-origin:left;animation:drain 5s linear infinite}
+    @media (prefers-reduced-motion: reduce) {
+      .period,.digit,.meter {animation:none}
+      .period,.timer {display:none}
+      .year {display:inline;opacity:1}
+    }"""
+    svg = frame(width, 223, "code evolution", "", "added − removed · linear scale", style)
+    timer = ET.SubElement(svg, "g", {"class":"timer"})
+    _box(timer, right-88, 3, 94, 17, BG)
+    _box(timer, right-80, 10, 48, 3, TRACK)
+    _box(timer, right-80, 10, 48, 3, GOLD, **{"class":"meter"})
+    for i in range(5):
+        g = ET.SubElement(timer, "g", {"class":"digit", "opacity":str(int(i==0)),
+                                     "style":f"animation-delay:{-((5-i)%5)}s"})
+        _label(g, right, 16, f"{5-i}s", GOLD, "end", 12, True)
+    desc = []
+    for index, (label, start) in enumerate(periods):
+        g = ET.SubElement(svg, "g", {"class":"period year" if index==3 else "period",
+                          "opacity":str(int(index==0)), "style":f"animation-delay:{-((4-index)%4)*5}s"})
+        values = [0]
+        groups = {}
+        for i in range((today-start).days+1):
+            day = start + timedelta(days=i)
+            values.append(values[-1]+changes[day])
+            key = ("W"+str(i//7+1) if index==1 else day.strftime("%b"))
+            groups.setdefault(key, []).append(i)
+        desc.append(f"{label}: {values[-1]:+,} lines")
+        _label(g, 18 if small else 29, 39, label, GOLD, size=13, bold=True)
+        _label(g, right, 39, f"{values[-1]:+,} lines", anchor="end", bold=True)
+        # Round tick spacing upward, retaining zero and both signed extremes.
+        delta = max(values)-min(values)
+        raw = max(1, ceil(delta/5))
+        base = 10**(len(str(raw))-1)
+        step = next(int(n*base) for n in (1,1.5,2,2.5,3,4,5,6,8,10) if int(n*base)>=raw)
+        lo = min(values)//step*step
+        hi = max(lo+step,ceil(max(values)/step)*step)
+        def x(i):
+            return round(left+i*(right-left)/(len(values)-1),2)
+        def y(v):
+            return round(167-110*(v-lo)/(hi-lo),2)
+        for level in range(lo, hi+1, step):
+            _box(g,left,y(level),right-left,1,EDGE if level==0 else TRACK)
+            _label(g,left-7,y(level)+4,f"{level:,}",DIM,"end",11 if small else 12)
+        path = "M"+" L".join(f"{x(i)} {y(v)}" for i,v in enumerate(values))
+        ET.SubElement(g,"path",d=path+f" V{y(0)} H{left} Z",fill=GOLD,opacity=".10")
+        ET.SubElement(g,"path",d=path,fill="none",stroke=GOLD,
+                      **{"stroke-width":"2","stroke-linejoin":"round"})
+        previous = -100
+        for key,indices in groups.items():
+            cx = x((indices[0]+indices[-1]+1)/2)
+            if cx-previous >= 29:
+                _label(g,cx,187,key,DIM,"middle",11 if small else 12)
+                previous = cx
+    svg.find("desc").text = "Additions minus deletions. " + ". ".join(desc)
     return svg
 
 
