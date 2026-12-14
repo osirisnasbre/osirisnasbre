@@ -156,8 +156,7 @@ def evolution(rows, width, style, today=None):
             if index == 0:
                 tick = day.strftime("%a")
             elif index == 1:
-                tick = ("Now" if day == today else f"-{(today-day).days//7}w"
-                        if (today-day).days % 7 == 0 else "")
+                tick = f"{day:%b} {day.day}"
             else:
                 tick = day.strftime("%b")
                 if small and len(groups) > 8:
@@ -165,7 +164,20 @@ def evolution(rows, width, style, today=None):
             if tick:
                 ET.SubElement(g, "path", d=f"M{cx} 57 V171", stroke=EDGE,
                               **{"stroke-dasharray":"2 4"})
-                _label(g,cx,187,tick,DIM,"middle",11 if small else 12)
+                if index != 1:
+                    _label(g,cx,187,tick,DIM,"middle",11 if small else 12)
+                elif not small:
+                    _label(g,cx,182,day.strftime("%b"),DIM,"middle",10)
+                    _label(g,cx,196,str(day.day),size=12,anchor="middle")
+                else:
+                    # Stagger adjacent days and center the month over its dates.
+                    _label(g,cx,179+11*(i%2),str(day.day),size=10,anchor="middle")
+                    if i == 0 or day.day == 1:
+                        end = max(j for j,d in enumerate(groups) if d.month == day.month)
+                        center = min(right-9,max(left+9,(cx+x(end))/2))
+                        _label(g,center,200,day.strftime("%b"),DIM,"middle",10)
+                    if day.day == 1 and i:
+                        _box(g,x(i-.5),57,1,144,DIM,opacity=".5")
         for series, color in enumerate((green, red)):
             points = [(x(i), y(pair[series])) for i, pair in enumerate(groups.values())]
             if len(points) == 1:
