@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="223" viewBox="0 0 850 223" role="img" font-family="monospace" aria-labelledby="title desc">
   <title id="title">Code evolution</title>
-  <desc id="desc">Additions minus deletions. Last 7 Days: +21,857 lines. Last 30 Days: +140,271 lines. Last 6 Months: +159,149 lines. This Year: +159,149 lines</desc>
+  <desc id="desc">Lines added and removed. Last 7 Days: Tue 08 Dec +634 −53, Wed 09 Dec +0 −0, Thu 10 Dec +3847 −1823, Fri 11 Dec +14824 −3245, Sat 12 Dec +2088 −1452, Sun 13 Dec +30480 −32211, Mon 14 Dec +11952 −3184. Last 30 Days: Sun 15 Nov +0 −0, Mon 16 Nov +0 −0, Tue 17 Nov +0 −0, Wed 18 Nov +2373 −0, Thu 19 Nov +68 −0, Fri 20 Nov +0 −0, Sat 21 Nov +0 −0, Sun 22 Nov +0 −0, Mon 23 Nov +0 −0, Tue 24 Nov +0 −0, Wed 25 Nov +0 −0, Thu 26 Nov +0 −0, Fri 27 Nov +0 −0, Sat 28 Nov +0 −0, Sun 29 Nov +9345 −358, Mon 30 Nov +8354 −46, Tue 01 Dec +2263 −300, Wed 02 Dec +37348 −231, Thu 03 Dec +3498 −60, Fri 04 Dec +26997 −1482, Sat 05 Dec +0 −0, Sun 06 Dec +5643 −1247, Mon 07 Dec +26543 −294, Tue 08 Dec +634 −53, Wed 09 Dec +0 −0, Thu 10 Dec +3847 −1823, Fri 11 Dec +14824 −3245, Sat 12 Dec +2088 −1452, Sun 13 Dec +30480 −32211, Mon 14 Dec +11952 −3184. Last 6 Months: Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +166117 −45582. This Year: Jan +0 −0, Feb +0 −0, Mar +0 −0, Apr +0 −0, May +0 −0, Jun +0 −0, Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +166117 −45582</desc>
   <style>
   @media (prefers-color-scheme: light) {
     [fill="#0d1117"] { fill: #ffffff }
@@ -12,6 +12,10 @@
     [fill="#ffba18"] { fill: #945600 }
   }
 
+    @media (prefers-color-scheme: light) {
+      [fill="#3fb950"] {fill:#137333} [stroke="#3fb950"] {stroke:#137333}
+      [fill="#ff6464"] {fill:#cf222e} [stroke="#ff6464"] {stroke:#cf222e}
+    }
     @keyframes period {0% {opacity:1} 25%,100% {opacity:0}}
     @keyframes digit {0% {opacity:1} 20%,100% {opacity:0}}
     @keyframes drain {from {transform:scaleX(1)} to {transform:scaleX(0)}}
@@ -27,8 +31,8 @@
   <rect x="9.5" y="11" width="831.0" height="199" fill="none" rx="4" stroke="#30363d" />
   <rect x="22" y="3" width="134.39999999999998" height="16" fill="#0d1117" />
   <text x="29" y="16" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">code evolution</text>
-  <rect x="578.0" y="202" width="252.0" height="17" fill="#0d1117" />
-  <text x="823" y="214" fill="#a9b3be" text-anchor="end" font-size="13">added − removed · linear scale</text>
+  <rect x="522.7" y="202" width="307.3" height="17" fill="#0d1117" />
+  <text x="823" y="214" fill="#a9b3be" text-anchor="end" font-size="13">lines per day or month · linear scale</text>
   <g class="timer">
     <rect x="726" y="3" width="94" height="17" fill="#0d1117" />
     <rect x="734" y="10" width="48" height="3" fill="#262e39" />
@@ -51,19 +55,22 @@
   </g>
   <g class="period" opacity="1" style="animation-delay:0s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 7 Days</text>
-    <text x="814" y="39" fill="#c9d1d9" text-anchor="end" font-size="13" font-weight="700">+21,857 lines</text>
+    <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
+    <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
+    <rect x="740" y="33" width="14" height="3" fill="#ff6464" />
+    <text x="759" y="39" fill="#ff6464" text-anchor="start" font-size="12" font-weight="700">Removed</text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
     <rect x="100" y="145.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="149.0" fill="#a9b3be" text-anchor="end" font-size="12">10,000</text>
+    <text x="93" y="149.0" fill="#a9b3be" text-anchor="end" font-size="12">8,000</text>
     <rect x="100" y="123.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="127.0" fill="#a9b3be" text-anchor="end" font-size="12">20,000</text>
+    <text x="93" y="127.0" fill="#a9b3be" text-anchor="end" font-size="12">16,000</text>
     <rect x="100" y="101.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="105.0" fill="#a9b3be" text-anchor="end" font-size="12">30,000</text>
+    <text x="93" y="105.0" fill="#a9b3be" text-anchor="end" font-size="12">24,000</text>
     <rect x="100" y="79.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="83.0" fill="#a9b3be" text-anchor="end" font-size="12">40,000</text>
+    <text x="93" y="83.0" fill="#a9b3be" text-anchor="end" font-size="12">32,000</text>
     <rect x="100" y="57.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="61.0" fill="#a9b3be" text-anchor="end" font-size="12">50,000</text>
+    <text x="93" y="61.0" fill="#a9b3be" text-anchor="end" font-size="12">40,000</text>
     <path d="M151.0 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="151.0" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Tue</text>
     <path d="M253.0 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
@@ -78,24 +85,27 @@
     <text x="661.0" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Sun</text>
     <path d="M763.0 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="763.0" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Mon</text>
-    <path d="M100 167.0 H151.0 V165.72 H355.0 V161.27 H457.0 V135.8 H559.0 V134.4 H661.0 V138.2 H763.0 V118.91 H814 V167.0 H100 Z" fill="#ffba18" opacity=".10" />
-    <path d="M100 167.0 H151.0 V165.72 H355.0 V161.27 H457.0 V135.8 H559.0 V134.4 H661.0 V138.2 H763.0 V118.91 H814 M151.0 165.77 V165.72 M355.0 165.59 V161.27 M457.0 161.26 V135.79 M559.0 136.2 V134.4 M661.0 142.66 V72.4 M763.0 138.16 V118.91" fill="none" stroke="#ffba18" stroke-width="2" stroke-linejoin="round" />
+    <path d="M151.0 165.26 L253.0 167.0 L355.0 156.42 L457.0 126.23 L559.0 161.26 L661.0 83.18 L763.0 134.13" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M151.0 166.85 L253.0 167.0 L355.0 161.99 L457.0 158.08 L559.0 163.01 L661.0 78.42 L763.0 158.24" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
   <g class="period" opacity="0" style="animation-delay:-15s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 30 Days</text>
-    <text x="814" y="39" fill="#c9d1d9" text-anchor="end" font-size="13" font-weight="700">+140,271 lines</text>
+    <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
+    <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
+    <rect x="740" y="33" width="14" height="3" fill="#ff6464" />
+    <text x="759" y="39" fill="#ff6464" text-anchor="start" font-size="12" font-weight="700">Removed</text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
     <rect x="100" y="145.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="149.0" fill="#a9b3be" text-anchor="end" font-size="12">40,000</text>
+    <text x="93" y="149.0" fill="#a9b3be" text-anchor="end" font-size="12">8,000</text>
     <rect x="100" y="123.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="127.0" fill="#a9b3be" text-anchor="end" font-size="12">80,000</text>
+    <text x="93" y="127.0" fill="#a9b3be" text-anchor="end" font-size="12">16,000</text>
     <rect x="100" y="101.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="105.0" fill="#a9b3be" text-anchor="end" font-size="12">120,000</text>
+    <text x="93" y="105.0" fill="#a9b3be" text-anchor="end" font-size="12">24,000</text>
     <rect x="100" y="79.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="83.0" fill="#a9b3be" text-anchor="end" font-size="12">160,000</text>
+    <text x="93" y="83.0" fill="#a9b3be" text-anchor="end" font-size="12">32,000</text>
     <rect x="100" y="57.0" width="714" height="1" fill="#262e39" />
-    <text x="93" y="61.0" fill="#a9b3be" text-anchor="end" font-size="12">200,000</text>
+    <text x="93" y="61.0" fill="#a9b3be" text-anchor="end" font-size="12">40,000</text>
     <path d="M135.7 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="135.7" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">-4w</text>
     <path d="M302.3 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
@@ -106,12 +116,15 @@
     <text x="635.5" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">-1w</text>
     <path d="M802.1 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="802.1" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Now</text>
-    <path d="M100 167.0 H183.3 V165.69 H207.1 V165.66 H445.1 V160.71 H468.9 V156.15 H492.7 V155.07 H516.5 V134.65 H540.3 V132.76 H564.1 V118.73 H611.7 V116.31 H635.5 V101.87 H659.3 V101.55 H706.9 V100.44 H730.7 V94.07 H754.5 V93.72 H778.3 V94.67 H802.1 V89.85 H814 V167.0 H100 Z" fill="#ffba18" opacity=".10" />
-    <path d="M100 167.0 H183.3 V165.69 H207.1 V165.66 H445.1 V160.71 H468.9 V156.15 H492.7 V155.07 H516.5 V134.65 H540.3 V132.76 H564.1 V118.73 H611.7 V116.31 H635.5 V101.87 H659.3 V101.55 H706.9 V100.44 H730.7 V94.07 H754.5 V93.72 H778.3 V94.67 H802.1 V89.85 H814 M183.3 165.69 V165.69 M207.1 165.66 V165.66 M445.1 160.83 V160.71 M468.9 159.82 V156.15 M492.7 156.14 V155.04 M516.5 155.06 V134.65 M540.3 134.15 V132.76 M564.1 121.12 V118.73 M611.7 117.44 V116.31 M635.5 116.31 V101.87 M659.3 101.56 V101.55 M706.9 101.52 V100.44 M730.7 100.44 V94.07 M754.5 94.17 V93.72 M778.3 95.79 V78.22 M802.1 94.66 V89.85" fill="none" stroke="#ffba18" stroke-width="2" stroke-linejoin="round" />
+    <path d="M111.9 167.0 L135.7 167.0 L159.5 167.0 L183.3 160.47 L207.1 166.81 L230.9 167.0 L254.7 167.0 L278.5 167.0 L302.3 167.0 L326.1 167.0 L349.9 167.0 L373.7 167.0 L397.5 167.0 L421.3 167.0 L445.1 141.3 L468.9 144.03 L492.7 160.78 L516.5 64.29 L540.3 157.38 L564.1 92.76 L587.9 167.0 L611.7 151.48 L635.5 94.01 L659.3 165.26 L683.1 167.0 L706.9 156.42 L730.7 126.23 L754.5 161.26 L778.3 83.18 L802.1 134.13" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M111.9 167.0 L135.7 167.0 L159.5 167.0 L183.3 167.0 L207.1 167.0 L230.9 167.0 L254.7 167.0 L278.5 167.0 L302.3 167.0 L326.1 167.0 L349.9 167.0 L373.7 167.0 L397.5 167.0 L421.3 167.0 L445.1 166.02 L468.9 166.87 L492.7 166.18 L516.5 166.36 L540.3 166.84 L564.1 162.92 L587.9 167.0 L611.7 163.57 L635.5 166.19 L659.3 166.85 L683.1 167.0 L706.9 161.99 L730.7 158.08 L754.5 163.01 L778.3 78.42 L802.1 158.24" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
   <g class="period" opacity="0" style="animation-delay:-10s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 6 Months</text>
-    <text x="814" y="39" fill="#c9d1d9" text-anchor="end" font-size="13" font-weight="700">+159,149 lines</text>
+    <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
+    <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
+    <rect x="740" y="33" width="14" height="3" fill="#ff6464" />
+    <text x="759" y="39" fill="#ff6464" text-anchor="start" font-size="12" font-weight="700">Removed</text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
     <rect x="100" y="145.0" width="714" height="1" fill="#262e39" />
@@ -136,12 +149,15 @@
     <text x="635.5" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Nov</text>
     <path d="M754.5 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="754.5" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Dec</text>
-    <path d="M100 167.0 H278.5 V159.49 H397.5 V157.01 H635.5 V145.76 H754.5 V79.47 H814 V167.0 H100 Z" fill="#ffba18" opacity=".10" />
-    <path d="M100 167.0 H278.5 V159.49 H397.5 V157.01 H635.5 V145.76 H754.5 V79.47 H814 M278.5 159.74 V159.49 M397.5 159.38 V157.01 M635.5 156.62 V145.76 M754.5 145.76 V67.84" fill="none" stroke="#ffba18" stroke-width="2" stroke-linejoin="round" />
+    <path d="M159.5 167.0 L278.5 159.15 L397.5 163.5 L516.5 167.0 L635.5 155.53 L754.5 75.64" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M159.5 167.0 L278.5 166.66 L397.5 165.98 L516.5 167.0 L635.5 166.78 L754.5 141.93" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
   <g class="period year" opacity="0" style="animation-delay:-5s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
-    <text x="814" y="39" fill="#c9d1d9" text-anchor="end" font-size="13" font-weight="700">+159,149 lines</text>
+    <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
+    <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
+    <rect x="740" y="33" width="14" height="3" fill="#ff6464" />
+    <text x="759" y="39" fill="#ff6464" text-anchor="start" font-size="12" font-weight="700">Removed</text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
     <rect x="100" y="145.0" width="714" height="1" fill="#262e39" />
@@ -178,7 +194,7 @@
     <text x="724.75" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Nov</text>
     <path d="M784.25 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
     <text x="784.25" y="187" fill="#a9b3be" text-anchor="middle" font-size="12">Dec</text>
-    <path d="M100 167.0 H546.25 V159.49 H605.75 V157.01 H724.75 V145.76 H784.25 V79.47 H814 V167.0 H100 Z" fill="#ffba18" opacity=".10" />
-    <path d="M100 167.0 H546.25 V159.49 H605.75 V157.01 H724.75 V145.76 H784.25 V79.47 H814 M546.25 159.74 V159.49 M605.75 159.38 V157.01 M724.75 156.62 V145.76 M784.25 145.76 V67.84" fill="none" stroke="#ffba18" stroke-width="2" stroke-linejoin="round" />
+    <path d="M129.75 167.0 L189.25 167.0 L248.75 167.0 L308.25 167.0 L367.75 167.0 L427.25 167.0 L486.75 167.0 L546.25 159.15 L605.75 163.5 L665.25 167.0 L724.75 155.53 L784.25 75.64" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+    <path d="M129.75 167.0 L189.25 167.0 L248.75 167.0 L308.25 167.0 L367.75 167.0 L427.25 167.0 L486.75 167.0 L546.25 166.66 L605.75 165.98 L665.25 167.0 L724.75 166.78 L784.25 141.93" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
 </svg>

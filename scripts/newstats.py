@@ -77,9 +77,12 @@ def evolution(rows, width, style, today=None):
     from zoneinfo import ZoneInfo
     from math import ceil
     today = today or datetime.now(ZoneInfo("America/Sao_Paulo")).date()
-    changes = Counter()
-    for _, day, added, removed in rows:
-        changes[day] += added - removed
+    green, red = "#3fb950", "#ff6464"
+    style += """
+    @media (prefers-color-scheme: light) {
+      [fill="#3fb950"] {fill:#137333} [stroke="#3fb950"] {stroke:#137333}
+      [fill="#ff6464"] {fill:#cf222e} [stroke="#ff6464"] {stroke:#cf222e}
+    }"""
     month = today.replace(day=1)
     sixth = month
     for _ in range(5):
@@ -104,7 +107,7 @@ def evolution(rows, width, style, today=None):
       .period,.timer {display:none}
       .year {display:inline;opacity:1}
     }"""
-    svg = frame(width, 223, "code evolution", "", "added − removed · linear scale", style)
+    svg = frame(width, 223, "code evolution", "", "lines per day or month · linear scale", style)
     timer = ET.SubElement(svg, "g", {"class":"timer"})
     _box(timer, right-88, 3, 94, 17, BG)
     _box(timer, right-80, 10, 48, 3, TRACK)
@@ -117,26 +120,30 @@ def evolution(rows, width, style, today=None):
     for index, (label, start) in enumerate(periods):
         g = ET.SubElement(svg, "g", {"class":"period year" if index==3 else "period",
                           "opacity":str(int(index==0)), "style":f"animation-delay:{-((4-index)%4)*5}s"})
-        values = [0]
         span = (today-start).days+1
         # One equally spaced column per calendar day or calendar month.
         def bucket(day):
             return day if index < 2 else day.replace(day=1)
-        groups = {bucket(start + timedelta(days=i)): [] for i in range(span)}
-        for stamp, change in sorted(changes.items()):
-            if start <= stamp.date() <= today and change:
-                values.append(values[-1]+change)
-                groups[bucket(stamp.date())].append(values[-1])
-        desc.append(f"{label}: {values[-1]:+,} lines")
+        groups = {bucket(start + timedelta(days=i)): [0, 0] for i in range(span)}
+        for _, stamp, added, removed in rows:
+            if start <= stamp.date() <= today:
+                pair = groups[bucket(stamp.date())]
+                pair[0] += added
+                pair[1] += removed
+        desc.append(f"{label}: " + ", ".join(
+            f"{day:%a %d %b} +{a} −{r}" if index < 2 else f"{day:%b} +{a} −{r}"
+            for day, (a, r) in groups.items()))
         _label(g, 18 if small else 29, 39, label, GOLD, size=13, bold=True)
-        _label(g, right, 39, f"{values[-1]:+,} lines", anchor="end", bold=True)
-        # Round tick spacing upward, retaining zero and both signed extremes.
-        delta = max(values)-min(values)
-        raw = max(1, ceil(delta/5))
+        for offset, color, text in [(154, green, "Added"), (74, red, "Removed")]:
+            pos = right-offset
+            _box(g,pos,33,14,3,color)
+            _label(g,pos+19,39,text,color,size=12,bold=True)
+        peak = max(max(pair) for pair in groups.values())
+        raw = max(1, ceil(peak/5))
         base = 10**(len(str(raw))-1)
         step = next(int(n*base) for n in (1,1.5,2,2.5,3,4,5,6,8,10) if int(n*base)>=raw)
-        lo = min(values)//step*step
-        hi = max(lo+step,ceil(max(values)/step)*step)
+        lo = 0
+        hi = max(step,ceil(peak/step)*step)
         def x(i):
             return round(left+(i+0.5)*(right-left)/len(groups), 2)
         def y(v):
@@ -144,9 +151,7 @@ def evolution(rows, width, style, today=None):
         for level in range(lo, hi+1, step):
             _box(g,left,y(level),right-left,1,EDGE if level==0 else TRACK)
             _label(g,left-7,y(level)+4,f"{level:,}",DIM,"end",11 if small else 12)
-        path = f"M{left} {y(0)}"
-        peaks = []
-        for i, (day, balances) in enumerate(groups.items()):
+        for i, day in enumerate(groups):
             cx = x(i)
             if index == 0:
                 tick = day.strftime("%a")
@@ -161,15 +166,15 @@ def evolution(rows, width, style, today=None):
                 ET.SubElement(g, "path", d=f"M{cx} 57 V171", stroke=EDGE,
                               **{"stroke-dasharray":"2 4"})
                 _label(g,cx,187,tick,DIM,"middle",11 if small else 12)
-            if balances:
-                path += f" H{cx} V{y(balances[-1])}"
-                # Preserve intra-period extremes even when changes cancel out.
-                peaks.append(f"M{cx} {y(min(balances))} V{y(max(balances))}")
-        path += f" H{right}"
-        ET.SubElement(g,"path",d=path+f" V{y(0)} H{left} Z",fill=GOLD,opacity=".10")
-        ET.SubElement(g,"path",d=" ".join([path,*peaks]),fill="none",stroke=GOLD,
-                      **{"stroke-width":"2","stroke-linejoin":"round"})
-    svg.find("desc").text = "Additions minus deletions. " + ". ".join(desc)
+        for series, color in enumerate((green, red)):
+            points = [(x(i), y(pair[series])) for i, pair in enumerate(groups.values())]
+            if len(points) == 1:
+                points = [(left, points[0][1]), (right, points[0][1])]
+            path = "M" + " L".join(f"{cx} {cy}" for cx,cy in points)
+            ET.SubElement(g,"path",d=path,fill="none",stroke=color,
+                          **{"stroke-width":"2","stroke-linejoin":"round",
+                             "stroke-linecap":"round"})
+    svg.find("desc").text = "Lines added and removed. " + ". ".join(desc)
     return svg
 
 
