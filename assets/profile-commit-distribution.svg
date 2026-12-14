@@ -20,22 +20,22 @@
   <text x="29" y="38.5" fill="#c9d1d9">Morning (06–11)</text>
   <text x="325" y="38.5" text-anchor="end" fill="#c9d1d9">177 commits</text>
   <rect x="353" y="28.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="28.5" width="126.75" height="10" fill="#ffba18"/>
-  <text x="815" y="38.5" text-anchor="end" fill="#8b949e">36.95%</text>
+  <rect x="353" y="28.5" width="118.81" height="10" fill="#ffba18"/>
+  <text x="815" y="38.5" text-anchor="end" fill="#8b949e">34.64%</text>
   <text x="29" y="59.5" fill="#c9d1d9">Daytime (12–17)</text>
   <text x="325" y="59.5" text-anchor="end" fill="#c9d1d9">161 commits</text>
   <rect x="353" y="49.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="49.5" width="115.29" height="10" fill="#ffba18"/>
-  <text x="815" y="59.5" text-anchor="end" fill="#8b949e">33.61%</text>
+  <rect x="353" y="49.5" width="108.07" height="10" fill="#ffba18"/>
+  <text x="815" y="59.5" text-anchor="end" fill="#8b949e">31.51%</text>
   <text x="29" y="80.5" fill="#c9d1d9">Evening (18–23)</text>
-  <text x="325" y="80.5" text-anchor="end" fill="#c9d1d9">54 commits</text>
+  <text x="325" y="80.5" text-anchor="end" fill="#c9d1d9">84 commits</text>
   <rect x="353" y="70.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="70.5" width="38.67" height="10" fill="#ffba18"/>
-  <text x="815" y="80.5" text-anchor="end" fill="#8b949e">11.27%</text>
+  <rect x="353" y="70.5" width="56.38" height="10" fill="#ffba18"/>
+  <text x="815" y="80.5" text-anchor="end" fill="#8b949e">16.44%</text>
   <text x="29" y="101.5" fill="#c9d1d9">Night (00–05)</text>
-  <text x="325" y="101.5" text-anchor="end" fill="#c9d1d9">87 commits</text>
+  <text x="325" y="101.5" text-anchor="end" fill="#c9d1d9">89 commits</text>
   <rect x="353" y="91.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="91.5" width="62.30" height="10" fill="#ffba18"/>
-  <text x="815" y="101.5" text-anchor="end" fill="#8b949e">18.16%</text>
+  <rect x="353" y="91.5" width="59.74" height="10" fill="#ffba18"/>
+  <text x="815" y="101.5" text-anchor="end" fill="#8b949e">17.42%</text>
   </g>
 </svg>
