@@ -132,3 +132,20 @@
 <picture><img src="./assets/profile-streak-terminal.svg" width="100%" alt="GitHub contribution streak"></picture>
 
 </details>
+
+<br><br>
+
+<details open>
+<summary dir="rtl" title="Expand or collapse Projects"><picture><img align="left" src="./assets/profile-projects-heading.svg" width="160" height="30" alt="Projects"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
+
+**[Themes](https://github.com/users/osirisnasbre/projects/6)** — Liquid Glass themes for KDE Plasma, Android, iOS, Spotify and Discord.
+
+**[Systems](https://github.com/users/osirisnasbre/projects/7)** — Standby Clock, Reset Notifier, Git Guard and Network Sharing.
+
+**[Minecraft](https://github.com/users/osirisnasbre/projects/8)** — A prototype for syncing Minecraft Alpha player saves across sessions.
+
+**[Web](https://github.com/users/osirisnasbre/projects/9)** — The bilingual NASBRE website and portfolio.
+
+**[GitHub](https://github.com/users/osirisnasbre/projects/10)** — My profile README, live Spotify cassette and automated stats.
+
+</details>
