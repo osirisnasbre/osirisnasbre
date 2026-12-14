@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="165" viewBox="0 0 850 165" role="img" aria-labelledby="title desc">
-<title id="title">most recently active</title><desc id="desc">NASBRE Website 51.0 / 100, CachyOS Liquid Glass 49.6 / 100, Spotify Liquid Glass 37.9 / 100, Discord Liquid Glass 37.5 / 100, iPad mini Liquid Glass 28.8 / 100</desc>
+<title id="title">most recently active</title><desc id="desc">NASBRE Website 51.0 / 100, CachyOS Liquid Glass 49.6 / 100, Spotify Liquid Glass 37.8 / 100, Discord Liquid Glass 37.5 / 100, iPad mini Liquid Glass 28.8 / 100</desc>
 <style>
 @media (prefers-color-scheme: light) {
  [fill="#0d1117"] { fill:#fff }
@@ -22,19 +22,19 @@
 <text x="820" y="40" fill="#a9b3be" text-anchor="end">51.0 / 100</text>
 <text x="29" y="62" fill="#c9d1d9">CachyOS Liquid Glass</text>
 <rect x="284" y="53" width="402" height="10" fill="#262e39"/>
-<rect x="284" y="53" width="199.31" height="10" fill="#ffba18"/>
+<rect x="284" y="53" width="199.30" height="10" fill="#ffba18"/>
 <text x="820" y="62" fill="#a9b3be" text-anchor="end">49.6 / 100</text>
 <text x="29" y="84" fill="#c9d1d9">Spotify Liquid Glass</text>
 <rect x="284" y="75" width="402" height="10" fill="#262e39"/>
-<rect x="284" y="75" width="152.17" height="10" fill="#ffba18"/>
-<text x="820" y="84" fill="#a9b3be" text-anchor="end">37.9 / 100</text>
+<rect x="284" y="75" width="152.16" height="10" fill="#ffba18"/>
+<text x="820" y="84" fill="#a9b3be" text-anchor="end">37.8 / 100</text>
 <text x="29" y="106" fill="#c9d1d9">Discord Liquid Glass</text>
 <rect x="284" y="97" width="402" height="10" fill="#262e39"/>
-<rect x="284" y="97" width="150.57" height="10" fill="#ffba18"/>
+<rect x="284" y="97" width="150.56" height="10" fill="#ffba18"/>
 <text x="820" y="106" fill="#a9b3be" text-anchor="end">37.5 / 100</text>
 <text x="29" y="128" fill="#c9d1d9">iPad mini Liquid Glass</text>
 <rect x="284" y="119" width="402" height="10" fill="#262e39"/>
-<rect x="284" y="119" width="115.95" height="10" fill="#ffba18"/>
+<rect x="284" y="119" width="115.94" height="10" fill="#ffba18"/>
 <text x="820" y="128" fill="#a9b3be" text-anchor="end">28.8 / 100</text>
 <text x="826" y="155" text-anchor="end" fill="#a9b3be">weighted activity · last 30 days</text>
 </g>
