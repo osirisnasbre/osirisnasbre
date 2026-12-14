@@ -454,7 +454,7 @@ period_rows = [
 (ROOT / 'assets/profile-commit-distribution.svg').write_text(
     render_commit_distribution('commits by time of day', period_rows, 210), encoding='utf-8'
 )
-(ROOT / 'assets/profile-commit-weekdays.svg').write_text(
+(ROOT / 'assets/profile-commit-weekday-bars.svg').write_text(
     render_commit_bars(commit_weekdays, (
         'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday', 'Sunday'
     )), encoding='utf-8'

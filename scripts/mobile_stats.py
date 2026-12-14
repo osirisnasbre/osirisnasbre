@@ -122,7 +122,7 @@ def render(root: Path) -> None:
         "profile-languages-contiguous.svg": _languages,
         "profile-commit-hours-full-axis.svg": _bars,
         "profile-commit-distribution.svg": _distribution,
-        "profile-commit-weekdays.svg": _bars,
+        "profile-commit-weekday-bars.svg": _bars,
         "profile-streak-terminal.svg": _streak,
     }
     output = {}
