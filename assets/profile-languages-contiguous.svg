@@ -62,7 +62,7 @@
     <text x="823" y="41" text-anchor="end" fill="#a9b3be">11.45%</text>
     <text x="442" y="57" fill="#c9d1d9">Python</text>
     <rect x="548" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="44.5" width="70.34" height="16" fill="#3572A5" class="language-5"/>
+    <rect x="548" y="44.5" width="70.36" height="16" fill="#3572A5" class="language-5"/>
     <text x="823" y="57" text-anchor="end" fill="#a9b3be">8.16%</text>
     <text x="442" y="73" fill="#c9d1d9">Java</text>
     <rect x="548" y="68" width="221" height="1" fill="#30363d"/>
