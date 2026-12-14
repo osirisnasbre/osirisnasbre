@@ -300,7 +300,7 @@ def streaks(days, today):
             runs.append([day])
     longest = max(runs, key=len, default=[])
     current = runs[-1] if runs and (today - runs[-1][-1]).days <= 1 else []
-    return current, longest
+    return current, longest, len(runs)
 
 
 def period(run):
@@ -311,7 +311,10 @@ def period(run):
 
 today = datetime.now(timezone).date()
 active_days = [day for day in daily_commits if day <= today]
-current, longest = streaks(active_days, today)
+current, longest, run_count = streaks(active_days, today)
+total_commits = sum(daily_commits[day] for day in active_days)
+average_streak = len(active_days) / run_count if run_count else 0
+commits_per_day = total_commits / len(active_days) if active_days else 0
 busiest_day = max(active_days, key=lambda day: (daily_commits[day], day), default=None)
 busiest_count = daily_commits[busiest_day]
 busiest_date = f'{busiest_day:%b %d, %Y}' if busiest_day else 'No commits yet'
@@ -328,36 +331,37 @@ LIGHT_THEME = '''<style>
 </style>'''
 
 
-streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title">
+metrics = [
+    ('Current Streak', str(len(current)), period(current)),
+    ('Longest Streak', str(len(longest)), period(longest)),
+    ('Average Streak', f'{average_streak:.1f} days', f'{run_count:,} streaks'),
+    ('Most Active Day', f'{busiest_count:,} commits', busiest_date),
+    ('Active Days', f'{len(active_days):,}', 'All time'),
+    ('Commits per Active Day', f'{commits_per_day:,.1f}', f'{total_commits:,} commits'),
+]
+cells = []
+for i, (label, value, detail) in enumerate(metrics):
+    x, y = 149 + 276 * (i % 3), 38 + 86 * (i // 3)
+    cells.append(
+        f'<text x="{x}" y="{y}" fill="#c9d1d9">{label}</text>'
+        f'<text x="{x}" y="{y+28}" fill="#ffba18" font-size="21" font-weight="700">{value}</text>'
+        f'<text x="{x}" y="{y+48}" fill="#8b949e" font-size="12">{detail}</text>'
+    )
+
+streak_svg = f"""<svg xmlns="http://www.w3.org/2000/svg" width="850" height="206" viewBox="0 0 850 206" role="img" aria-labelledby="title">
   {LIGHT_THEME}
-  <title id="title">GitHub commit streak</title>
-  <rect width="850" height="119" fill="#0d1117"/>
-  <rect x="9.5" y="10.5" width="831" height="94" rx="4" fill="none" stroke="#30363d"/>
+  <title id="title">GitHub commit streaks and active days</title>
+  <rect width="850" height="206" fill="#0d1117"/>
+  <rect x="9.5" y="10.5" width="831" height="181" rx="4" fill="none" stroke="#30363d"/>
   <path d="M21 10.5H90" stroke="#0d1117" stroke-width="15"/>
-  <path d="M218 32V90 M425 32V90 M632 32V90" stroke="#30363d"/>
+  <path d="M287 27V176 M563 27V176 M27 101H823" stroke="#30363d"/>
   <g font-family="monospace" font-size="13">
     <text x="29" y="15" fill="#ffba18" font-weight="700">streak</text>
-    <g text-anchor="middle" fill="#c9d1d9">
-      <text x="114" y="38">Current Streak</text>
-      <text x="321" y="38">Longest Streak</text>
-      <text x="528" y="38">Most Active Day</text>
-      <text x="735" y="38">Active Days</text>
-      <g fill="#ffba18" font-size="21" font-weight="700">
-        <text x="114" y="67">{len(current)}</text>
-        <text x="321" y="67">{len(longest)}</text>
-        <text x="528" y="67">{busiest_count:,} commits</text>
-        <text x="735" y="67">{len(active_days):,}</text>
-      </g>
-      <g fill="#8b949e" font-size="12">
-        <text x="114" y="87">{period(current)}</text>
-        <text x="321" y="87">{period(longest)}</text>
-        <text x="528" y="87">{busiest_date}</text>
-      </g>
-    </g>
+    <g text-anchor="middle">{''.join(cells)}</g>
   </g>
 </svg>
 """
-(ROOT / 'assets/profile-streak-terminal.svg').write_text(streak_svg, encoding='utf-8')
+(ROOT / 'assets/profile-streak-grid.svg').write_text(streak_svg, encoding='utf-8')
 
 
 def render_commit_bars(counts, days=None):

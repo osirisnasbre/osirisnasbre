@@ -104,18 +104,18 @@ def _bars(source, labels):
 
 
 def _streak(source, labels):
-    if len(labels) != 12:
+    if len(labels) != 19:
         raise ValueError("Unexpected streak layout")
-    svg = _frame(source, labels[0], 211)
-    _box(svg, 159.5, 29, 1, 156, EDGE)
-    _box(svg, 16, 106, 288, 1, EDGE)
-    for i in range(4):
+    svg = _frame(source, labels[0], 300)
+    _box(svg, 159.5, 29, 1, 245, EDGE)
+    for y in (106, 195):
+        _box(svg, 16, y, 288, 1, EDGE)
+    for i in range(6):
         x, y = 82 + 156 * (i % 2), 42 + 89 * (i // 2)
-        _label(svg, x, y, labels[1+i], TEXT, "middle")
-        value = labels[5+i]
+        name, value, detail = labels[1+3*i:4+3*i]
+        _label(svg, x, y, name, TEXT, "middle", min(13, 232 / len(name)))
         _label(svg, x, y + 26, value, GOLD, "middle", min(21, 218 / len(value)), True)
-        if i < 3:
-            _label(svg, x, y + 46, labels[9+i], DIM, "middle", 11)
+        _label(svg, x, y + 46, detail, DIM, "middle", min(11, 232 / len(detail)))
     return svg
 
 
@@ -129,7 +129,7 @@ def render(root: Path) -> None:
         "profile-commit-hours-full-axis.svg": _bars,
         "profile-commit-distribution.svg": _distribution,
         "profile-weekday-totals.svg": _bars,
-        "profile-streak-terminal.svg": _streak,
+        "profile-streak-grid.svg": _streak,
     }
     output = {}
     for filename, layout in charts.items():
