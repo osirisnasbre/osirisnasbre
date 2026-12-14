@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="165" viewBox="0 0 850 165" role="img" aria-labelledby="title desc">
+<title id="title">largest projects</title><desc id="desc">NASBRE Website 13,964 lines, iPad mini Liquid Glass 13,613 lines, Standby Clock 11,379 lines, Discord Liquid Glass 8,439 lines, CachyOS Liquid Glass 6,458 lines</desc>
+<style>
+@media (prefers-color-scheme: light) {
+ [fill="#0d1117"] { fill:#fff }
+ [stroke="#0d1117"] { stroke:#fff }
+ [stroke="#30363d"] { stroke:#b7c1cc }
+ [fill="#262e39"] { fill:#d0d7de }
+ [fill="#c9d1d9"] { fill:#1f2328 }
+ [fill="#a9b3be"] { fill:#475569 }
+ text[fill="#ffba18"] { fill:#945600 }
+}
+</style>
+<rect width="850" height="165" fill="#0d1117"/>
+<rect x="9.5" y="10.5" width="831" height="140" rx="4" fill="none" stroke="#30363d"/>
+<path d="M21 10.5H165 M603 150.5H834" stroke="#0d1117" stroke-width="16"/>
+<g font-family="monospace" font-size="13">
+<text x="29" y="15" fill="#ffba18" font-weight="700">largest projects</text>
+<text x="29" y="40" fill="#c9d1d9">NASBRE Website</text>
+<rect x="284" y="31" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="31" width="402.00" height="10" fill="#ffba18"/>
+<text x="820" y="40" fill="#a9b3be" text-anchor="end">13,964 lines</text>
+<text x="29" y="62" fill="#c9d1d9">iPad mini Liquid Glass</text>
+<rect x="284" y="53" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="53" width="391.90" height="10" fill="#ffba18"/>
+<text x="820" y="62" fill="#a9b3be" text-anchor="end">13,613 lines</text>
+<text x="29" y="84" fill="#c9d1d9">Standby Clock</text>
+<rect x="284" y="75" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="75" width="327.58" height="10" fill="#ffba18"/>
+<text x="820" y="84" fill="#a9b3be" text-anchor="end">11,379 lines</text>
+<text x="29" y="106" fill="#c9d1d9">Discord Liquid Glass</text>
+<rect x="284" y="97" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="97" width="242.94" height="10" fill="#ffba18"/>
+<text x="820" y="106" fill="#a9b3be" text-anchor="end">8,439 lines</text>
+<text x="29" y="128" fill="#c9d1d9">CachyOS Liquid Glass</text>
+<rect x="284" y="119" width="402" height="10" fill="#262e39"/>
+<rect x="284" y="119" width="185.91" height="10" fill="#ffba18"/>
+<text x="820" y="128" fill="#a9b3be" text-anchor="end">6,458 lines</text>
+<text x="826" y="155" text-anchor="end" fill="#a9b3be">source lines · default branch</text>
+</g>
+</svg>
