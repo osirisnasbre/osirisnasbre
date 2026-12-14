@@ -68,7 +68,8 @@ def _tile(svg, heading, total):
         return _svg(svg, 320, 58, body)
 
     lines = _lines(label, 30)
-    height = 44 if len(lines) == 1 else 62
+    date = svg.findtext('{*}g/{*}text[@class="date"]')
+    height = (44 if len(lines) == 1 else 62) + (16 if date else 0)
     mid = height // 2
     body = [
         f'<rect x="8" y="2" width="304" height="{height-4}" rx="8"/>',
@@ -77,6 +78,8 @@ def _tile(svg, heading, total):
     ]
     for i, line in enumerate(lines):
         body.append(f'<text x="43" y="{27+i*18}" style="font-size:15px">{escape(line)}</text>')
+    if date:
+        body.append(f'<text x="43" y="{height-14}" class="date" style="font-size:13px">{escape(date)}</text>')
     return _svg(svg, 320, height, "".join(body))
 
 
@@ -89,8 +92,6 @@ def render(root: Path):
         start, end = f"<!-- {part}:start -->", f"<!-- {part}:end -->"
         before, body = text.split(start)
         body, after = body.split(end)
-        # The timeline owns its responsive pair of images.
-        body, marker, timeline = body.partition("#### Project Timeline")
         body = re.sub(r'<picture><source media="\(max-width: 767px\)" [^>]+>(<img [^>]+>)</picture>', r'\1', body)
         if part == "rankings":
             # GitHub scrolls wide tables within the README. Avoid breaking a title
@@ -116,7 +117,7 @@ def render(root: Path):
                 return (f'<picture><source media="{MEDIA}" width="{size}" '
                         f'srcset="./{dest}?v={version}">{match.group()}</picture>')
             rows.append(IMAGES.sub(adapt, row))
-        text = before + start + "\n".join(rows) + marker + timeline + end + after
+        text = before + start + "\n".join(rows) + end + after
     folder = root / FOLDER
     folder.mkdir(parents=True, exist_ok=True)
     for file, data in assets.items():
