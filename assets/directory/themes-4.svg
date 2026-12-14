@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="136" height="46" viewBox="0 0 136 46">
+<title>Spotify Liquid Glass</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
+.accent{color:#bc9cff;fill:#bc9cff}.tile{fill:#161b22;stroke:#30363d}.detail{fill:#a8b3c0;font-size:13px;font-weight:400}
+@media(prefers-color-scheme:light){text{fill:#1f2328}.accent{color:#8250df;fill:#8250df}.tile{fill:#f6f8fa;stroke:#d1d9e0}.detail{fill:#57606a}}
+</style>
+<rect x="4" y="4" width="128" height="38" rx="7" class="tile"/><text x="68.0" y="28" text-anchor="middle">Spotify</text>
+</svg>
