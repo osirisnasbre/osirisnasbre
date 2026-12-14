@@ -1,7 +1,7 @@
 """Monthly commit skyline. Concept inspired by https://github.com/pinkpixel-dev/skyline.
 
 The renderer uses the profile's existing local-date histogram, never repository names.
-Weekly heights, star placement and light timing follow Skyline (Apache 2.0).
+Weekly heights and window layout follow Skyline (Apache 2.0).
 """
 from calendar import monthrange
 from datetime import date, timedelta
@@ -55,10 +55,11 @@ def render(daily, today, light=None, mobile=False):
            '<title id="title">Commits by Month</title>',
            f'<desc id="desc">Monthly commits in São Paulo time. Each tower covers up to seven '
            f'days. Heights use a logarithmic scale. {desc}.</desc>',
-           '<style>' + theme + '.f{animation:flick 7s infinite steps(1)}'
-           '.tw{animation:twinkle 4s infinite ease-in-out}'
-           '@keyframes flick{0%,100%{opacity:1}62%{opacity:.2}64%{opacity:1}66%{opacity:.35}70%{opacity:1}}'
-           '@keyframes twinkle{0%,100%{opacity:1}50%{opacity:.3}}'
+           '<style>' + theme + '.f{animation:flick 5.8s infinite steps(1)}'
+           '.tw{animation:twinkle 2.6s infinite ease-in-out}'
+           '@keyframes flick{0%,100%{opacity:1}62%{opacity:.25}66%{opacity:.75}71%{opacity:.4}76%{opacity:1}}'
+           '@keyframes twinkle{0%,100%{opacity:.22;transform:scale(.72)}'
+           '42%{opacity:1;transform:scale(1.12)}63%{opacity:.58;transform:scale(.91)}}'
            '@media(prefers-reduced-motion:reduce){.f,.tw{animation:none}}</style>']
     add = out.append
 
@@ -88,24 +89,42 @@ def render(daily, today, light=None, mobile=False):
                 h = rng.randint(4,high)
                 box(left,ground-h,min(span,width-inset-left),h,layer)
         box(inset, ground, width-2*inset, 1, 'line')
+        # Stable positions keep the sky still across refreshed data.
+        stars = Random(1092+row)
+        points = []
+        for k in range(45 if mobile else 116):
+            for _ in range(20):
+                sx = stars.randrange(inset+7, width-inset-7)
+                sy = stars.randrange(ground-165 if mobile else 34, ground-46)
+                if all((sx-u)**2+(sy-v)**2 > 15**2 for u,v in points):
+                    break
+            else:
+                continue
+            points.append((sx,sy))
+            bright = k % 5 == 0
+            r = stars.choice((3.3,4.2,5.2,6.3)) if bright else stars.choice((.7,1,1.2,1.5))
+            duration = stars.uniform(1.7,3.1) if bright else stars.uniform(2.4,4.8)
+            delay = stars.random()*duration
+            color = ('#41628b' if light else '#badaff') if bright else ('#637fa0' if light else '#7799bc')
+            if bright and k%4==0:
+                color = '#9a6414' if light else '#ffe0a1'
+            add(f'<g transform="translate({sx} {sy})" fill="{color}">')
+            if bright or k%3==0:
+                add(f'<g class="tw" style="animation-duration:{duration:.2f}s;animation-delay:-{delay:.2f}s">')
+            else:
+                add('<g opacity=".65">')
+            if bright:
+                add(f'<g transform="scale({r})"><circle r="1.3" opacity=".06"/>'
+                    '<path d="M0 -1 Q.1 -.1 .88 0 Q.1 .1 0 1 Q-.1 .1 -.88 0 Q-.1 -.1 0 -1Z"/></g>')
+            else:
+                add(f'<circle r="{r}"/>')
+            add('</g></g>')
         for i in range(lo,hi):
             start, week = weeks[i]
             count = sum(week)
             floors = 1 + floor(.5+13*log1p(count)/log1p(peak)) if count else 1
             x = inset+(i-lo+.5)*pitch
             roof = ground-floors*step
-            for y in range(15-floors):
-                for dx in range(2):
-                    a = 2*i+dx
-                    h = mix(a,y,7)
-                    if h%61 and h%23:
-                        continue
-                    bright = h%61 == 0
-                    delay = (a*3+y*5)%40/10
-                    add(f'<g class="{"tw" if bright else ""}" style="animation-delay:-{delay}s">')
-                    label(x+(dx-.5)*pitch/2,ground-(15-y)*step-4,'✦' if bright else '·',
-                          'dim' if bright else 'edge', 13 if mobile else 15)
-                    add('</g>')
             if not count:
                 continue
             add(f'<g><title>{start.isoformat()} · {count:,} commits</title>')
@@ -124,11 +143,16 @@ def render(daily, today, light=None, mobile=False):
                 for dx in range(2):
                     v = week[(level*2+dx)%len(week)]
                     color = 'off' if not v else 'gold' if v<4 else 'warm' if v<12 else 'orange'
-                    flicker = v and mix(i,y,dx)%9==0
+                    flicker = v and mix(i,y,dx)%5==0
                     delay = ((2*i+dx)*7+y*13)%70/10
                     add(f'<g class="{"f" if flicker else ""}" style="animation-delay:-{delay}s">')
-                    label(x+(dx-.5)*pitch*.42,ground-level*step-(2 if mobile else 4),
-                          '▪' if v else '·',color,12 if mobile else 15)
+                    cx = x+(dx-.5)*pitch*.42
+                    cy = ground-(level+.5)*step
+                    if v:
+                        w, h = (3.4,4) if mobile else (4,5.5)
+                        box(cx-w/2,cy-h/2,w,h,color,.65)
+                    else:
+                        box(cx-1,cy-1,2,2,'off',.6)
                     add('</g>')
             add('</g>')
         n = 6 if mobile else 12
