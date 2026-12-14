@@ -1,13 +1,14 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="334" height="88" viewBox="0 0 334 88">
-<title>NASBRE Website · 13,964 lines of code</title>
+<svg xmlns="http://www.w3.org/2000/svg" width="314" height="98" viewBox="0 0 314 98">
+<title>NASBRE Website · 13,964 lines of code · (42,354+, 7,560-)</title>
 <style>
-text{font-family:Arial,sans-serif}
-.border{stroke:#3d444d} .name{fill:#4493f8} .secondary{fill:#9198a1} .primary{fill:#f0f6fc}
-@media(prefers-color-scheme:light){.border{stroke:#d1d9e0} .name{fill:#0969da} .secondary{fill:#59636e} .primary{fill:#1f2328}}
+svg{font-family:Arial,sans-serif;font-size:15px}
+.border{stroke:#3d444d} .name{fill:#58a6ff} .secondary{fill:#a6b0bb} .primary{fill:#f0f6fc}
+.plus{fill:#3fb950} .minus{fill:#f85149}
+@media(prefers-color-scheme:light){.border{stroke:#d1d9e0} .name{fill:#0969da} .secondary{fill:#59636e} .primary{fill:#1f2328} .plus{fill:#1a7f37} .minus{fill:#cf222e}}
 </style>
-<rect x=".5" y=".5" width="333" height="87" fill="none" rx="7" class="border"/>
-<path class="secondary" fill-rule="evenodd" d="M20 18h12v17H19a3 3 0 0 1-3-3V22a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v7h12v-9zm-1 11a1 1 0 0 0 0 2h11v-2z"/>
-<text x="41" y="32" class="name" font-size="15" font-weight="bold">NASBRE Website</text>
-<rect x="280" y="15" width="42" height="22" rx="11" fill="none" class="border"/>
-<text x="301" y="30" text-anchor="middle" class="secondary" font-size="13">#1</text>
-<text x="18" y="66" font-size="14" class="primary">13,964 lines of code</text></svg>
+<rect x=".5" y=".5" width="313" height="97" rx="7" fill="none" class="border"/>
+<path class="secondary" fill-rule="evenodd" d="M15 7h10v15H14a3 3 0 0 1-3-3V11a4 4 0 0 1 4-4zm0 2a2 2 0 0 0-2 2v6h10V9zm-1 10a1 1 0 0 0 0 2h9v-2z"/>
+<text x="31" y="19" class="secondary" font-size="13">Public repository</text>
+<text x="301" y="19" text-anchor="end" class="secondary" font-size="14">#1</text>
+<text x="12" y="42" class="name" font-size="17" font-weight="bold">NASBRE Website</text>
+<text x="12" y="64" class="primary">13,964 lines of code</text><text x="12" y="85" class="secondary" font-family="monospace">(<tspan class="plus">42,354+</tspan>, <tspan class="minus">7,560-</tspan>)</text></svg>
