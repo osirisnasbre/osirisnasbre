@@ -3,32 +3,20 @@
   <img alt="Painel osiris@nasbre com gato em arte ASCII à direita, contatos e estatísticas do GitHub" src="./profile-card-v19-light.svg" width="100%">
 </picture><img src="https://odo.umt0x.workers.dev/@osirisnasbre?theme=flip&amp;scale=0.1" width="1" height="1" align="right" alt="">
 
-<table>
-<tr>
-<td valign="top">
-<picture><img src="./assets/profile-portfolio-heading-aligned.svg" width="232" alt="My Portfolio"></picture><br>
-<a href="https://nasbre.mooo.com/osiris"><img src="./assets/nasbre-logo.svg" width="296" alt="NASBRE – Click here to view my portfolio"></a>
-
-Or copy the portfolio link
+<div>
+  <picture><img align="left" src="./assets/profile-portfolio-heading-aligned.svg" width="232" alt="My Portfolio"></picture><picture><source media="(max-width: 1279px)" srcset="./assets/profile-collapsed.svg"><img align="right" width="38%" src="./assets/profile-spotify-on-tape.svg" alt="Spotify · Live"></picture><picture><source media="(max-width: 1279px)" srcset="./assets/profile-collapsed.svg"><img align="right" width="198" src="./assets/profile-social-heading-spaced.svg" alt="Connect with me"></picture><br clear="all">
+<a href="https://nasbre.mooo.com/osiris"><img align="left" src="./assets/nasbre-logo.svg" width="248" alt="NASBRE – Click here to view my portfolio"></a><a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><img align="right" src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=12" width="38%" alt="Open Spotify"></a><a href="https://discord.gg/RagE6M4gUn"><img align="right" src="./assets/social/wordmarks-grid/discord.png" width="89" height="32" alt="Discord server"></a><a href="https://www.reddit.com/user/osirisnasbre/"><img align="right" src="./assets/social/wordmarks-grid/reddit-orange.png" width="89" height="32" alt="Reddit"></a>
+<a href="https://www.youtube.com/@osirisnasbre"><img align="right" src="./assets/social/wordmarks-grid/youtube.png" width="89" height="32" alt="YouTube"></a><a href="https://www.instagram.com/osirisnasbre/"><img align="right" src="./assets/social/wordmarks-grid/instagram.png" width="89" height="32" alt="Instagram"></a>
+<a href="https://namemc.com/profile/rx4d"><img align="right" src="./assets/social/wordmarks-grid/namemc.png" width="89" height="32" alt="NameMC"></a><a href="https://x.com/osirisnasbre"><img align="right" src="./assets/social/wordmarks-grid/x.png" width="89" height="32" alt="X"></a>
+<a href="https://modrinth.com/user/osirisnasbre"><img align="right" src="./assets/social/wordmarks-grid/modrinth.svg" width="89" height="32" alt="Modrinth"></a><a href="https://www.linkedin.com/in/osirisnasbre/"><img align="right" src="./assets/social/wordmarks-grid/linkedin.png" width="89" height="32" alt="LinkedIn"></a><br clear="left">
+<sub>Or copy the portfolio link</sub><br><picture><img align="right" src="./assets/profile-link-gap.svg" width="198" height="68" alt=""></picture>
 
 ```
 https://nasbre.mooo.com/osiris
 ```
 
-</td>
-<td valign="top">
-<picture><img src="./assets/profile-spotify-on-tape.svg" width="232" alt="Spotify · Live"></picture><br>
-<a href="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/open"><img src="https://hermes-friend.tail6d92de.ts.net:10000/spotify-now-playing/cassette?v=12" width="304" alt="Open Spotify"></a>
-</td>
-<td valign="top" width="264">
-<picture><img src="./assets/profile-social-heading-spaced.svg" width="232" alt="Connect with me"></picture><br>
-  <a href="https://www.reddit.com/user/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/reddit-orange.png" width="112" height="35" alt="Reddit"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://discord.gg/RagE6M4gUn"><img align="top" src="./assets/social/wordmarks-grid/discord.png" width="112" height="35" alt="Discord server"></a><br>
-  <a href="https://www.instagram.com/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/instagram.png" width="112" height="35" alt="Instagram"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://www.youtube.com/@osirisnasbre"><img align="top" src="./assets/social/wordmarks-grid/youtube.png" width="112" height="35" alt="YouTube"></a><br>
-  <a href="https://x.com/osirisnasbre"><img align="top" src="./assets/social/wordmarks-grid/x.png" width="112" height="35" alt="X"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://namemc.com/profile/rx4d"><img align="top" src="./assets/social/wordmarks-grid/namemc.png" width="112" height="35" alt="NameMC"></a><br>
-  <a href="https://www.linkedin.com/in/osirisnasbre/"><img align="top" src="./assets/social/wordmarks-grid/linkedin.png" width="112" height="35" alt="LinkedIn"></a><picture><img align="top" src="./assets/profile-link-gap.svg" width="8" height="1" alt=""></picture><a href="https://modrinth.com/user/osirisnasbre"><img align="top" src="./assets/social/wordmarks-grid/modrinth.svg" width="112" height="35" alt="Modrinth"></a>
-</td>
-</tr>
-</table>
+<br clear="all">
+</div>
 
 <details open>
 <summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
