@@ -70,9 +70,9 @@
   </g>
   <g class="period" opacity="1" style="animation-delay:0s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 7 Days</text>
-    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 63,825)</tspan>
+    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">+ Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: +63,825)</tspan>
     </text>
-    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 41,968)</tspan>
+    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">- Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: -41,968)</tspan>
     </text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
@@ -105,9 +105,9 @@
   </g>
   <g class="period" opacity="0" style="animation-delay:-30s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 30 Days</text>
-    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 186,257)</tspan>
+    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">+ Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: +186,257)</tspan>
     </text>
-    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 45,986)</tspan>
+    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">- Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: -45,986)</tspan>
     </text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
@@ -216,9 +216,9 @@
   </g>
   <g class="period" opacity="0" style="animation-delay:-20s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 6 Months</text>
-    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 207,609)</tspan>
+    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">+ Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: +207,609)</tspan>
     </text>
-    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 48,460)</tspan>
+    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">- Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: -48,460)</tspan>
     </text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>
@@ -249,9 +249,9 @@
   </g>
   <g class="period year" opacity="0" style="animation-delay:-10s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
-    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 207,609)</tspan>
+    <text x="604" y="39" fill="#3fb950" text-anchor="end" font-size="12" font-weight="700">+ Added<tspan fill="#818b98" font-weight="400" font-size="11"> (total: +207,609)</tspan>
     </text>
-    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: 48,460)</tspan>
+    <text x="814" y="39" fill="#ff6464" text-anchor="end" font-size="12" font-weight="700">- Removed<tspan fill="#818b98" font-weight="400" font-size="11"> (total: -48,460)</tspan>
     </text>
     <rect x="100" y="167.0" width="714" height="1" fill="#30363d" />
     <text x="93" y="171.0" fill="#a9b3be" text-anchor="end" font-size="12">0</text>

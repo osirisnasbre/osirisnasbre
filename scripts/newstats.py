@@ -139,11 +139,12 @@ def evolution(rows, width, style, today=None):
             for day, (a, r) in groups.items()))
         _label(g, 18 if small else 29, 39, label, GOLD, size=13, bold=True)
         for series, (color, text) in enumerate(((green, "Added"), (red, "Removed"))):
+            sign = "-" if series else "+"
             total = sum(pair[series] for pair in groups.values())
             pos = right if small else right - 210*(1-series)
             line = 31 + 15*series if small else 39
-            _label(g, pos, line, text, color, "end", 12, True)
-            ET.SubElement(g[-1], "tspan", fill="#818b98", **{"font-weight":"400", "font-size":"11"}).text = f" (total: {total:,})"
+            _label(g, pos, line, f"{sign} {text}", color, "end", 11 if small else 12, True)
+            ET.SubElement(g[-1], "tspan", fill="#818b98", **{"font-weight":"400", "font-size":"11"}).text = f" (total: {sign}{total:,})"
         peak = max(max(pair) for pair in groups.values())
         raw = max(1, ceil(peak/5))
         base = 10**(len(str(raw))-1)
