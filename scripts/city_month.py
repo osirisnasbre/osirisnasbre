@@ -58,8 +58,8 @@ def render(daily, today, light=None, mobile=False):
            '<style>' + theme + '.f{animation:flick 5.8s infinite steps(1)}'
            '.tw{animation:twinkle 2.6s infinite ease-in-out}'
            '@keyframes flick{0%,100%{opacity:1}62%{opacity:.25}66%{opacity:.75}71%{opacity:.4}76%{opacity:1}}'
-           '@keyframes twinkle{0%,100%{opacity:.22;transform:scale(.72)}'
-           '42%{opacity:1;transform:scale(1.12)}63%{opacity:.58;transform:scale(.91)}}'
+           '@keyframes twinkle{0%,100%{opacity:.32}'
+           '50%{opacity:.85}}'
            '@media(prefers-reduced-motion:reduce){.f,.tw{animation:none}}</style>']
     add = out.append
 
@@ -92,7 +92,7 @@ def render(daily, today, light=None, mobile=False):
         # Stable positions keep the sky still across refreshed data.
         stars = Random(1092+row)
         points = []
-        for k in range(45 if mobile else 116):
+        for k in range(34 if mobile else 90):
             for _ in range(20):
                 sx = stars.randrange(inset+7, width-inset-7)
                 sy = stars.randrange(ground-165 if mobile else 34, ground-46)
@@ -101,20 +101,18 @@ def render(daily, today, light=None, mobile=False):
             else:
                 continue
             points.append((sx,sy))
-            bright = k % 5 == 0
-            r = stars.choice((3.3,4.2,5.2,6.3)) if bright else stars.choice((.7,1,1.2,1.5))
-            duration = stars.uniform(1.7,3.1) if bright else stars.uniform(2.4,4.8)
+            bright = k % 7 == 0
+            r = stars.choice((2.5,3.0,3.5,4.0)) if bright else stars.choice((.6,.8,1,1.15))
+            duration = stars.uniform(3.2,5.0) if bright else stars.uniform(4.0,6.0)
             delay = stars.random()*duration
-            color = ('#41628b' if light else '#badaff') if bright else ('#637fa0' if light else '#7799bc')
-            if bright and k%4==0:
-                color = '#9a6414' if light else '#ffe0a1'
+            color = ('#41628b' if light else '#abc4de') if bright else ('#637fa0' if light else '#7799bc')
             add(f'<g transform="translate({sx} {sy})" fill="{color}">')
             if bright or k%3==0:
                 add(f'<g class="tw" style="animation-duration:{duration:.2f}s;animation-delay:-{delay:.2f}s">')
             else:
-                add('<g opacity=".65">')
+                add('<g opacity=".55">')
             if bright:
-                add(f'<g transform="scale({r})"><circle r="1.3" opacity=".06"/>'
+                add(f'<g transform="scale({r})">'
                     '<path d="M0 -1 Q.1 -.1 .88 0 Q.1 .1 0 1 Q-.1 .1 -.88 0 Q-.1 -.1 0 -1Z"/></g>')
             else:
                 add(f'<circle r="{r}"/>')
