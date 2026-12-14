@@ -1,5 +1,3 @@
 Skyline by pinkpixel-dev, Apache License 2.0
 https://github.com/pinkpixel-dev/skyline/tree/3542b1abda4e0ba444cc896114c2ef9aabe2f17b
-The city layout is unchanged. The SVG labels describe commits. Calendar types,
-palette helpers and number formatting are extracted from the upstream project.
-The profile supplies daily counts and its own light and dark themes.
+The Python renderer adapts the weekly scale, star placement and animation timing.

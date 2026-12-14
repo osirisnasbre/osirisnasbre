@@ -616,5 +616,9 @@ def render_languages(totals, colors):
 from newstats import publish
 publish(trend, ROOT)
 
-from commit_views import render_views, activity
-render_views(ROOT, daily_commits, today, activity(graphql, today, timezone))
+from city_month import render as render_month
+for device in ("desktop", "mobile"):
+    for tone in ("dark", "light"):
+        svg = render_month(daily_commits, today, tone == "light", device == "mobile")
+        ElementTree.fromstring(svg)
+        (ROOT / "assets/commit-views" / f"skyline-{device}-{tone}.svg").write_text(svg, encoding="utf-8")
