@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="540" height="197" viewBox="0 0 540 197" role="img" font-family="monospace" aria-labelledby="title desc">
+  <style>
+  @media (prefers-color-scheme: light) {
+    [fill="#0d1117"] { fill: #ffffff }
+    [stroke="#0d1117"] { stroke: #ffffff }
+    [stroke="#30363d"] { stroke: #b7c1cc }
+    [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
+    [fill="#c9d1d9"] { fill: #1f2328 }
+    [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#ffba18"] { fill: #945600 }
+  }
+</style>
+  <title id="title">Commits by weekday</title>
+  <desc id="desc">Authored commits by local weekday from Monday to Sunday, America/Sao_Paulo. 245, 12, 31, 164, 109, 131, 55.</desc>
+  <rect x="0.0" y="0" width="540.0" height="197" fill="#0d1117" />
+  <rect x="5.91" y="11.5" width="528.19" height="174" fill="none" rx="5" stroke="#30363d" />
+  <rect x="22.38" y="3" width="169.72" height="17" fill="#0d1117" />
+  <text x="30.38" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">commits by weekday</text>
+  <rect x="278.08" y="177" width="242.92" height="18" fill="#0d1117" />
+  <text x="513.0" y="190" fill="#a9b3be" text-anchor="end" font-size="12">peak Monday · America/Sao_Paulo</text>
+  <rect x="43.88" y="38.0" width="27.0" height="88.0" fill="#ffba18" opacity="1.000">
+    <title>Monday · 245 commits · 32.80%</title>
+  </rect>
+  <text x="57.38" y="32.0" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">245</text>
+  <text x="57.38" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Mon</text>
+  <text x="57.38" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">32.8%</text>
+  <rect x="114.75" y="121.69" width="27.0" height="4.31" fill="#ffba18" opacity="0.382">
+    <title>Tuesday · 12 commits · 1.61%</title>
+  </rect>
+  <text x="128.25" y="115.69" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">12</text>
+  <text x="128.25" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Tue</text>
+  <text x="128.25" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">1.6%</text>
+  <rect x="185.62" y="114.86" width="27.0" height="11.14" fill="#ffba18" opacity="0.432">
+    <title>Wednesday · 31 commits · 4.15%</title>
+  </rect>
+  <text x="199.12" y="108.86" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">31</text>
+  <text x="199.12" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Wed</text>
+  <text x="199.12" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">4.2%</text>
+  <rect x="256.5" y="67.09" width="27.0" height="58.91" fill="#ffba18" opacity="0.785">
+    <title>Thursday · 164 commits · 21.95%</title>
+  </rect>
+  <text x="270.0" y="61.09" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">164</text>
+  <text x="270.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Thu</text>
+  <text x="270.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">21.9%</text>
+  <rect x="327.38" y="86.85" width="27.0" height="39.15" fill="#ffba18" opacity="0.639">
+    <title>Friday · 109 commits · 14.59%</title>
+  </rect>
+  <text x="340.88" y="80.85" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">109</text>
+  <text x="340.88" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Fri</text>
+  <text x="340.88" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">14.6%</text>
+  <rect x="398.25" y="78.95" width="27.0" height="47.05" fill="#ffba18" opacity="0.698">
+    <title>Saturday · 131 commits · 17.54%</title>
+  </rect>
+  <text x="411.75" y="72.95" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">131</text>
+  <text x="411.75" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Sat</text>
+  <text x="411.75" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">17.5%</text>
+  <rect x="469.12" y="106.24" width="27.0" height="19.76" fill="#ffba18" opacity="0.496">
+    <title>Sunday · 55 commits · 7.36%</title>
+  </rect>
+  <text x="482.62" y="100.24" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">55</text>
+  <text x="482.62" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Sun</text>
+  <text x="482.62" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">7.4%</text>
+</svg>

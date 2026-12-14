@@ -112,6 +112,8 @@ def _streak(source, labels):
     for i in range(6):
         x, y = 82 + 156 * (i % 2), 42 + 89 * (i // 2)
         name, value, detail = labels[1+3*i:4+3*i]
+        if name == "Commits per Active Day":
+            name = "Commits/active day"
         _label(svg, x, y, name, TEXT, "middle", min(13, 232 / len(name)))
         _label(svg, x, y + 26, value, GOLD, "middle", min(21, 218 / len(value)), True)
         _label(svg, x, y + 46, detail, DIM, "middle", min(11, 232 / len(detail)))
@@ -139,3 +141,58 @@ def render(root: Path) -> None:
         output[filename] = ET.tostring(svg, encoding="unicode") + "\n"
     for filename, content in output.items():
         (dest / filename).write_text(content, encoding="utf-8")
+    _medium_charts(assets, [*charts, "activity-category.svg", "code-evolution-totals.svg"])
+
+
+def _medium_charts(assets, names):
+    """Space the narrow charts across a wider column and retain all four desktop periods."""
+    dest = assets / "mobile" / "medium"
+    dest.mkdir(exist_ok=True)
+    ET.register_namespace("", "http://www.w3.org/2000/svg")
+    width = 540
+    for name in names:
+        evolution = name == "code-evolution-totals.svg"
+        folder = assets if evolution else assets / "mobile"
+        svg = ET.parse(folder / name).getroot()
+        ratio = width / int(svg.get("width"))
+        svg.set("width", str(width))
+        svg.set("viewBox", f"0 0 {width} {svg.get('height')}")
+        for item in svg.iter():
+            for key in ("x", "width"):
+                if item is not svg and key in item.attrib:
+                    item.set(key, str(round(float(item.get(key)) * ratio, 2)))
+        # Resize the solid masks beneath heading and footer independently of the plot.
+        for mask, text in zip(svg, list(svg)[1:]):
+            if mask.get("fill") != BG or not mask.tag.endswith("}rect") or not text.tag.endswith("}text"):
+                continue
+            span = len(text.text) * float(text.get("font-size")) * .61 + 16
+            start = float(text.get("x")) - (span - 8 if text.get("text-anchor") == "end" else 8)
+            mask.set("x", str(round(start, 2)))
+            mask.set("width", str(round(span, 2)))
+        if evolution:
+            timer = svg.find("{*}g[@class='timer']")
+            for rect in timer.findall("{*}rect"):
+                if rect.get("fill") == BG:
+                    rect.set("width", "72")
+                rect.set("x", str(round(float(rect.get("x")) - 9, 2)))
+            for line in svg.findall(".//{*}path"):
+                line.set("transform", f"scale({ratio} 1)")
+                line.set("vector-effect", "non-scaling-stroke")
+            for group in svg.findall("{*}g"):
+                if "period" not in group.get("class", ""):
+                    continue
+                _, added, removed, *_ = group.findall("{*}text")
+                added.set("x", "316")
+                removed.set("x", "520")
+                # Month labels span a run of consecutive dates. Retain all day numbers.
+                previous = None
+                for tick in group.findall("{*}text"):
+                    if tick.get("y") == "182":
+                        if tick.text == previous:
+                            group.remove(tick)
+                        else:
+                            previous = tick.text
+                    elif tick.get("y") == "196":
+                        tick.set("font-size", "11")
+        ET.indent(svg)
+        (dest / name).write_text(ET.tostring(svg, encoding="unicode") + "\n", encoding="utf-8")
