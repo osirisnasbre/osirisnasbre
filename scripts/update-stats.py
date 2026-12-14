@@ -332,7 +332,8 @@ LIGHT_THEME = '''<style>
     [fill="#c9d1d9"] { fill: #1f2328 }
     [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
     [fill="#818b98"] { fill: #59636e }
-    [fill="#ffba18"] { fill: #945600 }
+    text[fill="#ffba18"] { fill: #886800 }
+    rect[fill="#ffba18"]:not([class^="language-"]) { fill: #ffc400; stroke: #bb8900; stroke-width: .6 }
     [fill="#ef5350"] { fill: #cf222e }
   }
 </style>'''
