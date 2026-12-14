@@ -13,6 +13,8 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
+from led import render as render_led
+
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
 
@@ -205,6 +207,7 @@ contacts = [
     ('LinkedIn', '@osirisnasbre'),
     ('Discord', '@osirisnasbre'),
 ]
+marquee = render_led((ROOT / "assets/profile-automation-led.svg").read_text(encoding="utf-8").strip(), datetime.now(timezone))
 for theme, bg, text, label, value, dim, green, red in [
     ('dark', '#161b22', '#c9d1d9', '#ffa657', '#a5d6ff', '#616e7f', '#3fb950', '#f85149'),
     ('light', '#f6f8fa', '#24292f', '#953800', '#0a3069', '#57606a', '#1a7f37', '#cf222e'),
@@ -271,7 +274,7 @@ for theme, bg, text, label, value, dim, green, red in [
               (183, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
-        (ROOT / "assets/profile-automation-led.svg").read_text(encoding="utf-8").strip(),
+        marquee,
         '<g transform="translate(0 286)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
