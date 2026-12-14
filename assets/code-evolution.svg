@@ -17,11 +17,11 @@
       [fill="#ff6464"] {fill:#cf222e} [stroke="#ff6464"] {stroke:#cf222e}
     }
     @keyframes period {0% {opacity:1} 25%,100% {opacity:0}}
-    @keyframes digit {0% {opacity:1} 20%,100% {opacity:0}}
+    @keyframes digit {0% {opacity:1} 10%,100% {opacity:0}}
     @keyframes drain {from {transform:scaleX(1)} to {transform:scaleX(0)}}
-    .period {animation: period 20s steps(1,end) infinite}
-    .digit {animation: digit 5s steps(1,end) infinite}
-    .meter {transform-box:fill-box;transform-origin:left;animation:drain 5s linear infinite}
+    .period {animation: period 40s steps(1,end) infinite}
+    .digit {animation: digit 10s steps(1,end) infinite}
+    .meter {transform-box:fill-box;transform-origin:left;animation:drain 10s linear infinite}
     @media (prefers-reduced-motion: reduce) {
       .period,.digit,.meter {animation:none}
       .period,.timer {display:none}
@@ -38,6 +38,21 @@
     <rect x="734" y="10" width="48" height="3" fill="#262e39" />
     <rect x="734" y="10" width="48" height="3" fill="#ffba18" class="meter" />
     <g class="digit" opacity="1" style="animation-delay:0s">
+      <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">10s</text>
+    </g>
+    <g class="digit" opacity="0" style="animation-delay:-9s">
+      <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">9s</text>
+    </g>
+    <g class="digit" opacity="0" style="animation-delay:-8s">
+      <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">8s</text>
+    </g>
+    <g class="digit" opacity="0" style="animation-delay:-7s">
+      <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">7s</text>
+    </g>
+    <g class="digit" opacity="0" style="animation-delay:-6s">
+      <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">6s</text>
+    </g>
+    <g class="digit" opacity="0" style="animation-delay:-5s">
       <text x="814" y="16" fill="#ffba18" text-anchor="end" font-size="12" font-weight="700">5s</text>
     </g>
     <g class="digit" opacity="0" style="animation-delay:-4s">
@@ -88,7 +103,7 @@
     <path d="M151.0 165.26 L253.0 167.0 L355.0 156.42 L457.0 126.23 L559.0 161.26 L661.0 83.18 L763.0 134.13" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     <path d="M151.0 166.85 L253.0 167.0 L355.0 161.99 L457.0 158.08 L559.0 163.01 L661.0 78.42 L763.0 158.24" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
-  <g class="period" opacity="0" style="animation-delay:-15s">
+  <g class="period" opacity="0" style="animation-delay:-30s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 30 Days</text>
     <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
     <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
@@ -199,7 +214,7 @@
     <path d="M111.9 167.0 L135.7 167.0 L159.5 167.0 L183.3 160.47 L207.1 166.81 L230.9 167.0 L254.7 167.0 L278.5 167.0 L302.3 167.0 L326.1 167.0 L349.9 167.0 L373.7 167.0 L397.5 167.0 L421.3 167.0 L445.1 141.3 L468.9 144.03 L492.7 160.78 L516.5 64.29 L540.3 157.38 L564.1 92.76 L587.9 167.0 L611.7 151.48 L635.5 94.01 L659.3 165.26 L683.1 167.0 L706.9 156.42 L730.7 126.23 L754.5 161.26 L778.3 83.18 L802.1 134.13" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     <path d="M111.9 167.0 L135.7 167.0 L159.5 167.0 L183.3 167.0 L207.1 167.0 L230.9 167.0 L254.7 167.0 L278.5 167.0 L302.3 167.0 L326.1 167.0 L349.9 167.0 L373.7 167.0 L397.5 167.0 L421.3 167.0 L445.1 166.02 L468.9 166.87 L492.7 166.18 L516.5 166.36 L540.3 166.84 L564.1 162.92 L587.9 167.0 L611.7 163.57 L635.5 166.19 L659.3 166.85 L683.1 167.0 L706.9 161.99 L730.7 158.08 L754.5 163.01 L778.3 78.42 L802.1 158.24" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
-  <g class="period" opacity="0" style="animation-delay:-10s">
+  <g class="period" opacity="0" style="animation-delay:-20s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 6 Months</text>
     <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
     <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>
@@ -232,7 +247,7 @@
     <path d="M159.5 167.0 L278.5 159.15 L397.5 163.5 L516.5 167.0 L635.5 155.53 L754.5 75.64" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     <path d="M159.5 167.0 L278.5 166.66 L397.5 165.98 L516.5 167.0 L635.5 166.78 L754.5 141.93" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
   </g>
-  <g class="period year" opacity="0" style="animation-delay:-5s">
+  <g class="period year" opacity="0" style="animation-delay:-10s">
     <text x="29" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
     <rect x="660" y="33" width="14" height="3" fill="#3fb950" />
     <text x="679" y="39" fill="#3fb950" text-anchor="start" font-size="12" font-weight="700">Added</text>

@@ -96,33 +96,34 @@ def evolution(rows, width, style, today=None):
     small = width == 320
     order = (0, 2, 3) if small else (0, 1, 2, 3)
     count = len(order)
+    seconds = 10
     left, right = (68, 301) if small else (100, 814)
     style += """
     @keyframes period {0%% {opacity:1} %g%%,100%% {opacity:0}}
-    @keyframes digit {0%% {opacity:1} 20%%,100%% {opacity:0}}
+    @keyframes digit {0%% {opacity:1} %g%%,100%% {opacity:0}}
     @keyframes drain {from {transform:scaleX(1)} to {transform:scaleX(0)}}
     .period {animation: period %ds steps(1,end) infinite}
-    .digit {animation: digit 5s steps(1,end) infinite}
-    .meter {transform-box:fill-box;transform-origin:left;animation:drain 5s linear infinite}
+    .digit {animation: digit %ds steps(1,end) infinite}
+    .meter {transform-box:fill-box;transform-origin:left;animation:drain %ds linear infinite}
     @media (prefers-reduced-motion: reduce) {
       .period,.digit,.meter {animation:none}
       .period,.timer {display:none}
       .year {display:inline;opacity:1}
-    }""" % (100/count, count*5)
+    }""" % (100/count, 100/seconds, count*seconds, seconds, seconds)
     svg = frame(width, 223, "code evolution", "", "lines per day or month · linear scale", style)
     timer = ET.SubElement(svg, "g", {"class":"timer"})
     _box(timer, right-88, 3, 94, 17, BG)
     _box(timer, right-80, 10, 48, 3, TRACK)
     _box(timer, right-80, 10, 48, 3, GOLD, **{"class":"meter"})
-    for i in range(5):
+    for i in range(seconds):
         g = ET.SubElement(timer, "g", {"class":"digit", "opacity":str(int(i==0)),
-                                     "style":f"animation-delay:{-((5-i)%5)}s"})
-        _label(g, right, 16, f"{5-i}s", GOLD, "end", 12, True)
+                                     "style":f"animation-delay:{-((seconds-i)%seconds)}s"})
+        _label(g, right, 16, f"{seconds-i}s", GOLD, "end", 12, True)
     desc = []
     for slot, index in enumerate(order):
         label, start = periods[index]
         g = ET.SubElement(svg, "g", {"class":"period year" if index==3 else "period",
-                          "opacity":str(int(index==0)), "style":f"animation-delay:{-((count-slot)%count)*5}s"})
+                          "opacity":str(int(index==0)), "style":f"animation-delay:{-((count-slot)%count)*seconds}s"})
         span = (today-start).days+1
         # One equally spaced column per calendar day or calendar month.
         def bucket(day):
