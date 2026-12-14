@@ -615,3 +615,6 @@ def render_languages(totals, colors):
 
 from newstats import publish
 publish(trend, ROOT)
+
+from commit_views import render_views, activity
+render_views(ROOT, daily_commits, today, activity(graphql, today, timezone))

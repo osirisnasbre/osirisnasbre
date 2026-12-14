@@ -16,6 +16,8 @@
 
 <br clear="all"><br>
 
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/commit-views/calendar-mobile-light.svg"><source media="(max-width: 767px)" srcset="./assets/commit-views/calendar-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/commit-views/calendar-desktop-light.svg"><img src="./assets/commit-views/calendar-desktop-dark.svg" width="100%" alt="3D calendar of daily commits over the past year"></picture>
+
 <details open>
 <summary dir="rtl" title="Expand or collapse Tech Stack"><picture><img align="left" src="./assets/profile-tech-stack-heading.svg" width="160" height="30" alt="Tech Stack"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
@@ -138,6 +140,8 @@
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-commit-distribution.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-commit-distribution.svg"><img src="./assets/profile-commit-distribution.svg" width="100%" alt="Commits by time of day in the America/Sao_Paulo time zone"></picture>
 
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-weekday-totals.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-weekday-totals.svg"><img src="./assets/profile-weekday-totals.svg" width="100%" alt="Commits by weekday in the America/Sao_Paulo time zone"></picture>
+
+<picture><source media="(max-width: 767px) and (prefers-color-scheme: light)" srcset="./assets/commit-views/skyline-mobile-light.svg"><source media="(max-width: 767px)" srcset="./assets/commit-views/skyline-mobile-dark.svg"><source media="(prefers-color-scheme: light)" srcset="./assets/commit-views/skyline-desktop-light.svg"><img src="./assets/commit-views/skyline-desktop-dark.svg" width="100%" alt="Commits by Month — ASCII skyline for the last 12 months"></picture>
 
 <picture><source media="(max-width: 1149px) and (min-width: 768px) and (pointer: fine), (min-width: 1100px) and (max-width: 1149px)" srcset="./assets/mobile/medium/code-evolution-totals.svg"><source media="(min-width: 768px) and (pointer: fine), (min-width: 1100px)" srcset="./assets/code-evolution-totals.svg?v=auto251"><img src="./assets/mobile/code-evolution-totals.svg?v=auto251" width="100%" alt="Lines added and removed per day or month"></picture>
 
