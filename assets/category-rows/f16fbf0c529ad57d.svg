@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="340" height="54" viewBox="0 0 340 54">
+<title>Nov 30, 2026 · Discord Liquid Glass · Themes</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#a6b0bb;font-size:12px}
+.name{font-weight:600;fill:#58a6ff;font-size:14px}
+.axis{stroke:#3d4956} .dot{fill:#ffba18}
+@media(prefers-color-scheme:light){text{fill:#59636e}.name{fill:#0969da}.axis{stroke:#c5ccd3}.dot{fill:#996500}}
+</style>
+<text x="89" y="32" text-anchor="end">Nov 30, 2026</text>
+<path class="axis" stroke-width="2" d="M104 0V54"/>
+<circle class="dot" cx="104" cy="27" r="4"/>
+<text class="name" x="119" y="20">Discord Liquid Glass</text>
+<text x="119" y="39" text-anchor="start">Themes</text>
+</svg>

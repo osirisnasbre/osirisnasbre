@@ -148,6 +148,7 @@ query($cursor:String) {
     external[repo['id']] = repo
 
 # Process owned repositories first so shared history counts only once.
+trend = []
 for repo in [*owned, *external.values()]:
     branches = pages("""
     query($repo:ID!, $cursor:String) {
@@ -199,6 +200,7 @@ for repo in [*owned, *external.values()]:
                 commits += 1
             added += commit['additions']
             removed += commit['deletions']
+            trend.append((repo["nameWithOwner"], authored_at.date(), commit["additions"], commit["deletions"]))
 
 contacts = [
     ('Reddit', '@osirisnasbre'),
@@ -578,3 +580,6 @@ def render_languages(totals, colors):
 (ROOT / 'assets/profile-languages-contiguous.svg').write_text(
     render_languages(*aggregate_languages()), encoding='utf-8'
 )
+
+from newstats import publish
+publish(trend, ROOT)

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="850" height="35" viewBox="0 0 850 35">
+<title>Aug 26, 2026 · NASBRE Website · Web</title>
+<style>
+text{font-family:Arial,sans-serif;fill:#a6b0bb;font-size:14px}
+.name{font-weight:600;fill:#58a6ff;font-size:16px}
+.axis{stroke:#3d4956} .dot{fill:#ffba18}
+@media(prefers-color-scheme:light){text{fill:#59636e}.name{fill:#0969da}.axis{stroke:#c5ccd3}.dot{fill:#996500}}
+</style>
+<text x="152" y="22.5" text-anchor="end">Aug 26, 2026</text>
+<path class="axis" stroke-width="2" d="M167 17.5V35"/>
+<circle class="dot" cx="167" cy="17.5" r="4"/>
+<text class="name" x="182" y="23">NASBRE Website</text>
+<text x="830" y="23" text-anchor="end">Web</text>
+</svg>
