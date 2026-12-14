@@ -119,24 +119,14 @@ def evolution(rows, width, style, today=None):
                           "opacity":str(int(index==0)), "style":f"animation-delay:{-((4-index)%4)*5}s"})
         values = [0]
         span = (today-start).days+1
-        positions = []
+        # One equally spaced column per calendar day or calendar month.
+        def bucket(day):
+            return day if index < 2 else day.replace(day=1)
+        groups = {bucket(start + timedelta(days=i)): [] for i in range(span)}
         for stamp, change in sorted(changes.items()):
             if start <= stamp.date() <= today and change:
-                positions.append((stamp.date()-start).days +
-                                 (stamp.hour*3600+stamp.minute*60+stamp.second)/86400)
                 values.append(values[-1]+change)
-        groups = {}
-        for i in range((today-start).days+1):
-            day = start + timedelta(days=i)
-            if index == 0:
-                key = day.strftime("%a")
-            elif index == 1:
-                if (29-i)%7:
-                    continue
-                key = f"-{(29-i)//7}w" if i<29 else "Now"
-            else:
-                key = day.strftime("%b")
-            groups.setdefault(key, []).append(i)
+                groups[bucket(stamp.date())].append(values[-1])
         desc.append(f"{label}: {values[-1]:+,} lines")
         _label(g, 18 if small else 29, 39, label, GOLD, size=13, bold=True)
         _label(g, right, 39, f"{values[-1]:+,} lines", anchor="end", bold=True)
@@ -148,24 +138,37 @@ def evolution(rows, width, style, today=None):
         lo = min(values)//step*step
         hi = max(lo+step,ceil(max(values)/step)*step)
         def x(i):
-            return round(left+i*(right-left)/span,2)
+            return round(left+(i+0.5)*(right-left)/len(groups), 2)
         def y(v):
             return round(167-110*(v-lo)/(hi-lo),2)
         for level in range(lo, hi+1, step):
             _box(g,left,y(level),right-left,1,EDGE if level==0 else TRACK)
             _label(g,left-7,y(level)+4,f"{level:,}",DIM,"end",11 if small else 12)
-        path = f"M{left} {y(0)}" + "".join(
-            f" H{x(t)} V{y(v)}" for t,v in zip(positions,values[1:])
-        ) + f" H{right}"
+        path = f"M{left} {y(0)}"
+        peaks = []
+        for i, (day, balances) in enumerate(groups.items()):
+            cx = x(i)
+            if index == 0:
+                tick = day.strftime("%a")
+            elif index == 1:
+                tick = ("Now" if day == today else f"-{(today-day).days//7}w"
+                        if (today-day).days % 7 == 0 else "")
+            else:
+                tick = day.strftime("%b")
+                if small and len(groups) > 8:
+                    tick = tick[0]
+            if tick:
+                ET.SubElement(g, "path", d=f"M{cx} 57 V171", stroke=EDGE,
+                              **{"stroke-dasharray":"2 4"})
+                _label(g,cx,187,tick,DIM,"middle",11 if small else 12)
+            if balances:
+                path += f" H{cx} V{y(balances[-1])}"
+                # Preserve intra-period extremes even when changes cancel out.
+                peaks.append(f"M{cx} {y(min(balances))} V{y(max(balances))}")
+        path += f" H{right}"
         ET.SubElement(g,"path",d=path+f" V{y(0)} H{left} Z",fill=GOLD,opacity=".10")
-        ET.SubElement(g,"path",d=path,fill="none",stroke=GOLD,
+        ET.SubElement(g,"path",d=" ".join([path,*peaks]),fill="none",stroke=GOLD,
                       **{"stroke-width":"2","stroke-linejoin":"round"})
-        previous = -100
-        for key,indices in groups.items():
-            cx = x((indices[0]+indices[-1]+1)/2)
-            if cx-previous >= 29:
-                _label(g,cx,187,key,DIM,"middle",11 if small else 12)
-                previous = cx
     svg.find("desc").text = "Additions minus deletions. " + ". ".join(desc)
     return svg
 
