@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="322" height="131" viewBox="0 0 322 131">
-<title>NASBRE Website · 14,170 lines of code · (43,365+, 8,213-)</title>
+<title>NASBRE Website · 14,000 lines of code · (43,653+, 8,672-)</title>
 <style>
 svg{font-family:Arial,sans-serif;font-size:15px}
 .border{stroke:#3d444d} .name{fill:#58a6ff} .secondary{fill:#a6b0bb} .primary{fill:#f0f6fc}
@@ -12,4 +12,4 @@ svg{font-family:Arial,sans-serif;font-size:15px}
 <text x="31" y="19" class="secondary" font-size="13">Private repository</text>
 <text x="301" y="19" text-anchor="end" class="secondary" font-size="14">#1</text>
 <text x="12" y="42" class="name" font-size="17" font-weight="bold">NASBRE Website</text>
-<text x="12" y="64" class="primary">14,170 lines of code</text><text x="12" y="85" class="secondary" font-family="monospace">(<tspan class="plus">43,365+</tspan>, <tspan class="minus">8,213-</tspan>)</text></g></svg>
+<text x="12" y="64" class="primary">14,000 lines of code</text><text x="12" y="85" class="secondary" font-family="monospace">(<tspan class="plus">43,653+</tspan>, <tspan class="minus">8,672-</tspan>)</text></g></svg>
