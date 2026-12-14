@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="170" height="64" viewBox="0 0 170 64">
-<title>Jailbreak</title>
+<title>iOS Jailbreaking</title>
 <style>
 .band{fill:#161b22}
 text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
@@ -10,5 +10,5 @@ text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
 <g transform="translate(10 9)">
 <rect x="1" y="7" width="32" height="32" rx="8" class="accent" opacity=".14"/>
 <path transform="translate(7 13) scale(.83)" d="M7 10V7a5 5 0 0 1 10 0 M5 10h14a2 2 0 0 1 2 2v7a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-7a2 2 0 0 1 2-2Z M12 14v3" stroke="#f38ebd" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
-<text x="43" y="28" style="font-size:16px">Jailbreak</text>
+<text x="43" y="28" style="font-size:14px">iOS Jailbreaking</text>
 </g></svg>
