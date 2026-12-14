@@ -249,7 +249,7 @@ for theme, bg, text, label, value, dim, green, red in [
         + divider + metric('Issues:', issues, right_width),
         dot + metric('Profile Views:', profile_views, left_width)
         + divider + metric('Code Reviews:', code_reviews, right_width),
-        dot + metric('Lines of Code:', added - removed, line_width - len('. ') - len(changes))
+        dot + metric('Lines of Code on GitHub:', added - removed, line_width - len('. ') - len(changes))
         + span(' (', dim) + span(f'{added:,}+', green) + span(', ', text)
         + span(f'{removed:,}-', red) + span(')', dim),
     ]
