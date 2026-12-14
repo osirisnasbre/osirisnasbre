@@ -9,7 +9,14 @@
     [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
     [fill="#c9d1d9"] { fill: #1f2328 }
     [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#818b98"] { fill: #59636e }
     [fill="#ffba18"] { fill: #945600 }
+    [fill="#ef5350"] { fill: #cf222e }
+    rect[fill="#f1e05a"] { stroke: #856300; stroke-width: 1 }
+    rect[fill="#438eff"] { stroke: #1a64bc; stroke-width: 1 }
+  }
+  @media (prefers-color-scheme: dark) {
+    rect[fill="#663399"] { stroke: #ad83d5; stroke-width: 1 }
   }
 </style>
   <rect x="0.0" y="0" width="540.0" height="344" fill="#0d1117" />

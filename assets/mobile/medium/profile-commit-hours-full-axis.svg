@@ -7,7 +7,14 @@
     [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
     [fill="#c9d1d9"] { fill: #1f2328 }
     [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#818b98"] { fill: #59636e }
     [fill="#ffba18"] { fill: #945600 }
+    [fill="#ef5350"] { fill: #cf222e }
+    rect[fill="#f1e05a"] { stroke: #856300; stroke-width: 1 }
+    rect[fill="#438eff"] { stroke: #1a64bc; stroke-width: 1 }
+  }
+  @media (prefers-color-scheme: dark) {
+    rect[fill="#663399"] { stroke: #ad83d5; stroke-width: 1 }
   }
 </style>
   <title id="title">Commits by hour</title>
@@ -18,84 +25,84 @@
   <text x="30.38" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">commits by hour</text>
   <rect x="285.4" y="149" width="235.6" height="18" fill="#0d1117" />
   <text x="513.0" y="162" fill="#a9b3be" text-anchor="end" font-size="12">peak 06:00 · America/Sao_Paulo</text>
-  <rect x="29.53" y="97.58" width="15.19" height="18.42" fill="#ffba18" opacity="0.486">
+  <rect x="29.53" y="97.58" width="15.19" height="18.42" fill="#ffba18" opacity="0.779">
     <title>00:00 · 18 commits</title>
   </rect>
   <text x="37.12" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">00</text>
-  <rect x="49.78" y="78.14" width="15.19" height="37.86" fill="#ffba18" opacity="0.630">
+  <rect x="49.78" y="78.14" width="15.19" height="37.86" fill="#ffba18" opacity="0.840">
     <title>01:00 · 37 commits</title>
   </rect>
-  <rect x="70.03" y="99.62" width="15.19" height="16.38" fill="#ffba18" opacity="0.471">
+  <rect x="70.03" y="99.62" width="15.19" height="16.38" fill="#ffba18" opacity="0.772">
     <title>02:00 · 16 commits</title>
   </rect>
-  <rect x="90.28" y="94.52" width="15.19" height="21.48" fill="#ffba18" opacity="0.509">
+  <rect x="90.28" y="94.52" width="15.19" height="21.48" fill="#ffba18" opacity="0.788">
     <title>03:00 · 21 commits</title>
   </rect>
   <text x="97.88" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">03</text>
-  <rect x="110.53" y="81.21000000000001" width="15.19" height="34.79" fill="#ffba18" opacity="0.607">
+  <rect x="110.53" y="81.21000000000001" width="15.19" height="34.79" fill="#ffba18" opacity="0.831">
     <title>04:00 · 34 commits</title>
   </rect>
-  <rect x="130.78" y="42.33" width="15.19" height="73.67" fill="#ffba18" opacity="0.894">
+  <rect x="130.78" y="42.33" width="15.19" height="73.67" fill="#ffba18" opacity="0.954">
     <title>05:00 · 72 commits</title>
   </rect>
   <rect x="151.03" y="28.0" width="15.19" height="88.0" fill="#ffba18" opacity="1.000">
     <title>06:00 · 86 commits</title>
   </rect>
   <text x="158.62" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">06</text>
-  <rect x="171.28" y="53.58" width="15.19" height="62.42" fill="#ffba18" opacity="0.811">
+  <rect x="171.28" y="53.58" width="15.19" height="62.42" fill="#ffba18" opacity="0.919">
     <title>07:00 · 61 commits</title>
   </rect>
-  <rect x="191.53" y="58.69" width="15.19" height="57.31" fill="#ffba18" opacity="0.773">
+  <rect x="191.53" y="58.69" width="15.19" height="57.31" fill="#ffba18" opacity="0.902">
     <title>08:00 · 56 commits</title>
   </rect>
-  <rect x="211.78" y="78.14" width="15.19" height="37.86" fill="#ffba18" opacity="0.630">
+  <rect x="211.78" y="78.14" width="15.19" height="37.86" fill="#ffba18" opacity="0.840">
     <title>09:00 · 37 commits</title>
   </rect>
   <text x="219.38" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">09</text>
-  <rect x="232.03" y="77.12" width="15.19" height="38.88" fill="#ffba18" opacity="0.637">
+  <rect x="232.03" y="77.12" width="15.19" height="38.88" fill="#ffba18" opacity="0.844">
     <title>10:00 · 38 commits</title>
   </rect>
-  <rect x="252.28" y="89.4" width="15.19" height="26.6" fill="#ffba18" opacity="0.547">
+  <rect x="252.28" y="89.4" width="15.19" height="26.6" fill="#ffba18" opacity="0.805">
     <title>11:00 · 26 commits</title>
   </rect>
-  <rect x="272.53" y="89.4" width="15.19" height="26.6" fill="#ffba18" opacity="0.547">
+  <rect x="272.53" y="89.4" width="15.19" height="26.6" fill="#ffba18" opacity="0.805">
     <title>12:00 · 26 commits</title>
   </rect>
   <text x="280.12" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">12</text>
-  <rect x="292.78" y="73.02000000000001" width="15.19" height="42.98" fill="#ffba18" opacity="0.667">
+  <rect x="292.78" y="73.02000000000001" width="15.19" height="42.98" fill="#ffba18" opacity="0.857">
     <title>13:00 · 42 commits</title>
   </rect>
-  <rect x="313.03" y="80.19" width="15.19" height="35.81" fill="#ffba18" opacity="0.615">
+  <rect x="313.03" y="80.19" width="15.19" height="35.81" fill="#ffba18" opacity="0.834">
     <title>14:00 · 35 commits</title>
   </rect>
-  <rect x="333.28" y="103.72" width="15.19" height="12.28" fill="#ffba18" opacity="0.441">
+  <rect x="333.28" y="103.72" width="15.19" height="12.28" fill="#ffba18" opacity="0.759">
     <title>15:00 · 12 commits</title>
   </rect>
   <text x="340.88" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">15</text>
-  <rect x="353.53" y="76.09" width="15.19" height="39.91" fill="#ffba18" opacity="0.645">
+  <rect x="353.53" y="76.09" width="15.19" height="39.91" fill="#ffba18" opacity="0.847">
     <title>16:00 · 39 commits</title>
   </rect>
-  <rect x="373.78" y="108.84" width="15.19" height="7.16" fill="#ffba18" opacity="0.403">
+  <rect x="373.78" y="108.84" width="15.19" height="7.16" fill="#ffba18" opacity="0.743">
     <title>17:00 · 7 commits</title>
   </rect>
-  <rect x="394.03" y="93.48" width="15.19" height="22.52" fill="#ffba18" opacity="0.516">
+  <rect x="394.03" y="93.48" width="15.19" height="22.52" fill="#ffba18" opacity="0.792">
     <title>18:00 · 22 commits</title>
   </rect>
   <text x="401.62" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">18</text>
-  <rect x="414.28" y="108.84" width="15.19" height="7.16" fill="#ffba18" opacity="0.403">
+  <rect x="414.28" y="108.84" width="15.19" height="7.16" fill="#ffba18" opacity="0.743">
     <title>19:00 · 7 commits</title>
   </rect>
-  <rect x="434.53" y="112.93" width="15.19" height="3.07" fill="#ffba18" opacity="0.373">
+  <rect x="434.53" y="112.93" width="15.19" height="3.07" fill="#ffba18" opacity="0.730">
     <title>20:00 · 3 commits</title>
   </rect>
-  <rect x="454.78" y="103.72" width="15.19" height="12.28" fill="#ffba18" opacity="0.441">
+  <rect x="454.78" y="103.72" width="15.19" height="12.28" fill="#ffba18" opacity="0.759">
     <title>21:00 · 12 commits</title>
   </rect>
   <text x="462.38" y="136" fill="#a9b3be" text-anchor="middle" font-size="12">21</text>
-  <rect x="475.03" y="100.65" width="15.19" height="15.35" fill="#ffba18" opacity="0.463">
+  <rect x="475.03" y="100.65" width="15.19" height="15.35" fill="#ffba18" opacity="0.769">
     <title>22:00 · 15 commits</title>
   </rect>
-  <rect x="495.28" y="90.42" width="15.19" height="25.58" fill="#ffba18" opacity="0.539">
+  <rect x="495.28" y="90.42" width="15.19" height="25.58" fill="#ffba18" opacity="0.801">
     <title>23:00 · 25 commits</title>
   </rect>
 </svg>
