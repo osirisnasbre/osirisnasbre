@@ -142,12 +142,10 @@
 
 ### Most Starred
 
-All 12 projects are tied. Showing the first five alphabetically.
+All 12 projects are tied. Showing the first three alphabetically.
 
 <p>
-<a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img width="49%" src="./assets/projects/stars-1.svg" alt="CachyOS Liquid Glass · ★  1 star"></a> <a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img width="49%" src="./assets/projects/stars-2.svg" alt="Discord Liquid Glass · ★  1 star"></a><br>
-<a href="https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase"><img width="49%" src="./assets/projects/stars-3.svg" alt="Galaxy A11 Liquid Glass · ★  1 star"></a> <a href="https://github.com/osirisnasbre/nasbre-git-guard-showcase"><img width="49%" src="./assets/projects/stars-4.svg" alt="Git Guard · ★  1 star"></a><br>
-<a href="https://github.com/osirisnasbre/github-readme-automations-showcase"><img width="49%" src="./assets/projects/stars-5.svg" alt="GitHub README Automations · ★  1 star"></a>
+<a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img width="32%" src="./assets/projects/stars-1.svg" alt="CachyOS Liquid Glass · ★  1 star"></a> <a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img width="32%" src="./assets/projects/stars-2.svg" alt="Discord Liquid Glass · ★  1 star"></a> <a href="https://github.com/osirisnasbre/android-galaxy-a11-liquid-glass-showcase"><img width="32%" src="./assets/projects/stars-3.svg" alt="Galaxy A11 Liquid Glass · ★  1 star"></a>
 </p>
 
 ### Most Recently Active
@@ -155,17 +153,13 @@ All 12 projects are tied. Showing the first five alphabetically.
 Last 30 days · Recent events carry more weight.
 
 <p>
-<a href="https://github.com/osirisnasbre/nasbre-website-showcase"><img width="49%" src="./assets/projects/activity-1.svg" alt="NASBRE Website · 51.0 / 100  ·  176 commits  ·  4 active days · 0 PRs  ·  0 forks  ·  0 issues  ·  0 releases"></a> <a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img width="49%" src="./assets/projects/activity-2.svg" alt="CachyOS Liquid Glass · 49.6 / 100  ·  31 commits  ·  8 active days · 0 PRs  ·  0 forks  ·  0 issues  ·  0 releases"></a><br>
-<a href="https://github.com/osirisnasbre/spotify-liquid-glass-showcase"><img width="49%" src="./assets/projects/activity-3.svg" alt="Spotify Liquid Glass · 37.8 / 100  ·  17 commits  ·  5 active days · 0 PRs  ·  0 forks  ·  0 issues  ·  1 release"></a> <a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img width="49%" src="./assets/projects/activity-4.svg" alt="Discord Liquid Glass · 37.5 / 100  ·  21 commits  ·  5 active days · 0 PRs  ·  0 forks  ·  0 issues  ·  0 releases"></a><br>
-<a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><img width="49%" src="./assets/projects/activity-5.svg" alt="iPad mini Liquid Glass · 28.8 / 100  ·  7 commits  ·  4 active days · 1 PR  ·  0 forks  ·  0 issues  ·  0 releases"></a>
+<a href="https://github.com/osirisnasbre/nasbre-website-showcase"><img width="32%" src="./assets/projects/activity-1.svg" alt="NASBRE Website · 51.0 / 100  ·  176 commits · 4 active days  ·  0 PRs  ·  0 forks · 0 issues  ·  0 releases"></a> <a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img width="32%" src="./assets/projects/activity-2.svg" alt="CachyOS Liquid Glass · 49.6 / 100  ·  31 commits · 8 active days  ·  0 PRs  ·  0 forks · 0 issues  ·  0 releases"></a> <a href="https://github.com/osirisnasbre/spotify-liquid-glass-showcase"><img width="32%" src="./assets/projects/activity-3.svg" alt="Spotify Liquid Glass · 37.8 / 100  ·  17 commits · 5 active days  ·  0 PRs  ·  0 forks · 0 issues  ·  1 release"></a>
 </p>
 
 ### Largest Projects
 
 <p>
-<a href="https://github.com/osirisnasbre/nasbre-website-showcase"><img width="49%" src="./assets/projects/size-1.svg" alt="NASBRE Website · 13,964 lines of code"></a> <a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><img width="49%" src="./assets/projects/size-2.svg" alt="iPad mini Liquid Glass · 13,613 lines of code"></a><br>
-<a href="https://github.com/osirisnasbre/standby-clock-showcase"><img width="49%" src="./assets/projects/size-3.svg" alt="Standby Clock · 11,379 lines of code"></a> <a href="https://github.com/osirisnasbre/discord-liquid-glass-showcase"><img width="49%" src="./assets/projects/size-4.svg" alt="Discord Liquid Glass · 8,439 lines of code"></a><br>
-<a href="https://github.com/osirisnasbre/cachyos-liquid-glass-showcase"><img width="49%" src="./assets/projects/size-5.svg" alt="CachyOS Liquid Glass · 6,458 lines of code"></a>
+<a href="https://github.com/osirisnasbre/nasbre-website-showcase"><img width="32%" src="./assets/projects/size-1.svg" alt="NASBRE Website · 13,964 lines of code"></a> <a href="https://github.com/osirisnasbre/ipad-mini-1-liquid-glass-showcase"><img width="32%" src="./assets/projects/size-2.svg" alt="iPad mini Liquid Glass · 13,613 lines of code"></a> <a href="https://github.com/osirisnasbre/standby-clock-showcase"><img width="32%" src="./assets/projects/size-3.svg" alt="Standby Clock · 11,379 lines of code"></a>
 </p>
 
 <!-- rankings:end -->
