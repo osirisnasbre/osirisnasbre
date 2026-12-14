@@ -56,7 +56,7 @@ def _languages(source, labels):
         _label(svg, 16, y, name, size=min(13, (left - 22) / (len(name) * .61)))
         _box(svg, left, y - 5, width, 1, EDGE)
         _box(svg, left, y - 10, round(width * float(bar.get("width")) / float(rects[2*i].get("width")), 2),
-             11, bar.get("fill"))
+             11, bar.get("fill"), **{"class": f"language-{i}"})
         _label(svg, 304, y, percentage, DIM, "end")
     return svg
 

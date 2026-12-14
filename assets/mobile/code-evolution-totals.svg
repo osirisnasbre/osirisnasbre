@@ -12,11 +12,6 @@
     [fill="#818b98"] { fill: #59636e }
     [fill="#ffba18"] { fill: #945600 }
     [fill="#ef5350"] { fill: #cf222e }
-    rect[fill="#f1e05a"] { stroke: #856300; stroke-width: 1 }
-    rect[fill="#438eff"] { stroke: #1a64bc; stroke-width: 1 }
-  }
-  @media (prefers-color-scheme: dark) {
-    rect[fill="#663399"] { stroke: #ad83d5; stroke-width: 1 }
   }
 
     @media (prefers-color-scheme: light) {

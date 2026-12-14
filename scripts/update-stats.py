@@ -13,7 +13,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
-from led import render as render_led
+from led import light_panel, render as render_led
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
@@ -276,7 +276,7 @@ for theme, bg, text, label, value, dim, green, red in [
               (183, True, '(Future mechanical engineer.)', ''),
           )),
         '</g>',
-        marquee,
+        light_panel(marquee) if theme == "light" else marquee,
         '<g transform="translate(0 286)" font-size="13">',
         f'<text x="10" y="22" fill="{text}">- Contact</text>',
         f'<path d="M91 17H600" stroke="{text}" stroke-dasharray="6 1"/>',
@@ -334,11 +334,6 @@ LIGHT_THEME = '''<style>
     [fill="#818b98"] { fill: #59636e }
     [fill="#ffba18"] { fill: #945600 }
     [fill="#ef5350"] { fill: #cf222e }
-    rect[fill="#f1e05a"] { stroke: #856300; stroke-width: 1 }
-    rect[fill="#438eff"] { stroke: #1a64bc; stroke-width: 1 }
-  }
-  @media (prefers-color-scheme: dark) {
-    rect[fill="#663399"] { stroke: #ad83d5; stroke-width: 1 }
   }
 </style>'''
 
@@ -543,6 +538,35 @@ def aggregate_languages():
         cursor = repos['pageInfo']['endCursor']
 
 
+def language_theme(palette):
+    """Derive two accessible shades from each repository language color."""
+    import colorsys
+
+    rules = []
+    for mode in ("light", "dark"):
+        rules.append(f"  @media (prefers-color-scheme: {mode}) {{")
+        for index, color in enumerate(palette):
+            rgb = tuple(c / 255 for c in bytes.fromhex(color.lstrip("#")))
+            hue, lightness, saturation = colorsys.rgb_to_hls(*rgb)
+            if mode == "light":
+                lightness *= .90
+            for _ in range(101):
+                shade = colorsys.hls_to_rgb(hue, lightness, saturation)
+                linear = (c / 12.92 if c <= .04045 else ((c + .055) / 1.055)**2.4 for c in shade)
+                luminance = sum(c * weight for c, weight in zip(linear, (.2126, .7152, .0722)))
+                # Keep the bar at least 3:1 against its background.
+                if mode == "light" and luminance > .28:
+                    lightness = max(0, lightness - .01)
+                elif mode == "dark" and luminance < .14:
+                    lightness = min(1, lightness + .01)
+                else:
+                    break
+            value = "".join(f"{round(c * 255):02x}" for c in shade)
+            rules.append(f"    rect.language-{index} {{ fill: #{value} }}")
+        rules.append("  }")
+    return LIGHT_THEME.replace("</style>", "\n".join(rules) + "\n</style>")
+
+
 def render_languages(totals, colors):
     total = sum(totals.values())
     if not total:
@@ -555,7 +579,7 @@ def render_languages(totals, colors):
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
         '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title desc">',
-        LIGHT_THEME,
+        language_theme([colors.get(name, '#8b949e') for name, _ in rows]),
         '  <title id="title">Languages</title>',
         f'  <desc id="desc">{escape(description)}</desc>',
         '  <rect width="850" height="119" fill="#0d1117"/>',
@@ -573,7 +597,7 @@ def render_languages(totals, colors):
         svg.extend([
             f'    <text x="{x}" y="{y}" fill="#c9d1d9"{fit}>{escape(name)}</text>',
             f'    <rect x="{x + 106}" y="{y - 5}" width="221" height="1" fill="#30363d"/>',
-            f'    <rect x="{x + 106}" y="{y - 12.5}" width="{221 * size / peak:.2f}" height="16" fill="{color}"/>',
+            f'    <rect x="{x + 106}" y="{y - 12.5}" width="{221 * size / peak:.2f}" height="16" fill="{color}" class="language-{index}"/>',
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
