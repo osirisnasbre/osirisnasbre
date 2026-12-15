@@ -32,18 +32,34 @@ def language(path):
         p.name, LANG.get(p.suffix[1:]))
 
 
-def additions(data):
+def script_language(folder, oid, path):
+    # Inspect the version that received the additions, never execute it.
+    source = check_output(['git', '-C', folder, 'cat-file', 'blob', oid + b':' + path],
+                          timeout=30)
+    match = re.match(rb'^#![ \t]*(?:[^ \t\n]*/)?(?:env[ \t]+(?:-S[ \t]+)?)?(bash|sh|zsh|ksh)(?:\s|$)', source)
+    if match:
+        return {b'bash': 'Bash', b'sh': 'sh', b'zsh': 'Zsh', b'ksh': 'Ksh'}[match[1]]
+    if not source.startswith(b'#!'):
+        return {'.bash': 'Bash', '.zsh': 'Zsh'}.get(Path(path.decode(errors='replace')).suffix)
+
+
+def additions(data, folder):
     counts = Counter()
     fields = iter(data.split(b'\0'))
     for entry in fields:
         if not entry:
             continue
-        added, _, path = entry.split(b'\t', 2)
+        if re.fullmatch(rb'[a-f0-9]{40}', entry):
+            oid = entry
+            continue
+        added, _, path = entry.lstrip(b'\n').split(b'\t', 2)
         if not path:  # -z emits old and new paths separately for renames
             next(fields)
             path = next(fields)
         if added.isdigit() and int(added):
             name = language(path.decode(errors='surrogateescape'))
+            if name == 'Shell':
+                name = script_language(folder, oid, path)
             if name:
                 counts[name] += int(added)
     return counts
@@ -52,10 +68,10 @@ def additions(data):
 def count_commits(folder, authors):
     # No merge diffs. Each reachable commit is assigned once by the history walk.
     data = check_output(['git', '-C', folder, 'diff-tree', '--stdin', '--root',
-                         '-r', '-M', '--no-commit-id', '--numstat', '-z'],
+                         '-r', '-M', '--format=%H', '--numstat', '-z'],
                         input=''.join(oid + '\n' for oid in sorted(set(authors))).encode(),
                         timeout=300)
-    return additions(data)
+    return additions(data, folder)
 
 
 def snapshot(repo, authors):
@@ -87,6 +103,7 @@ def aggregate_languages(repos, authors):
     CACHE.mkdir(mode=0o700, parents=True, exist_ok=True)
     colors = {item['name']: item['color'] or '#8b949e'
               for repo in repos for item in repo['languages']['nodes']}
+    colors['Bash'] = colors.get('Shell', '#89e051')
     totals = Counter()
     with ThreadPoolExecutor(max_workers=3) as pool:
         for counts in pool.map(lambda r: snapshot(r, authors), repos):
