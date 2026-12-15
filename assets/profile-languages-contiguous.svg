@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">CSS 23.21%, JavaScript 20.07%, TypeScript 15.50%, Objective-C 10.36%, Python 10.10%, HTML 7.07%, QML 6.26%, Java 4.00%, Bash 1.09%, Go 0.61%</desc>
+  <desc id="desc">CSS 23.21%, JavaScript 20.07%, TypeScript 15.50%, Objective-C 10.36%, Python 10.10%, HTML 7.07%, QML 6.26%, Java 4.00%, Bash 1.09%, Others 2.36%</desc>
   <rect width="850" height="135" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>
   <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>
@@ -80,10 +80,10 @@
     <rect x="548" y="84" width="221" height="1" fill="#30363d"/>
     <rect x="548" y="76.5" width="10.37" height="16" fill="#89e051" class="language-8"/>
     <text x="823" y="89" text-anchor="end" fill="#a9b3be">1.09%</text>
-    <text x="442" y="105" fill="#c9d1d9">Go</text>
+    <text x="442" y="105" fill="#c9d1d9">Others</text>
     <rect x="548" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="92.5" width="5.80" height="16" fill="#8b949e" class="language-9"/>
-    <text x="823" y="105" text-anchor="end" fill="#a9b3be">0.61%</text>
+    <rect x="548" y="92.5" width="22.47" height="16" fill="#8b949e" class="language-9"/>
+    <text x="823" y="105" text-anchor="end" fill="#a9b3be">2.36%</text>
     <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used by lines</text>
   </g>
 </svg>
