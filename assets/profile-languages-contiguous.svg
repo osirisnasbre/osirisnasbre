@@ -62,7 +62,7 @@
     <text x="410" y="89" text-anchor="end" fill="#a9b3be">10.36%</text>
     <text x="29" y="105" fill="#c9d1d9">Python</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="92.5" width="95.79" height="16" fill="#3572A5" class="language-4"/>
+    <rect x="135" y="92.5" width="95.82" height="16" fill="#3572A5" class="language-4"/>
     <text x="410" y="105" text-anchor="end" fill="#a9b3be">10.06%</text>
     <text x="442" y="41" fill="#c9d1d9">HTML</text>
     <rect x="548" y="36" width="221" height="1" fill="#30363d"/>
