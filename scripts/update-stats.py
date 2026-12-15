@@ -118,7 +118,9 @@ repositories = list(pages("""
 query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
-      nodes { id nameWithOwner stargazerCount owner { login } }
+      nodes { id nameWithOwner stargazerCount owner { login }
+              defaultBranchRef { target { oid } }
+              languages(first:100) { nodes { name color } } }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -129,6 +131,7 @@ contributed = viewer['repositoriesContributedTo']['totalCount']
 stars = sum(repo['stargazerCount'] for repo in owned)
 commits = external_commits = added = removed = 0
 seen = set()
+primary_authored = set()
 daily_commits = Counter()
 commit_hours = [0] * 24
 commit_weekdays = [0] * 7
@@ -174,7 +177,7 @@ for repo in [*owned, *external.values()]:
               object(oid:$tip) {
                 ... on Commit {
                   history(first:100, after:$cursor, author:{id:$author}) {
-                    nodes { oid additions deletions messageHeadline authoredDate }
+                    nodes { oid additions deletions messageHeadline authoredDate author { user { id } } }
                     pageInfo { hasNextPage endCursor }
                   }
                 }
@@ -189,6 +192,8 @@ for repo in [*owned, *external.values()]:
             if (repo['nameWithOwner'] == f'{ACCOUNT}/{ACCOUNT}'
                     and commit['messageHeadline'] == 'Refresh GitHub profile stats'):
                 continue
+            if ((commit.get('author') or {}).get('user') or {}).get('id') == viewer['id']:
+                primary_authored.add(commit['oid'])
             seen.add(commit['oid'])
             authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
             daily_commits[authored_at.date()] += 1
@@ -484,60 +489,7 @@ period_rows = [
 )
 
 
-LANGUAGE_QUERY = """
-query($cursor: String) {
-  viewer {
-    login
-    repositories(first: 50, after: $cursor, affiliations: [OWNER]) {
-      nodes {
-        id
-        languages(first: 100) {
-          edges { size node { name color } }
-          pageInfo { hasNextPage endCursor }
-        }
-      }
-      pageInfo { hasNextPage endCursor }
-    }
-  }
-}
-"""
-MORE_LANGUAGES = """
-query($id: ID!, $cursor: String!) {
-  node(id: $id) {
-    ... on Repository {
-      languages(first: 100, after: $cursor) {
-        edges { size node { name color } }
-        pageInfo { hasNextPage endCursor }
-      }
-    }
-  }
-}
-"""
-
-
-def aggregate_languages():
-    totals = Counter()
-    colors = {}
-    cursor = None
-    while True:
-        viewer = graphql(LANGUAGE_QUERY, cursor=cursor)['viewer']
-        if viewer['login'] != 'osirisnasbre':
-            raise RuntimeError('Wrong GitHub account for profile statistics')
-        repos = viewer['repositories']
-        for repo in repos['nodes']:
-            languages = repo['languages']
-            while True:
-                for edge in languages['edges']:
-                    name = edge['node']['name']
-                    totals[name] += edge['size']
-                    colors[name] = edge['node']['color'] or '#8b949e'
-                page = languages['pageInfo']
-                if not page['hasNextPage']:
-                    break
-                languages = graphql(MORE_LANGUAGES, id=repo['id'], cursor=page['endCursor'])['node']['languages']
-        if not repos['pageInfo']['hasNextPage']:
-            return totals, colors
-        cursor = repos['pageInfo']['endCursor']
+from authored_lines import aggregate_languages
 
 
 def language_theme(palette):
@@ -572,7 +524,7 @@ def language_theme(palette):
 def render_languages(totals, colors):
     total = sum(totals.values())
     if not total:
-        raise ValueError('No language bytes returned. Keeping the previous chart.')
+        raise ValueError('No authored lines returned. Keeping the previous chart.')
     rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:7]
     other = total - sum(size for _, size in rows)
     if other:
@@ -603,7 +555,7 @@ def render_languages(totals, colors):
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
-        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">by bytes · relative bars</text>',
+        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">authored lines · relative</text>',
         '  </g>',
         '</svg>',
     ])
@@ -611,7 +563,7 @@ def render_languages(totals, colors):
 
 
 (ROOT / 'assets/profile-languages-contiguous.svg').write_text(
-    render_languages(*aggregate_languages()), encoding='utf-8'
+    render_languages(*aggregate_languages(owned, primary_authored)), encoding='utf-8'
 )
 
 from newstats import publish
