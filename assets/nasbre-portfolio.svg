@@ -1,9 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="260" height="109" viewBox="0 0 260 109">
   <title>NASBRE – Click here to view my portfolio</title>
   <style>
-    .base {stroke:#5d6268;stroke-width:2}
     @media(prefers-color-scheme:light) {
-      .base {fill:#f6f8fa;stroke:#b7c1cc}
+      .base {fill:#f6f8fa}
       image {filter:brightness(.20)}
       .caption {fill:#37383a}
     }
