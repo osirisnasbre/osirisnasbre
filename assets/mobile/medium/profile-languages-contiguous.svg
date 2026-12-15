@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">CSS 23.21%, JavaScript 20.07%, TypeScript 15.50%, Objective-C 10.36%, Python 10.06%, HTML 7.07%, QML 6.26%, Java 4.00%, Shell 1.16%, Other 2.29%</desc>
+  <desc id="desc">CSS 23.21%, JavaScript 20.07%, TypeScript 15.50%, Objective-C 10.36%, Python 10.06%, HTML 7.07%, QML 6.26%, Java 4.00%, Bash 1.09%, Go 0.61%</desc>
   <rect x="0.0" y="0" width="540.0" height="273" fill="#0d1117" />
   <rect x="5.91" y="11.5" width="528.19" height="250" fill="none" rx="5" stroke="#30363d" />
   <rect x="22.38" y="3" width="92.86" height="17" fill="#0d1117" />
@@ -77,12 +77,12 @@
   <rect x="189.0" y="189" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="184" width="38.37" height="11" fill="#b07219" class="language-7" />
   <text x="513.0" y="194" fill="#a9b3be" text-anchor="end" font-size="13">4.00%</text>
-  <text x="27.0" y="216" fill="#c9d1d9" text-anchor="start" font-size="13">Shell</text>
+  <text x="27.0" y="216" fill="#c9d1d9" text-anchor="start" font-size="13">Bash</text>
   <rect x="189.0" y="211" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="206" width="11.17" height="11" fill="#89e051" class="language-8" />
-  <text x="513.0" y="216" fill="#a9b3be" text-anchor="end" font-size="13">1.16%</text>
-  <text x="27.0" y="238" fill="#c9d1d9" text-anchor="start" font-size="13">Other</text>
+  <rect x="189.0" y="206" width="10.45" height="11" fill="#89e051" class="language-8" />
+  <text x="513.0" y="216" fill="#a9b3be" text-anchor="end" font-size="13">1.09%</text>
+  <text x="27.0" y="238" fill="#c9d1d9" text-anchor="start" font-size="13">Go</text>
   <rect x="189.0" y="233" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="228" width="21.99" height="11" fill="#8b949e" class="language-9" />
-  <text x="513.0" y="238" fill="#a9b3be" text-anchor="end" font-size="13">2.29%</text>
+  <rect x="189.0" y="228" width="5.84" height="11" fill="#8b949e" class="language-9" />
+  <text x="513.0" y="238" fill="#a9b3be" text-anchor="end" font-size="13">0.61%</text>
 </svg>

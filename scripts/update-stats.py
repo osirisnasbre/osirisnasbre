@@ -524,10 +524,7 @@ def render_languages(totals, colors):
     total = sum(totals.values())
     if not total:
         raise ValueError('No authored additions returned. Keeping the previous chart.')
-    rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:9]
-    other = total - sum(size for _, size in rows)
-    if other:
-        rows.append(('Other', other))
+    rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:10]
     peak = max(size for _, size in rows)
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
