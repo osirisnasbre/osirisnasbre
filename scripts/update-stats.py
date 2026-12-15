@@ -119,7 +119,6 @@ query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
       nodes { id nameWithOwner stargazerCount owner { login }
-              defaultBranchRef { target { oid } }
               languages(first:100) { nodes { name color } } }
       pageInfo { hasNextPage endCursor }
     }
@@ -131,7 +130,7 @@ contributed = viewer['repositoriesContributedTo']['totalCount']
 stars = sum(repo['stargazerCount'] for repo in owned)
 commits = external_commits = added = removed = 0
 seen = set()
-primary_authored = set()
+primary_authored = {}
 daily_commits = Counter()
 commit_hours = [0] * 24
 commit_weekdays = [0] * 7
@@ -193,7 +192,7 @@ for repo in [*owned, *external.values()]:
                     and commit['messageHeadline'] == 'Refresh GitHub profile stats'):
                 continue
             if ((commit.get('author') or {}).get('user') or {}).get('id') == viewer['id']:
-                primary_authored.add(commit['oid'])
+                primary_authored.setdefault(repo['id'], set()).add(commit['oid'])
             seen.add(commit['oid'])
             authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
             daily_commits[authored_at.date()] += 1
@@ -524,7 +523,7 @@ def language_theme(palette):
 def render_languages(totals, colors):
     total = sum(totals.values())
     if not total:
-        raise ValueError('No authored lines returned. Keeping the previous chart.')
+        raise ValueError('No authored additions returned. Keeping the previous chart.')
     rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:9]
     other = total - sum(size for _, size in rows)
     if other:
@@ -538,7 +537,7 @@ def render_languages(totals, colors):
         f'  <desc id="desc">{escape(description)}</desc>',
         '  <rect width="850" height="135" fill="#0d1117"/>',
         '  <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>',
-        '  <path d="M21 10.5H106 M761 120.5H832" stroke="#0d1117" stroke-width="15"/>',
+        '  <path d="M21 10.5H106 M668 120.5H832" stroke="#0d1117" stroke-width="15"/>',
         '  <g font-family="monospace" font-size="13">',
         '    <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>',
     ]
@@ -555,7 +554,7 @@ def render_languages(totals, colors):
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
-        '    <text x="831" y="125" text-anchor="end" fill="#a9b3be">by lines</text>',
+        '    <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used · by lines</text>',
         '  </g>',
         '</svg>',
     ])

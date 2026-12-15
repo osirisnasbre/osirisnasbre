@@ -1,4 +1,4 @@
-"""Count surviving nonblank lines by primary author in owned default branches."""
+"""Count historical source additions by primary author across owned branches."""
 from collections import Counter
 from concurrent.futures import ThreadPoolExecutor
 from hashlib import sha256
@@ -32,55 +32,51 @@ def language(path):
         p.name, LANG.get(p.suffix[1:]))
 
 
-def count_lines(blame, authors):
-    count = 0
-    mine = False
-    for line in blame.split(b'\n'):
-        if line.startswith(b'\t'):
-            if mine and line.strip():
-                count += 1
-        elif re.match(rb'^[0-9a-f]{40} ', line):
-            mine = line[:40].decode() in authors
-    return count
+def additions(data):
+    counts = Counter()
+    fields = iter(data.split(b'\0'))
+    for entry in fields:
+        if not entry:
+            continue
+        added, _, path = entry.split(b'\t', 2)
+        if not path:  # -z emits old and new paths separately for renames
+            next(fields)
+            path = next(fields)
+        if added.isdigit() and int(added):
+            name = language(path.decode(errors='surrogateescape'))
+            if name:
+                counts[name] += int(added)
+    return counts
+
+
+def count_commits(folder, authors):
+    # No merge diffs. Each reachable commit is assigned once by the history walk.
+    data = check_output(['git', '-C', folder, 'diff-tree', '--stdin', '--root',
+                         '-r', '-M', '--no-commit-id', '--numstat', '-z'],
+                        input=''.join(oid + '\n' for oid in sorted(set(authors))).encode(),
+                        timeout=300)
+    return additions(data)
 
 
 def snapshot(repo, authors):
-    branch = repo['defaultBranchRef']
-    if not branch:
-        return Counter()
-    tip = branch['target']['oid']
-    folder = CACHE / repo['id']
-    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
-
-    def git(*args):
-        return check_output(['git', '-C', folder, *args], timeout=300)
-
-    if not (folder / 'HEAD').exists():
-        git('init', '-q', '--bare')
-    if not (folder / 'refs/cache/current').exists() or git(
-            'rev-parse', 'refs/cache/current').decode().strip() != tip:
-        git('-c', 'credential.helper=!gh auth git-credential', 'fetch', '-q', '--no-tags',
-            'https://github.com/' + repo['nameWithOwner'] + '.git', '+' + tip + ':refs/cache/current')
-    eligible = authors.intersection(git('rev-list', tip).decode().splitlines())
+    eligible = authors.get(repo['id'])
     if not eligible:
         return Counter()
-    key = sha256(Path(__file__).read_bytes() + tip.encode() + ''.join(sorted(eligible)).encode()).hexdigest()
-    cache = folder / 'lines.json'
+    folder = CACHE / repo['id']
+    folder.mkdir(mode=0o700, parents=True, exist_ok=True)
+    key = sha256(Path(__file__).read_bytes() + ''.join(sorted(eligible)).encode()).hexdigest()
+    cache = folder / 'additions.json'
     if cache.exists():
         saved = json.loads(cache.read_text())
         if saved['key'] == key:
             return Counter(saved['counts'])
-    counts = Counter()
-    for entry in git('ls-tree', '-rz', tip).split(b'\0'):
-        if not entry.startswith(b'100'):
-            continue
-        path = entry.split(b'\t', 1)[1].decode(errors='surrogateescape')
-        lang = language(path)
-        if lang:
-            data = git('blame', '--root', '-w', '--porcelain', tip, '--', path)
-            n = count_lines(data, eligible)
-            if n:
-                counts[lang] += n
+    if not (folder / 'HEAD').exists():
+        check_output(['git', 'init', '-q', '--bare', folder])
+    check_output(['git', '-C', folder, '-c', 'credential.helper=!gh auth git-credential',
+                  'fetch', '-q', '--no-tags', '--prune',
+                  'https://github.com/' + repo['nameWithOwner'] + '.git',
+                  '+refs/heads/*:refs/heads/*'], timeout=300)
+    counts = count_commits(folder, eligible)
     tmp = cache.with_suffix('.tmp')
     tmp.write_text(json.dumps(dict(key=key, counts=counts)))
     tmp.replace(cache)
