@@ -525,25 +525,25 @@ def render_languages(totals, colors):
     total = sum(totals.values())
     if not total:
         raise ValueError('No authored lines returned. Keeping the previous chart.')
-    rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:7]
+    rows = sorted(totals.items(), key=lambda item: (-item[1], item[0]))[:9]
     other = total - sum(size for _, size in rows)
     if other:
         rows.append(('Other', other))
     peak = max(size for _, size in rows)
     description = ', '.join(f'{name} {size / total:.2%}' for name, size in rows)
     svg = [
-        '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="119" viewBox="0 0 850 119" role="img" aria-labelledby="title desc">',
+        '<svg xmlns="http://www.w3.org/2000/svg" width="850" height="135" viewBox="0 0 850 135" role="img" aria-labelledby="title desc">',
         language_theme([colors.get(name, '#8b949e') for name, _ in rows]),
         '  <title id="title">Languages</title>',
         f'  <desc id="desc">{escape(description)}</desc>',
-        '  <rect width="850" height="119" fill="#0d1117"/>',
-        '  <rect x="9.5" y="10.5" width="831" height="94" rx="4" fill="none" stroke="#30363d"/>',
-        '  <path d="M21 10.5H106 M648 104.5H832" stroke="#0d1117" stroke-width="15"/>',
+        '  <rect width="850" height="135" fill="#0d1117"/>',
+        '  <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>',
+        '  <path d="M21 10.5H106 M761 120.5H832" stroke="#0d1117" stroke-width="15"/>',
         '  <g font-family="monospace" font-size="13">',
         '    <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>',
     ]
     for index, (name, size) in enumerate(rows):
-        column, row = divmod(index, 4)
+        column, row = divmod(index, 5)
         x = 29 + 413 * column
         y = 41 + 16 * row
         fit = ' textLength="100" lengthAdjust="spacingAndGlyphs"' if len(name) > 12 else ''
@@ -555,7 +555,7 @@ def render_languages(totals, colors):
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
-        '    <text x="831" y="109" text-anchor="end" fill="#a9b3be">authored lines · relative</text>',
+        '    <text x="831" y="125" text-anchor="end" fill="#a9b3be">by lines</text>',
         '  </g>',
         '</svg>',
     ])
