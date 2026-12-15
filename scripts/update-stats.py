@@ -576,4 +576,5 @@ for device in ("desktop", "mobile"):
         ElementTree.fromstring(svg)
         (ROOT / "assets/commit-views" / f"skyline-{device}-{tone}.svg").write_text(svg, encoding="utf-8")
 
-overview.render(ROOT, graphql, LIGHT_THEME)
+overview.render(ROOT, pages, LIGHT_THEME,
+                (commits + external_commits, total_prs, issues, code_reviews), primary_authored)
