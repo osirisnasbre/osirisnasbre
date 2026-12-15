@@ -13,6 +13,7 @@ from urllib.request import Request, urlopen
 from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
+import overview
 from led import render as render_led
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -574,3 +575,5 @@ for device in ("desktop", "mobile"):
         svg = render_month(daily_commits, today, tone == "light", device == "mobile")
         ElementTree.fromstring(svg)
         (ROOT / "assets/commit-views" / f"skyline-{device}-{tone}.svg").write_text(svg, encoding="utf-8")
+
+overview.render(ROOT, graphql, LIGHT_THEME)

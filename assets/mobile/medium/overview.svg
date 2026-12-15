@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="236" viewBox="0 0 600 236" role="img">
+<style>
+  @media (prefers-color-scheme: light) {
+    [fill="#0d1117"] { fill: #ffffff }
+    [stroke="#0d1117"] { stroke: #ffffff }
+    [stroke="#30363d"] { stroke: #b7c1cc }
+    [fill="#30363d"], [fill="#262e39"] { fill: #d0d7de }
+    [fill="#c9d1d9"] { fill: #1f2328 }
+    [fill="#8b949e"], [fill="#a9b3be"] { fill: #475569 }
+    [fill="#818b98"] { fill: #59636e }
+    text[fill="#ffba18"] { fill: #242f3e }
+    rect[fill="#ffba18"]:not([class^="language-"]) { fill: #ffc400; stroke: #bb8900; stroke-width: .6 }
+    [fill="#ef5350"] { fill: #cf222e }
+  }
+</style>
+<title>Activity overview · last 12 months</title>
+<style>.ink{color:#ffba18}.repo{fill:#79c0ff}@media(prefers-color-scheme:light){.ink{color:#9a6700}.repo{fill:#0969da}}</style>
+<rect width="600" height="236" fill="#0d1117"/>
+<rect x="9" y="11" width="582" height="214" rx="4" fill="none" stroke="#30363d"/>
+<g font-family="DejaVu Sans Mono,monospace" font-size="13" fill="#c9d1d9">
+<path d="M300 30V206" stroke="#30363d"/>
+<path d="M316 11h150" stroke="#0d1117" stroke-width="16"/>
+<text x="323" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
+<text x="323" y="47" text-anchor="start" fill="#a9b3be">Last 12 months</text>
+<text x="323" y="74" text-anchor="start" font-weight="bold">Contributed to</text>
+<text x="323" y="98" text-anchor="start" class="repo">osirisnasbre/osirisnasbre</text>
+<text x="323" y="119" text-anchor="start" class="repo">osirisnasbre/android-galaxy-a1…</text>
+<text x="323" y="140" text-anchor="start" class="repo">osirisnasbre/github-readme-aut…</text>
+<text x="323" y="161" text-anchor="start" fill="#a9b3be">and 11 other repositories</text>
+<path d="M104 118h92M150 72v92" stroke="#818b98"/>
+<text x="61" y="116" text-anchor="middle" >Commits</text>
+<text x="61" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">70%</text>
+<text x="150" y="197" text-anchor="middle" >Pull requests</text>
+<text x="150" y="214" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">30%</text>
+<text x="239" y="116" text-anchor="middle" >Issues</text>
+<text x="239" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">&lt;1%</text>
+<text x="150" y="35" text-anchor="middle" >Code reviews</text>
+<text x="150" y="52" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0%</text>
+<g class="ink" fill="currentColor"><polygon points="117.73,118.00 150.00,131.67 150.06,118.00 150.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="117.73" cy="118.00" r="3"/>
+<circle cx="150.00" cy="131.67" r="3"/>
+<circle cx="150.06" cy="118.00" r="3"/>
+</g></g></svg>
