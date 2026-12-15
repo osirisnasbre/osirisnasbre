@@ -26,7 +26,7 @@
 <text x="323" y="98" text-anchor="start" class="repo">osirisnasbre/osirisnasbre</text>
 <text x="323" y="119" text-anchor="start" class="repo">osirisnasbre/android-galaxy-a1…</text>
 <text x="323" y="140" text-anchor="start" class="repo">osirisnasbre/discord-liquid-gl…</text>
-<text x="323" y="161" text-anchor="start" fill="#a9b3be">and 32 other repositories</text>
+<text x="323" y="161" text-anchor="start" fill="#a9b3be">and 33 other repositories</text>
 <path d="M104 118h92M150 72v92" stroke="#818b98"/>
 <text x="61" y="116" text-anchor="middle" >Commits</text>
 <text x="61" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">79%</text>
@@ -36,8 +36,8 @@
 <text x="239" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">&lt;1%</text>
 <text x="150" y="35" text-anchor="middle" >Code reviews</text>
 <text x="150" y="52" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0%</text>
-<g class="ink" fill="currentColor"><polygon points="113.86,118.00 150.00,127.82 150.04,118.00 150.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="113.86" cy="118.00" r="3"/>
-<circle cx="150.00" cy="127.82" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="113.88,118.00 150.00,127.84 150.04,118.00 150.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="113.88" cy="118.00" r="3"/>
+<circle cx="150.00" cy="127.84" r="3"/>
 <circle cx="150.04" cy="118.00" r="3"/>
 </g></g></svg>

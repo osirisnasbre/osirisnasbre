@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="320" height="60" viewBox="0 0 320 60"><title>FIMS</title><style>
+.band{fill:#161b22}
+rect{fill:#222b37}
+text{font:600 14px Arial,sans-serif;fill:#58a6ff}
+.sub{font:13px Arial,sans-serif}
+path{stroke:#9198a1}
+.date{font:12px Arial,sans-serif;fill:#a6b0bb}
+@media(prefers-color-scheme:light){.date{fill:#59636e}.band{fill:#f3f5f7}rect{fill:#e3e9ef}text{fill:#0969da}path{stroke:#59636e}}
+</style><rect x="8" y="2" width="304" height="56" rx="8"/><path transform="translate(13 7)" d="M7 30a2 2 0 0 1 0-4h10V15H7a2 2 0 0 0-2 2v11m2 2h1m6 0h3v-4M10 28v4l1-1 1 1v-4" stroke-width="1.5" stroke-linejoin="round" fill="none"/><path d="M291 25l5 5-5 5" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" fill="none"/><text x="43" y="27" style="font-size:15px">FIMS</text><text x="43" y="46" class="date" style="font-size:13px">Dec 15, 2026</text></svg>
