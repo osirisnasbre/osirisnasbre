@@ -41,7 +41,7 @@
   <desc id="desc">CSS 23.21%, JavaScript 20.07%, TypeScript 15.50%, Objective-C 10.36%, Python 10.06%, HTML 7.07%, QML 6.26%, Java 4.00%, Shell 1.16%, Other 2.29%</desc>
   <rect width="850" height="135" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>
-  <path d="M21 10.5H106 M668 120.5H832" stroke="#0d1117" stroke-width="15"/>
+  <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>
   <g font-family="monospace" font-size="13">
     <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>
     <text x="29" y="41" fill="#c9d1d9">CSS</text>
@@ -84,6 +84,6 @@
     <rect x="548" y="100" width="221" height="1" fill="#30363d"/>
     <rect x="548" y="92.5" width="21.81" height="16" fill="#8b949e" class="language-9"/>
     <text x="823" y="105" text-anchor="end" fill="#a9b3be">2.29%</text>
-    <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used · by lines</text>
+    <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used by lines</text>
   </g>
 </svg>

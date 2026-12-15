@@ -43,8 +43,8 @@
   <rect x="3.5" y="11.5" width="313" height="250" fill="none" rx="5" stroke="#30363d" />
   <rect x="12" y="3" width="89.39999999999999" height="17" fill="#0d1117" />
   <text x="18" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">languages</text>
-  <rect x="154.0" y="253" width="156.0" height="18" fill="#0d1117" />
-  <text x="304" y="266" fill="#a9b3be" text-anchor="end" font-size="12">most used · by lines</text>
+  <rect x="168.79999999999998" y="253" width="141.20000000000002" height="18" fill="#0d1117" />
+  <text x="304" y="266" fill="#a9b3be" text-anchor="end" font-size="12">most used by lines</text>
   <text x="16" y="40" fill="#c9d1d9" text-anchor="start" font-size="13">CSS</text>
   <rect x="112" y="35" width="132" height="1" fill="#30363d" />
   <rect x="112" y="30" width="132.0" height="11" fill="#663399" class="language-0" />
