@@ -537,7 +537,7 @@ def render_languages(totals, colors):
         f'  <desc id="desc">{escape(description)}</desc>',
         '  <rect width="850" height="135" fill="#0d1117"/>',
         '  <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>',
-        '  <path d="M21 10.5H106 M668 120.5H832" stroke="#0d1117" stroke-width="15"/>',
+        '  <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>',
         '  <g font-family="monospace" font-size="13">',
         '    <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>',
     ]
@@ -554,7 +554,7 @@ def render_languages(totals, colors):
             f'    <text x="{x + 381}" y="{y}" text-anchor="end" fill="#a9b3be">{size / total:.2%}</text>',
         ])
     svg.extend([
-        '    <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used · by lines</text>',
+        '    <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used by lines</text>',
         '  </g>',
         '</svg>',
     ])

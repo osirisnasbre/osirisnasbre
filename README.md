@@ -131,7 +131,7 @@
 <details open>
 <summary dir="rtl" title="Expand or collapse Stats"><picture><img align="left" src="./assets/profile-stats-heading.svg" width="160" height="30" alt="Stats"></picture><picture><img align="middle" src="./assets/profile-link-gap.svg" width="1" height="30" alt=""></picture><picture><img align="top" src="./assets/profile-section-rule.svg" width="100%" height="1" alt=""></picture></summary>
 
-<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-languages-contiguous.svg?v=added5"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-languages-contiguous.svg?v=added5"><img src="./assets/profile-languages-contiguous.svg?v=added5" width="100%" alt="Most used languages by cumulative lines added in my commits across branches"></picture>
+<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-languages-contiguous.svg?v=added6"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-languages-contiguous.svg?v=added6"><img src="./assets/profile-languages-contiguous.svg?v=added6" width="100%" alt="Most used languages by cumulative lines added in my commits across branches"></picture>
 
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-commit-hours-full-axis.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-commit-hours-full-axis.svg"><img src="./assets/profile-commit-hours-full-axis.svg" width="100%" alt="Commits by hour in the America/Sao_Paulo time zone"></picture>
 
