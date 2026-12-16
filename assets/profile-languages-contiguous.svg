@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">JavaScript 22.10%, CSS 21.92%, TypeScript 15.60%, Python 10.05%, Objective-C 9.62%, HTML 6.68%, QML 5.81%, Java 3.72%, Rust 1.18%, Others 3.32%</desc>
+  <desc id="desc">JavaScript 22.10%, CSS 21.92%, TypeScript 15.60%, Python 10.07%, Objective-C 9.62%, HTML 6.68%, QML 5.81%, Java 3.72%, Rust 1.18%, Others 3.32%</desc>
   <rect width="850" height="135" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>
   <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>
@@ -58,8 +58,8 @@
     <text x="410" y="73" text-anchor="end" fill="#a9b3be">15.60%</text>
     <text x="29" y="89" fill="#c9d1d9">Python</text>
     <rect x="135" y="84" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="76.5" width="100.52" height="16" fill="#3572A5" class="language-3"/>
-    <text x="410" y="89" text-anchor="end" fill="#a9b3be">10.05%</text>
+    <rect x="135" y="76.5" width="100.66" height="16" fill="#3572A5" class="language-3"/>
+    <text x="410" y="89" text-anchor="end" fill="#a9b3be">10.07%</text>
     <text x="29" y="105" fill="#c9d1d9">Objective-C</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
     <rect x="135" y="92.5" width="96.18" height="16" fill="#438eff" class="language-4"/>
