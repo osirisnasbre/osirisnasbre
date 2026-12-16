@@ -51,7 +51,7 @@
   <text x="304" y="40" fill="#a9b3be" text-anchor="end" font-size="13">22.95%</text>
   <text x="16" y="62" fill="#c9d1d9" text-anchor="start" font-size="13">JavaScript</text>
   <rect x="112" y="57" width="132" height="1" fill="#30363d" />
-  <rect x="112" y="52" width="113.95" height="11" fill="#f1e05a" class="language-1" />
+  <rect x="112" y="52" width="113.96" height="11" fill="#f1e05a" class="language-1" />
   <text x="304" y="62" fill="#a9b3be" text-anchor="end" font-size="13">19.81%</text>
   <text x="16" y="84" fill="#c9d1d9" text-anchor="start" font-size="13">TypeScript</text>
   <rect x="112" y="79" width="132" height="1" fill="#30363d" />
