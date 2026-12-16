@@ -53,22 +53,22 @@ def render(root, theme, totals, groups):
         label(left,top+32,'Recent activity','start','font-weight="bold"')
         latest = groups[0][0][0].astimezone(LOCAL).date() if groups else None
         day = latest.strftime('%b %d') if latest else ''
-        label(right,top+32,'Public' if narrow or not day else f'{day} · BRT','end',muted)
+        label(right,top+32,'Public' if not day else f'{day} · BRT','end',muted)
         for i, group in enumerate(groups[:7]):
             stamp, repo, kind, action, ref = group[0]
             line = top+60+i*(27 if stacked else 25)
             title = summary(group, compact=True)
             label(left,line,title,'start','font-size="12"')
             start = left + (160 if narrow else 164)
-            end = right if narrow else right-58
+            local = stamp.astimezone(LOCAL)
+            same_day = local.date() == latest
+            end = right - (48 if same_day else 86)
             name = repo.replace('osirisnasbre/', '~/', 1) if repo.startswith('osirisnasbre/') else repo
             if len(name)*7.3 > end-start:
                 name = repo.split('/')[-1]
             limit = int((end-start)/7.3)
             label(start,line,name if len(name)<=limit else name[:limit-1]+'…','start','class="repo" font-size="12"')
-            if not narrow:
-                local = stamp.astimezone(LOCAL)
-                label(right,line,local.strftime('%H:%M' if local.date() == latest else '%b %d'),'end',muted)
+            label(right,line,local.strftime('%H:%M' if same_day else '%d/%m %H:%M'),'end',muted)
         more = sum(map(len,groups[7:]))
         footer = f'and {more:,} more event' + ('s' if more != 1 else '') if more else ('No recent public activity' if not groups else '')
         label(left,h-24,footer,'start',muted)
