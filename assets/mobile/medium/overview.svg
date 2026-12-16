@@ -23,41 +23,41 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="572" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 16 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="299" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">20:25</text>
-<text x="28" y="326" text-anchor="start" font-size="12">PR #152 merged</text>
-<text x="192" y="326" text-anchor="start" class="repo" font-size="12">evalvcr/evalvcr</text>
-<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">20:18</text>
-<text x="28" y="353" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="299" text-anchor="start" font-size="12">PR #239 opened</text>
+<text x="192" y="299" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
+<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">20:36</text>
+<text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="326" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
+<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">20:25</text>
+<text x="28" y="353" text-anchor="start" font-size="12">PR #152 merged</text>
 <text x="192" y="353" text-anchor="start" class="repo" font-size="12">evalvcr/evalvcr</text>
 <text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">20:18</text>
-<text x="28" y="380" text-anchor="start" font-size="12">PR #52 opened</text>
-<text x="192" y="380" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">20:11</text>
-<text x="28" y="407" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/apimend</text>
+<text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="380" text-anchor="start" class="repo" font-size="12">evalvcr/evalvcr</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">20:18</text>
+<text x="28" y="407" text-anchor="start" font-size="12">PR #52 opened</text>
+<text x="192" y="407" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
 <text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">20:11</text>
-<text x="28" y="434" text-anchor="start" font-size="12">PR #51 opened</text>
-<text x="192" y="434" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
+<text x="28" y="434" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/apimend</text>
 <text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">20:11</text>
-<text x="28" y="461" text-anchor="start" font-size="12">5 commits</text>
-<text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/apimend</text>
+<text x="28" y="461" text-anchor="start" font-size="12">PR #51 opened</text>
+<text x="192" y="461" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
 <text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">20:11</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 516 more events</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 521 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
 <text x="197" y="118" text-anchor="middle" >Commits</text>
-<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">950 · 77.2%</text>
+<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">950 · 77.1%</text>
 <text x="300" y="199" text-anchor="middle" >Pull requests</text>
-<text x="300" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">279 · 22.7%</text>
+<text x="300" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">280 · 22.7%</text>
 <text x="403" y="118" text-anchor="middle" >Issues</text>
 <text x="403" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.2%</text>
 <text x="300" y="37" text-anchor="middle" >Code reviews</text>
 <text x="300" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="253.70,120.00 300.00,133.60 300.10,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="253.70" cy="120.00" r="3"/>
-<circle cx="300.00" cy="133.60" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="253.73,120.00 300.00,133.64 300.10,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="253.73" cy="120.00" r="3"/>
+<circle cx="300.00" cy="133.64" r="3"/>
 <circle cx="300.10" cy="120.00" r="3"/>
 </g></g></svg>
