@@ -31,13 +31,13 @@
 <text x="109" y="116" text-anchor="middle" >Commits</text>
 <text x="109" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">78%</text>
 <text x="212" y="197" text-anchor="middle" >Pull requests</text>
-<text x="212" y="214" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">21%</text>
+<text x="212" y="214" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">22%</text>
 <text x="315" y="116" text-anchor="middle" >Issues</text>
 <text x="315" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">&lt;1%</text>
 <text x="212" y="35" text-anchor="middle" >Code reviews</text>
 <text x="212" y="52" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0%</text>
-<g class="ink" fill="currentColor"><polygon points="164.91,118.00 212.00,130.81 212.11,118.00 212.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="164.91" cy="118.00" r="3"/>
-<circle cx="212.00" cy="130.81" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="165.03,118.00 212.00,130.92 212.11,118.00 212.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="165.03" cy="118.00" r="3"/>
+<circle cx="212.00" cy="130.92" r="3"/>
 <circle cx="212.11" cy="118.00" r="3"/>
 </g></g></svg>
