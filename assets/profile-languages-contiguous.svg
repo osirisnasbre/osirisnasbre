@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">CSS 22.95%, JavaScript 19.81%, TypeScript 16.19%, Python 10.24%, Objective-C 10.21%, HTML 6.97%, QML 6.17%, Java 3.94%, Bash 1.07%, Others 2.45%</desc>
+  <desc id="desc">CSS 22.94%, JavaScript 19.83%, TypeScript 16.18%, Python 10.23%, Objective-C 10.21%, HTML 6.97%, QML 6.17%, Java 3.94%, Bash 1.07%, Others 2.45%</desc>
   <rect width="850" height="135" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>
   <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>
@@ -47,19 +47,19 @@
     <text x="29" y="41" fill="#c9d1d9">CSS</text>
     <rect x="135" y="36" width="221" height="1" fill="#30363d"/>
     <rect x="135" y="28.5" width="221.00" height="16" fill="#663399" class="language-0"/>
-    <text x="410" y="41" text-anchor="end" fill="#a9b3be">22.95%</text>
+    <text x="410" y="41" text-anchor="end" fill="#a9b3be">22.94%</text>
     <text x="29" y="57" fill="#c9d1d9">JavaScript</text>
     <rect x="135" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="44.5" width="190.79" height="16" fill="#f1e05a" class="language-1"/>
-    <text x="410" y="57" text-anchor="end" fill="#a9b3be">19.81%</text>
+    <rect x="135" y="44.5" width="191.08" height="16" fill="#f1e05a" class="language-1"/>
+    <text x="410" y="57" text-anchor="end" fill="#a9b3be">19.83%</text>
     <text x="29" y="73" fill="#c9d1d9">TypeScript</text>
     <rect x="135" y="68" width="221" height="1" fill="#30363d"/>
     <rect x="135" y="60.5" width="155.91" height="16" fill="#3178c6" class="language-2"/>
-    <text x="410" y="73" text-anchor="end" fill="#a9b3be">16.19%</text>
+    <text x="410" y="73" text-anchor="end" fill="#a9b3be">16.18%</text>
     <text x="29" y="89" fill="#c9d1d9">Python</text>
     <rect x="135" y="84" width="221" height="1" fill="#30363d"/>
     <rect x="135" y="76.5" width="98.58" height="16" fill="#3572A5" class="language-3"/>
-    <text x="410" y="89" text-anchor="end" fill="#a9b3be">10.24%</text>
+    <text x="410" y="89" text-anchor="end" fill="#a9b3be">10.23%</text>
     <text x="29" y="105" fill="#c9d1d9">Objective-C</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
     <rect x="135" y="92.5" width="98.37" height="16" fill="#438eff" class="language-4"/>
