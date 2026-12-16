@@ -36,8 +36,8 @@
 <text x="315" y="133" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">&lt;1%</text>
 <text x="212" y="35" text-anchor="middle" >Code reviews</text>
 <text x="212" y="52" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0%</text>
-<g class="ink" fill="currentColor"><polygon points="165.49,118.00 212.00,131.39 212.10,118.00 212.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="165.49" cy="118.00" r="3"/>
-<circle cx="212.00" cy="131.39" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="165.48,118.00 212.00,131.37 212.10,118.00 212.00,118.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="165.48" cy="118.00" r="3"/>
+<circle cx="212.00" cy="131.37" r="3"/>
 <circle cx="212.10" cy="118.00" r="3"/>
 </g></g></svg>
