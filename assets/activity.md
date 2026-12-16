@@ -7,9 +7,9 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 05:01 | [Comment on PR #870](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-16 05:01 | [Commit 8065c8a](https://github.com/osirisnasbre/nauro/commit/8065c8ab93c506cccf2a5364680b28141300e258) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-16 05:01 | [PR #85 merged](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/85) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
-| 2026-12-16 05:01 | [Commit 1630ab4](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/1630ab4529da5170dfebadbd22f83bf77ff5f49f) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
+| 2026-12-16 05:01 | [Commit 1630ab4](https://github.com/osirisnasbre/NoCodeComments/commit/1630ab4529da5170dfebadbd22f83bf77ff5f49f) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 05:01 | [PR #84 merged](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/84) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
-| 2026-12-16 05:01 | [Commit edb7f6d](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/edb7f6d1a30f9381ea256bd5124edffdb5654d38) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
+| 2026-12-16 05:01 | [Commit edb7f6d](https://github.com/osirisnasbre/NoCodeComments/commit/edb7f6d1a30f9381ea256bd5124edffdb5654d38) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 04:46 | [Comment on issue #93](https://github.com/fukubie/Nabeh/issues/93) | [fukubie/Nabeh](https://github.com/fukubie/Nabeh) |
 | 2026-12-16 04:46 | [PR #238 opened](https://github.com/Lethonium/OpenRadlr/pull/238) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 04:38 | [Commit e27e590](https://github.com/osirisnasbre/osirisnasbre/commit/e27e5904438a78cf57da1c609bf15dbf8d9102b6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
@@ -181,7 +181,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-14 14:34 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:33 | [Commit 388d8b0](https://github.com/osirisnasbre/osirisnasbre/commit/388d8b0052ce457fab87f636c5d1c16d7948d920) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:17 | [Issue #205 opened](https://github.com/osirisnasbre/osirisnasbre/issues/205) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 14:04 | [Issue #205 closed](https://github.com/osirisnasbre/osirisnasbre/issues/205) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:04 | [Commit ed3dc18](https://github.com/osirisnasbre/osirisnasbre/commit/ed3dc18e6566841cf5a704b5f713921fdde72a6d) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 13:22 | [Commit 851882b](https://github.com/osirisnasbre/osirisnasbre/commit/851882b71e25f5a4b157612d7835cda10d00bc7f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 13:15 | [Commit 8bc0c30](https://github.com/osirisnasbre/osirisnasbre/commit/8bc0c30c46cb7d271b329ef57ff86d14c3bd5e3a) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
