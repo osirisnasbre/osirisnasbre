@@ -23,28 +23,28 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="362" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 16 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">PR #225 merged</text>
-<text x="188" y="299" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">05:47</text>
-<text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="299" text-anchor="start" font-size="12">PR #870 merged</text>
+<text x="188" y="299" text-anchor="start" class="repo" font-size="12">Nauro-AI/nauro</text>
+<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">15:25</text>
+<text x="28" y="326" text-anchor="start" font-size="12">PR #225 merged</text>
 <text x="188" y="326" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
 <text x="362" y="326" text-anchor="end" fill="#a9b3be" font-size="12">05:47</text>
-<text x="28" y="353" text-anchor="start" font-size="12">1 star</text>
-<text x="188" y="353" text-anchor="start" class="repo" font-size="12">~/urls-list</text>
-<text x="362" y="353" text-anchor="end" fill="#a9b3be" font-size="12">05:17</text>
+<text x="28" y="353" text-anchor="start" font-size="12">1 commit</text>
+<text x="188" y="353" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
+<text x="362" y="353" text-anchor="end" fill="#a9b3be" font-size="12">05:47</text>
 <text x="28" y="380" text-anchor="start" font-size="12">1 star</text>
-<text x="188" y="380" text-anchor="start" class="repo" font-size="12">~/tallybook</text>
+<text x="188" y="380" text-anchor="start" class="repo" font-size="12">~/urls-list</text>
 <text x="362" y="380" text-anchor="end" fill="#a9b3be" font-size="12">05:17</text>
 <text x="28" y="407" text-anchor="start" font-size="12">1 star</text>
-<text x="188" y="407" text-anchor="start" class="repo" font-size="12">~/packready</text>
+<text x="188" y="407" text-anchor="start" class="repo" font-size="12">~/tallybook</text>
 <text x="362" y="407" text-anchor="end" fill="#a9b3be" font-size="12">05:17</text>
 <text x="28" y="434" text-anchor="start" font-size="12">1 star</text>
-<text x="188" y="434" text-anchor="start" class="repo" font-size="12">~/nauro</text>
+<text x="188" y="434" text-anchor="start" class="repo" font-size="12">~/packready</text>
 <text x="362" y="434" text-anchor="end" fill="#a9b3be" font-size="12">05:17</text>
-<text x="28" y="461" text-anchor="start" font-size="12">Comment on PR #225</text>
-<text x="188" y="461" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">05:12</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 598 more events</text>
+<text x="28" y="461" text-anchor="start" font-size="12">1 star</text>
+<text x="188" y="461" text-anchor="start" class="repo" font-size="12">~/nauro</text>
+<text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">05:17</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 599 more events</text>
 <text x="362" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M135 120h120M195 60v120" stroke="#818b98"/>
