@@ -4,6 +4,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
+| 2026-12-16 20:25 | [Commit 529cd6b](https://github.com/osirisnasbre/OpenRadlr/commit/529cd6b0ce697ab5605d32839e8ef84623f5df8b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 20:18 | [PR #152 merged](https://github.com/evalvcr/evalvcr/pull/152) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 20:18 | [Commit 6e31923](https://github.com/evalvcr/evalvcr/commit/6e319230f5de8b96f72a434614f4fd39f9e0e40a) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 20:11 | [PR #52 opened](https://github.com/manohosnyy/apimend/pull/52) | [manohosnyy/apimend](https://github.com/manohosnyy/apimend) |
@@ -27,7 +28,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 19:19 | [Comment on PR #2059](https://github.com/NOAA-FIMS/FIMS/pull/2059) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-16 15:25 | [PR #870 merged](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-16 05:47 | [PR #225 merged](https://github.com/Lethonium/OpenRadlr/pull/225) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-16 05:47 | [Commit 800850d](https://github.com/Lethonium/OpenRadlr/commit/800850d2b0d945f84262ae7e944a81f76b94e378) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
+| 2026-12-16 05:47 | [Commit 800850d](https://github.com/osirisnasbre/OpenRadlr/commit/800850d2b0d945f84262ae7e944a81f76b94e378) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
