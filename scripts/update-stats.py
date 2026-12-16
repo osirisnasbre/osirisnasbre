@@ -14,13 +14,14 @@ from xml.etree import ElementTree
 from zoneinfo import ZoneInfo
 
 import overview
+import recent
 from led import render as render_led
 
 ROOT = Path(__file__).resolve().parents[1]
 ACCOUNT = 'osirisnasbre'
 
 
-def graphql(query, **variables):
+def graphql(query, *, allow_missing=False, **variables):
     request = Request(
         'https://api.github.com/graphql',
         data=json.dumps({'query': query, 'variables': variables}).encode(),
@@ -38,7 +39,8 @@ def graphql(query, **variables):
             if error.code not in (500, 502, 503, 504) or attempt == 2:
                 raise
             sleep(2 ** attempt)
-    if payload.get('errors'):
+    if payload.get('errors') and not (allow_missing and payload.get('data') and
+            all(e.get('type') == 'NOT_FOUND' for e in payload['errors'])):
         raise RuntimeError('GitHub GraphQL failed: ' + payload['errors'][0]['message'])
     return payload['data']
 
@@ -119,7 +121,7 @@ repositories = list(pages("""
 query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
-      nodes { id nameWithOwner stargazerCount owner { login }
+      nodes { id nameWithOwner visibility stargazerCount owner { login }
               languages(first:100) { nodes { name color } } }
       pageInfo { hasNextPage endCursor }
     }
@@ -132,6 +134,7 @@ stars = sum(repo['stargazerCount'] for repo in owned)
 commits = external_commits = added = removed = 0
 seen = set()
 primary_authored = {}
+public_commits = []
 daily_commits = Counter()
 commit_hours = [0] * 24
 commit_weekdays = [0] * 7
@@ -142,7 +145,7 @@ for repo in pages("""
 query($cursor:String) {
   viewer {
     repositoriesContributedTo(first:100, after:$cursor, includeUserRepositories:false, contributionTypes:[COMMIT]) {
-      nodes { id nameWithOwner }
+      nodes { id nameWithOwner visibility }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -196,6 +199,8 @@ for repo in [*owned, *external.values()]:
                 primary_authored.setdefault(repo['id'], set()).add(commit['oid'])
             seen.add(commit['oid'])
             authored_at = datetime.fromisoformat(commit['authoredDate']).astimezone(timezone)
+            if repo["visibility"] == "PUBLIC" and authored_at >= now_utc - timedelta(days=30):
+                public_commits.append((authored_at, repo["nameWithOwner"], commit["oid"]))
             daily_commits[authored_at.date()] += 1
             commit_hours[authored_at.hour] += 1
             commit_weekdays[authored_at.weekday()] += 1
@@ -576,5 +581,19 @@ for device in ("desktop", "mobile"):
         ElementTree.fromstring(svg)
         (ROOT / "assets/commit-views" / f"skyline-{device}-{tone}.svg").write_text(svg, encoding="utf-8")
 
-overview.render(ROOT, pages, LIGHT_THEME,
-                (commits + external_commits, total_prs, issues, code_reviews), primary_authored)
+# Recheck visibility: an event can predate a transfer or a visibility change.
+feed = list(recent.events(ACCOUNT))
+names = sorted({e['repo']['name'] for e in feed})
+visible = set()
+for start in range(0, len(names), 50):
+    fields = []
+    for i, full_name in enumerate(names[start:start + 50]):
+        owner, name = full_name.split('/', 1)
+        fields.append(f'r{i}:repository(owner:{json.dumps(owner)},name:{json.dumps(name)})'
+                      '{ nameWithOwner visibility }')
+    result = graphql('query {' + ' '.join(fields) + '}', allow_missing=True)
+    visible.update(r['nameWithOwner'] for r in result.values() if r and r['visibility'] == 'PUBLIC')
+feed = [e for e in feed if e['repo']['name'] in visible]
+overview.render(ROOT, LIGHT_THEME,
+                (commits + external_commits, total_prs, issues, code_reviews),
+                recent.grouped(feed, public_commits, now_utc))

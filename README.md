@@ -147,7 +147,7 @@
 
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-streak-grid.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-streak-grid.svg"><img src="./assets/profile-streak-grid.svg" width="100%" alt="Commit streaks, active days and busiest day, excluding automated profile updates"></picture>
 
-<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/overview.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/overview.svg"><img src="./assets/overview.svg" width="100%" alt="All-time activity overview, with contribution shares and public repositories"></picture>
+<a href="./assets/activity.md"><picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/overview.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/overview.svg"><img src="./assets/overview.svg" width="100%" alt="All-time contributions and recent public activity. Open the event history."></picture></a>
 
 </details>
 
