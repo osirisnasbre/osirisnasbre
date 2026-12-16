@@ -21,22 +21,22 @@
   <text x="18" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">commits by time of day</text>
   <text x="16" y="40" fill="#c9d1d9" text-anchor="start" font-size="13">Morning (06–11)</text>
   <text x="236" y="40" fill="#a9b3be" text-anchor="end" font-size="12">341 commits</text>
-  <text x="304" y="40" fill="#c9d1d9" text-anchor="end" font-size="13">36.32%</text>
+  <text x="304" y="40" fill="#c9d1d9" text-anchor="end" font-size="13">36.28%</text>
   <rect x="16" y="47" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="47" width="104.6" height="7" fill="#ffba18" />
+  <rect x="16" y="47" width="104.49" height="7" fill="#ffba18" />
   <text x="16" y="78" fill="#c9d1d9" text-anchor="start" font-size="13">Daytime (12–17)</text>
   <text x="236" y="78" fill="#a9b3be" text-anchor="end" font-size="12">220 commits</text>
-  <text x="304" y="78" fill="#c9d1d9" text-anchor="end" font-size="13">23.43%</text>
+  <text x="304" y="78" fill="#c9d1d9" text-anchor="end" font-size="13">23.40%</text>
   <rect x="16" y="85" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="85" width="67.48" height="7" fill="#ffba18" />
+  <rect x="16" y="85" width="67.39" height="7" fill="#ffba18" />
   <text x="16" y="116" fill="#c9d1d9" text-anchor="start" font-size="13">Evening (18–23)</text>
-  <text x="236" y="116" fill="#a9b3be" text-anchor="end" font-size="12">127 commits</text>
-  <text x="304" y="116" fill="#c9d1d9" text-anchor="end" font-size="13">13.53%</text>
+  <text x="236" y="116" fill="#a9b3be" text-anchor="end" font-size="12">128 commits</text>
+  <text x="304" y="116" fill="#c9d1d9" text-anchor="end" font-size="13">13.62%</text>
   <rect x="16" y="123" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="123" width="38.97" height="7" fill="#ffba18" />
+  <rect x="16" y="123" width="39.23" height="7" fill="#ffba18" />
   <text x="16" y="154" fill="#c9d1d9" text-anchor="start" font-size="13">Night (00–05)</text>
   <text x="236" y="154" fill="#a9b3be" text-anchor="end" font-size="12">251 commits</text>
-  <text x="304" y="154" fill="#c9d1d9" text-anchor="end" font-size="13">26.73%</text>
+  <text x="304" y="154" fill="#c9d1d9" text-anchor="end" font-size="13">26.70%</text>
   <rect x="16" y="161" width="288" height="7" fill="#262e39" />
-  <rect x="16" y="161" width="76.98" height="7" fill="#ffba18" />
+  <rect x="16" y="161" width="76.9" height="7" fill="#ffba18" />
 </svg>

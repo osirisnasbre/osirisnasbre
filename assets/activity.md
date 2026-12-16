@@ -4,6 +4,8 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
+| 2026-12-16 20:05 | 1 fork | [manohosnyy/apimend](https://github.com/manohosnyy/apimend) |
+| 2026-12-16 20:03 | [Comment on issue #150](https://github.com/evalvcr/evalvcr/issues/150) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 19:28 | [Comment on PR #444](https://github.com/graysky2/profile-sync-daemon/pull/444) | [graysky2/profile-sync-daemon](https://github.com/graysky2/profile-sync-daemon) |
 | 2026-12-16 19:19 | [Comment on PR #2059](https://github.com/NOAA-FIMS/FIMS/pull/2059) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-16 15:25 | [PR #870 merged](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
@@ -48,7 +50,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 02:48 | [Commit aa8c0ad](https://github.com/osirisnasbre/OpenRadlr/commit/aa8c0ad4f610c322144f13e342e0af93ce2979b0) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 02:45 | [Commit 4015d0f](https://github.com/osirisnasbre/OpenRadlr/commit/4015d0f955039b85317d4df9bd1081d40d2e45d7) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 02:43 | [PR #147 merged](https://github.com/evalvcr/evalvcr/pull/147) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
-| 2026-12-16 02:43 | [Commit f9669f9](https://github.com/evalvcr/evalvcr/commit/f9669f941680281194854cc03d32efa08726b13a) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
+| 2026-12-16 02:43 | [Commit f9669f9](https://github.com/osirisnasbre/evalvcr/commit/f9669f941680281194854cc03d32efa08726b13a) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 02:29 | [PR #147 opened](https://github.com/evalvcr/evalvcr/pull/147) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 02:28 | [PR #85 opened](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/85) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 02:27 | [Commit 68d3243](https://github.com/osirisnasbre/NoCodeComments/commit/68d3243756d9ed2090946b4d82f3b67ec22460d9) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
@@ -83,116 +85,56 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-15 22:07 | [PR #225 opened](https://github.com/Lethonium/OpenRadlr/pull/225) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-15 22:06 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-15 22:05 | 1 fork | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-15 22:04 | [PR #34 merged](https://github.com/Foxy9795/packready/pull/34) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
-| 2026-12-15 22:01 | [PR #34 opened](https://github.com/Foxy9795/packready/pull/34) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 22:01 | [Commit 1f01cb7](https://github.com/osirisnasbre/packready/commit/1f01cb70971fbfe3bbdaf1b2c1d7c459d73cd747) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
-| 2026-12-15 22:00 | [PR #31 merged](https://github.com/Foxy9795/packready/pull/31) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
-| 2026-12-15 21:58 | [PR #30 merged](https://github.com/Foxy9795/packready/pull/30) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 21:58 | [PR #547 closed](https://github.com/Tallybook-Org/tallybook/pull/547) | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
 | 2026-12-15 21:58 | [Commit 730ded9](https://github.com/osirisnasbre/OpenRadlr/commit/730ded98f16eec6624594e443446326589c7ff7d) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-15 21:58 | [PR #547 opened](https://github.com/Tallybook-Org/tallybook/pull/547) | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
 | 2026-12-15 21:58 | 1 branch created | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-15 21:58 | [Commit 24fb38e](https://github.com/osirisnasbre/tallybook/commit/24fb38e2b2cd0b7fe1274d2330d5f224a474d988) | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
-| 2026-12-15 21:57 | [PR #31 opened](https://github.com/Foxy9795/packready/pull/31) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 21:57 | 1 branch created | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
 | 2026-12-15 21:57 | [Commit 17cb8e8](https://github.com/osirisnasbre/packready/commit/17cb8e8c5603d12a81c4cdf7bd58dcd48cad517f) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
 | 2026-12-15 21:54 | [PR #546 closed](https://github.com/Tallybook-Org/tallybook/pull/546) | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
-| 2026-12-15 21:54 | [PR #546 opened](https://github.com/Tallybook-Org/tallybook/pull/546) | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
 | 2026-12-15 21:54 | [Commit 50ceb54](https://github.com/osirisnasbre/tallybook/commit/50ceb543fa2a02f65398dcfe8e16be7dd9e91669) | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
-| 2026-12-15 21:54 | [PR #30 opened](https://github.com/Foxy9795/packready/pull/30) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
-| 2026-12-15 21:54 | 1 fork | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 21:53 | [Commit c917846](https://github.com/osirisnasbre/packready/commit/c91784614c43839b9131e5bc62f69a23e5c89240) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
-| 2026-12-15 21:53 | 1 fork | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
-| 2026-12-15 21:27 | [Comment on issue #57](https://github.com/bernhardberger/tvheadend-player/issues/57) | [bernhardberger/tvheadend-player](https://github.com/bernhardberger/tvheadend-player) |
-| 2026-12-15 21:27 | [Comment on issue #94](https://github.com/rudizl/platinum-weather-card-plus-charts/issues/94) | [rudizl/platinum-weather-card-plus-charts](https://github.com/rudizl/platinum-weather-card-plus-charts) |
-| 2026-12-15 21:26 | [Comment on issue #91](https://github.com/Rolv-Apneseth/clipvault/issues/91) | [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) |
-| 2026-12-15 21:26 | [PR #445 opened](https://github.com/graysky2/profile-sync-daemon/pull/445) | [graysky2/profile-sync-daemon](https://github.com/graysky2/profile-sync-daemon) |
 | 2026-12-15 21:26 | [Commit 7d0cd03](https://github.com/osirisnasbre/profile-sync-daemon/commit/7d0cd0311c55db9e16cf840cc7bb50f07b3685b8) | [osirisnasbre/profile-sync-daemon](https://github.com/osirisnasbre/profile-sync-daemon) |
-| 2026-12-15 21:25 | [PR #29 opened](https://github.com/umlx5h/gtrash/pull/29) | [umlx5h/gtrash](https://github.com/umlx5h/gtrash) |
 | 2026-12-15 21:25 | [Commit 787de2e](https://github.com/osirisnasbre/gtrash/commit/787de2e1de2b173866df40a91c84fddda0c08daa) | [osirisnasbre/gtrash](https://github.com/osirisnasbre/gtrash) |
-| 2026-12-15 21:25 | 1 fork | [umlx5h/gtrash](https://github.com/umlx5h/gtrash) |
-| 2026-12-15 21:25 | [PR #444 opened](https://github.com/graysky2/profile-sync-daemon/pull/444) | [graysky2/profile-sync-daemon](https://github.com/graysky2/profile-sync-daemon) |
-| 2026-12-15 21:25 | 1 fork | [graysky2/profile-sync-daemon](https://github.com/graysky2/profile-sync-daemon) |
 | 2026-12-15 21:25 | [Commit 03731f8](https://github.com/osirisnasbre/profile-sync-daemon/commit/03731f891cb29c3612aa35e57e3d8d7dbcd379d9) | [osirisnasbre/profile-sync-daemon](https://github.com/osirisnasbre/profile-sync-daemon) |
-| 2026-12-15 21:25 | [PR #38 opened](https://github.com/moritz-h/urls-list/pull/38) | [moritz-h/urls-list](https://github.com/moritz-h/urls-list) |
-| 2026-12-15 21:24 | 1 fork | [moritz-h/urls-list](https://github.com/moritz-h/urls-list) |
 | 2026-12-15 21:24 | [Commit 42f288e](https://github.com/osirisnasbre/urls-list/commit/42f288e44e5da8f980ede1524759e83e140fae68) | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
-| 2026-12-15 21:20 | 1 star | [osirisnasbre/FIMS](https://github.com/osirisnasbre/FIMS) |
-| 2026-12-15 20:43 | [Issue #1 opened](https://github.com/X-XENDROME-X/Velarith/issues/1) | [X-XENDROME-X/Velarith](https://github.com/X-XENDROME-X/Velarith) |
-| 2026-12-15 19:53 | [PR #2059 opened](https://github.com/NOAA-FIMS/FIMS/pull/2059) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-15 19:53 | 1 branch created | [osirisnasbre/FIMS](https://github.com/osirisnasbre/FIMS) |
 | 2026-12-15 19:53 | [Commit 6df8116](https://github.com/osirisnasbre/FIMS/commit/6df81167893116306e421144efab9e19ec25b893) | [osirisnasbre/FIMS](https://github.com/osirisnasbre/FIMS) |
-| 2026-12-15 19:53 | 1 fork | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-15 18:33 | [Commit 0c14ee2](https://github.com/osirisnasbre/osirisnasbre/commit/0c14ee2873f9deb8d903ee88a4f36366b86fe188) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 18:31 | [Commit a274208](https://github.com/osirisnasbre/osirisnasbre/commit/a274208785dfdfd66576ad21410e49ff8ef9a3c9) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 18:27 | [Comment on issue #1550](https://github.com/NOAA-FIMS/FIMS/issues/1550) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-15 17:27 | [Comment on issue #32](https://github.com/jxq0/org-tidy/issues/32) | [jxq0/org-tidy](https://github.com/jxq0/org-tidy) |
-| 2026-12-15 17:26 | [Comment on issue #2](https://github.com/alexhopeoconnor/bom-local-card/issues/2) | [alexhopeoconnor/bom-local-card](https://github.com/alexhopeoconnor/bom-local-card) |
-| 2026-12-15 17:26 | [Comment on issue #102](https://github.com/hlissner/evil-snipe/issues/102) | [hlissner/evil-snipe](https://github.com/hlissner/evil-snipe) |
-| 2026-12-15 17:25 | [Comment on issue #2042](https://github.com/emacs-evil/evil/issues/2042) | [emacs-evil/evil](https://github.com/emacs-evil/evil) |
-| 2026-12-15 16:16 | [Comment on issue #416](https://github.com/Cloudef/bemenu/issues/416) | [Cloudef/bemenu](https://github.com/Cloudef/bemenu) |
-| 2026-12-15 16:11 | [Comment on issue #3755](https://github.com/bmewburn/vscode-intelephense/issues/3755) | [bmewburn/vscode-intelephense](https://github.com/bmewburn/vscode-intelephense) |
-| 2026-12-15 16:11 | 1 star | [osirisnasbre/framework](https://github.com/osirisnasbre/framework) |
-| 2026-12-15 15:26 | [Comment on issue #1550](https://github.com/NOAA-FIMS/FIMS/issues/1550) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-15 14:42 | [PR #215 merged](https://github.com/osirisnasbre/osirisnasbre/pull/215) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:42 | [Commit 29f4e14](https://github.com/osirisnasbre/osirisnasbre/commit/29f4e140a651fafd2a7bf65bd45de5210b5ddf21) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:42 | [PR #215 opened](https://github.com/osirisnasbre/osirisnasbre/pull/215) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:42 | [Commit 5f2164b](https://github.com/osirisnasbre/osirisnasbre/commit/5f2164b22611aca6eeb090882b77877fd31e5b64) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:42 | [Commit e9c5fce](https://github.com/osirisnasbre/osirisnasbre/commit/e9c5fcea3b6e168a1a2d867385a50f1ee8eb4e50) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:37 | [PR #214 merged](https://github.com/osirisnasbre/osirisnasbre/pull/214) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:37 | [Commit 1888dd6](https://github.com/osirisnasbre/osirisnasbre/commit/1888dd60e085a38645f0f9436e4569e7633ece6c) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:37 | [PR #214 opened](https://github.com/osirisnasbre/osirisnasbre/pull/214) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:37 | [Commit 687c556](https://github.com/osirisnasbre/osirisnasbre/commit/687c556e6616a8db9d1acb2f08c6092605bd646e) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:37 | [Commit fc5e165](https://github.com/osirisnasbre/osirisnasbre/commit/fc5e165c33c0d9bc80368bec2b06c0c0ec8583b9) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:25 | [PR #213 merged](https://github.com/osirisnasbre/osirisnasbre/pull/213) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:25 | [Commit 436b669](https://github.com/osirisnasbre/osirisnasbre/commit/436b6696a9ceb372180e3852d919a8eabbc77d37) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:24 | [PR #213 opened](https://github.com/osirisnasbre/osirisnasbre/pull/213) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:24 | [Commit 8edb980](https://github.com/osirisnasbre/osirisnasbre/commit/8edb980f51017f9f7340d7ce2a77b58e9b9ab32f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:18 | [PR #212 merged](https://github.com/osirisnasbre/osirisnasbre/pull/212) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:18 | [Commit 7f467e7](https://github.com/osirisnasbre/osirisnasbre/commit/7f467e7def6780b25a428516552d40da4fa7d69c) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:17 | [PR #212 opened](https://github.com/osirisnasbre/osirisnasbre/pull/212) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:17 | [Commit 8954f99](https://github.com/osirisnasbre/osirisnasbre/commit/8954f99880eb7b5e41f9bdce067ad44d6eb5784c) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:17 | [Commit 7534823](https://github.com/osirisnasbre/osirisnasbre/commit/75348239b872a0c9d7611c48238c6561b70a7548) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:15 | [PR #211 merged](https://github.com/osirisnasbre/osirisnasbre/pull/211) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:15 | [Commit a01f19a](https://github.com/osirisnasbre/osirisnasbre/commit/a01f19af2e5a0e43eafa9df2dea38d269dfbf520) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:14 | [Commit fd5e2a3](https://github.com/osirisnasbre/osirisnasbre/commit/fd5e2a3bde0e1f01a4171415db20e7b8c0bf6358) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:14 | [Commit 684911a](https://github.com/osirisnasbre/osirisnasbre/commit/684911abff4f249c962175434c9a4bd4e275c176) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:14 | [PR #211 opened](https://github.com/osirisnasbre/osirisnasbre/pull/211) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:14 | [Commit 2fee9cb](https://github.com/osirisnasbre/osirisnasbre/commit/2fee9cb5c322bfc15b08a51d3993a49fbff2358b) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:11 | [PR #210 merged](https://github.com/osirisnasbre/osirisnasbre/pull/210) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:11 | [Commit 86e4b75](https://github.com/osirisnasbre/osirisnasbre/commit/86e4b75e8edf7ae1d20958193a3ab36595583091) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 14:10 | [PR #210 opened](https://github.com/osirisnasbre/osirisnasbre/pull/210) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 14:10 | [Commit 00549bd](https://github.com/osirisnasbre/osirisnasbre/commit/00549bdc87a8a0651cdec258ad6c4e1bdb061c26) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 13:36 | [Comment on PR #62964](https://github.com/laravel/framework/pull/62964) | [laravel/framework](https://github.com/laravel/framework) |
-| 2026-12-15 13:36 | [Comment on PR #62964](https://github.com/laravel/framework/pull/62964) | [laravel/framework](https://github.com/laravel/framework) |
-| 2026-12-15 13:27 | [PR #2 merged](https://github.com/rainyyyz/rpg-dice/pull/2) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
 | 2026-12-15 13:27 | [Commit 59bed1f](https://github.com/rainyyyz/rpg-dice/commit/59bed1fd9b283d401d6a34e14337c2aeea0f72b2) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
-| 2026-12-15 12:44 | [PR #209 merged](https://github.com/osirisnasbre/osirisnasbre/pull/209) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:44 | [Commit 6534a33](https://github.com/osirisnasbre/osirisnasbre/commit/6534a331b24288d2b853690e74e7f8fabd7cb8c9) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 12:44 | [PR #209 opened](https://github.com/osirisnasbre/osirisnasbre/pull/209) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:44 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:44 | [Commit ef43b15](https://github.com/osirisnasbre/osirisnasbre/commit/ef43b15de33b970b3e97b5d2b2d0c94093a77506) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:43 | [Commit 91be1ea](https://github.com/rainyyyz/rpg-dice/commit/91be1ea383872297432c4441d684b38d65dd6190) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
-| 2026-12-15 12:30 | [PR #2 opened](https://github.com/rainyyyz/rpg-dice/pull/2) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
 | 2026-12-15 12:30 | [Commit a6d8e1d](https://github.com/rainyyyz/rpg-dice/commit/a6d8e1d69ed8ec112b25b824a68850272ef9978a) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
-| 2026-12-15 12:22 | [PR #208 merged](https://github.com/osirisnasbre/osirisnasbre/pull/208) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:22 | [Commit add039c](https://github.com/osirisnasbre/osirisnasbre/commit/add039c143447ebb137785ad63c03c7a73552504) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 12:21 | [PR #208 opened](https://github.com/osirisnasbre/osirisnasbre/pull/208) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:21 | [Commit a71e0dd](https://github.com/osirisnasbre/osirisnasbre/commit/a71e0dd5e5230c46579e955711e19c741cc3879e) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 12:11 | [Commit 6f26f47](https://github.com/rainyyyz/rpg-dice/commit/6f26f47c4c6a4deaa8c61176845a18e5f4672189) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
 | 2026-12-15 11:46 | [Commit 213bf4d](https://github.com/rainyyyz/rpg-dice/commit/213bf4d4bf17d16b9859629092b1bbbf873cd05d) | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
-| 2026-12-15 11:45 | 1 member update | [rainyyyz/rpg-dice](https://github.com/rainyyyz/rpg-dice) |
-| 2026-12-15 08:47 | [PR #62964 opened](https://github.com/laravel/framework/pull/62964) | [laravel/framework](https://github.com/laravel/framework) |
 | 2026-12-15 08:47 | [Commit 0a6a872](https://github.com/osirisnasbre/framework/commit/0a6a87263306a30e705870f91e8a6c332ed514c9) | [osirisnasbre/framework](https://github.com/osirisnasbre/framework) |
-| 2026-12-15 08:46 | 1 fork | [laravel/framework](https://github.com/laravel/framework) |
-| 2026-12-15 07:53 | [PR #207 merged](https://github.com/osirisnasbre/osirisnasbre/pull/207) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 07:53 | [Commit 11be90a](https://github.com/osirisnasbre/osirisnasbre/commit/11be90a8c7e8f4c63f2671b5fc85ee4c8a039a3d) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-15 07:53 | [PR #207 opened](https://github.com/osirisnasbre/osirisnasbre/pull/207) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 07:53 | [Commit fcfe744](https://github.com/osirisnasbre/osirisnasbre/commit/fcfe744d6c34c7824d277e9226c88d7fc4cadc80) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 07:26 | [Commit 197c4f3](https://github.com/osirisnasbre/osirisnasbre/commit/197c4f35a7f2e60e83a1cff785c0c20c497aa828) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:34 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:34 | [Commit c00db77](https://github.com/osirisnasbre/osirisnasbre/commit/c00db7711a1678179dfaed875e5a8573b24b0ae6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 14:34 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:33 | [Commit 388d8b0](https://github.com/osirisnasbre/osirisnasbre/commit/388d8b0052ce457fab87f636c5d1c16d7948d920) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:04 | [Commit ed3dc18](https://github.com/osirisnasbre/osirisnasbre/commit/ed3dc18e6566841cf5a704b5f713921fdde72a6d) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 13:22 | [Commit 851882b](https://github.com/osirisnasbre/osirisnasbre/commit/851882b71e25f5a4b157612d7835cda10d00bc7f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
@@ -315,75 +257,42 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-14 05:26 | [Commit 046f3de](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase/commit/046f3de8d4e3aba290a08006e9c015a725324413) | [osirisnasbre/android-galaxy-a11-custom-rom-showcase](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase) |
 | 2026-12-14 05:26 | [Commit a5472e2](https://github.com/osirisnasbre/ipad-mini-1-jailbreak-showcase/commit/a5472e25db9893c3e0a6794cd9f2a636b1692380) | [osirisnasbre/ipad-mini-1-jailbreak-showcase](https://github.com/osirisnasbre/ipad-mini-1-jailbreak-showcase) |
 | 2026-12-14 05:26 | [Commit 47e8c1a](https://github.com/osirisnasbre/github-readme-automations-showcase/commit/47e8c1a55913de93ae85a78f46df8d267796f77a) | [osirisnasbre/github-readme-automations-showcase](https://github.com/osirisnasbre/github-readme-automations-showcase) |
-| 2026-12-14 05:04 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 05:04 | [Commit ba3d144](https://github.com/osirisnasbre/osirisnasbre/commit/ba3d144975a4a70e90949b568872df5bb2756f76) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 05:04 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 05:00 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 05:00 | [Commit a93ede3](https://github.com/osirisnasbre/osirisnasbre/commit/a93ede39b74f156e9f9b4f6c5d9f980605172d58) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:59 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:49 | [Commit feac8c3](https://github.com/osirisnasbre/osirisnasbre/commit/feac8c37fe077eb5b9b948bb8882370cc628ffb0) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:48 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:47 | [Commit 2100977](https://github.com/osirisnasbre/osirisnasbre/commit/210097719cbeccb4a8ad741615e576ae3af1545a) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:45 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:45 | [Commit da25492](https://github.com/osirisnasbre/osirisnasbre/commit/da254921e8f7a8476697c3036105e5da576a2ecb) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:45 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:44 | [Commit bfcbe26](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase/commit/bfcbe266dec3a91b261a92e2b434ba3309294a3a) | [osirisnasbre/android-galaxy-a11-custom-rom-showcase](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase) |
 | 2026-12-14 04:31 | [Commit b7463c9](https://github.com/osirisnasbre/osirisnasbre/commit/b7463c93e327e75ff51d88294ad561c2ad25460a) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:30 | [Commit e56f172](https://github.com/osirisnasbre/ipad-mini-1-jailbreak-showcase/commit/e56f17215bc886f57c210e350a73b8c6d0f4dd2e) | [osirisnasbre/ipad-mini-1-jailbreak-showcase](https://github.com/osirisnasbre/ipad-mini-1-jailbreak-showcase) |
 | 2026-12-14 04:30 | [Commit 7685a0f](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase/commit/7685a0f1282524cae7eaec026e1e946b0d44ea48) | [osirisnasbre/android-galaxy-a11-custom-rom-showcase](https://github.com/osirisnasbre/android-galaxy-a11-custom-rom-showcase) |
 | 2026-12-14 04:26 | [Commit 9c95c3d](https://github.com/osirisnasbre/osirisnasbre/commit/9c95c3daddd4a08546f7a30f00e98b25af834761) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:26 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:25 | [Commit 41e8686](https://github.com/osirisnasbre/osirisnasbre/commit/41e86868249bdbf92601633697c002e1eaad5974) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:23 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:23 | [Commit f65f8d9](https://github.com/osirisnasbre/osirisnasbre/commit/f65f8d994464f1d2d11b31ee031b82b4aec1298e) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:23 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:22 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:22 | [Commit 5db443c](https://github.com/osirisnasbre/osirisnasbre/commit/5db443c39a1667df33cfb782a839a6e5ddff6caa) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:22 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:21 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:21 | [Commit 1bef2e8](https://github.com/osirisnasbre/osirisnasbre/commit/1bef2e899d1f31374e84e5b384975fa461c1f02e) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:21 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:20 | [Commit 3401204](https://github.com/osirisnasbre/osirisnasbre/commit/3401204549b9fb874276c52cbe5c70cc9f9fd0b1) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:19 | [Commit c877673](https://github.com/osirisnasbre/osirisnasbre/commit/c87767399969eafe86173e38c89245a6d60ad42d) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:17 | [Commit abddb28](https://github.com/osirisnasbre/osirisnasbre/commit/abddb28b1abee9bc9fad4adb026ffb6494129edc) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:16 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:14 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:14 | [Commit 6eecf1f](https://github.com/osirisnasbre/osirisnasbre/commit/6eecf1f2182336f8c99352867b4f427c4af90790) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:12 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 04:12 | [Commit e4b9483](https://github.com/osirisnasbre/osirisnasbre/commit/e4b9483c4cc749696c5b85b238ca0b5d4c0b4a62) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 04:12 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 02:07 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 02:07 | [Commit 6fb3fce](https://github.com/osirisnasbre/osirisnasbre/commit/6fb3fce57a67e11b1dea5668fe538265ce752b70) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 02:03 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 02:03 | [Commit cc610e9](https://github.com/osirisnasbre/osirisnasbre/commit/cc610e901b5a71fce4f0ad450637a6ad248ceb12) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 02:02 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 02:00 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 02:00 | [Commit 74b0c9e](https://github.com/osirisnasbre/osirisnasbre/commit/74b0c9e687ce5736a66e115a0e3084474a0ad818) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:58 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:58 | [Commit c908d5b](https://github.com/osirisnasbre/osirisnasbre/commit/c908d5bfb8cde1fb5946e3b26c87ef4c097645cc) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:55 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:55 | [Commit 7e9b484](https://github.com/osirisnasbre/osirisnasbre/commit/7e9b484eb217d2c480a19f15d10a6ced1b3af8e8) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:55 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:51 | [Commit b2fac0c](https://github.com/osirisnasbre/osirisnasbre/commit/b2fac0c5cf4c0d02fbabf5349318d082b7a52180) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:50 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:50 | [Commit 693054e](https://github.com/osirisnasbre/osirisnasbre/commit/693054e136136f309090c8665d9b4c26033e8cf6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:50 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:48 | [Commit 033a0f9](https://github.com/osirisnasbre/osirisnasbre/commit/033a0f9d07d3546683c10d202cce6db78b76fbcf) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:41 | [Commit 8ea8cb6](https://github.com/osirisnasbre/osirisnasbre/commit/8ea8cb62010a3ee3676b9dd151e06123c1c891f0) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:41 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:39 | [Commit 38e6381](https://github.com/osirisnasbre/osirisnasbre/commit/38e6381a2b78c4fdc6b89b8f370a3ca585b661a0) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:37 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:37 | [Commit 941fcff](https://github.com/osirisnasbre/osirisnasbre/commit/941fcff9c06ac9fe166adffc99220543e07af151) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:31 | [Commit 8873d86](https://github.com/osirisnasbre/osirisnasbre/commit/8873d86e74072d9b0350e27a3541d5139ba3f9f4) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:28 | [Commit 38b3d35](https://github.com/osirisnasbre/osirisnasbre/commit/38b3d3532d7967dd82aebd3ce514a26bba49bf57) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:26 | [Commit ba0dbac](https://github.com/osirisnasbre/osirisnasbre/commit/ba0dbac197c4103b0d1dbfdce1f53c4bb4b216bf) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:17 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:17 | [Commit 3916d90](https://github.com/osirisnasbre/osirisnasbre/commit/3916d90eab4fd62d0b51dd0b143cc818c99f312f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:16 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 01:14 | [Commit 29cca6b](https://github.com/osirisnasbre/osirisnasbre/commit/29cca6b6f0bbffca77122598d1a184903f12b4e2) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 01:14 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 00:19 | [Commit 1153f8e](https://github.com/osirisnasbre/osirisnasbre/commit/1153f8e17def5ae8f8a94cc5a437e39f27c9ac72) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 00:16 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 00:16 | [Commit 4b751ce](https://github.com/osirisnasbre/osirisnasbre/commit/4b751cec70ed864d4fffc49463693cbeff1fe322) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 00:07 | [Commit 4ca585e](https://github.com/osirisnasbre/github-readme-automations-showcase/commit/4ca585e8c44cd7f91a5e8b8777c93e2c3538cb1e) | [osirisnasbre/github-readme-automations-showcase](https://github.com/osirisnasbre/github-readme-automations-showcase) |
 | 2026-12-14 00:06 | [Commit 434bf5d](https://github.com/osirisnasbre/nasbre-website-showcase/commit/434bf5d4e50ded2e334243ed645102408941c396) | [osirisnasbre/nasbre-website-showcase](https://github.com/osirisnasbre/nasbre-website-showcase) |
