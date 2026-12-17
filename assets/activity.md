@@ -114,11 +114,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-15 22:07 | [PR #225 opened](https://github.com/Lethonium/OpenRadlr/pull/225) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-15 22:06 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-15 22:05 | 1 fork | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-15 22:04 | [PR #34 merged](https://github.com/Foxy9795/packready/pull/34) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
-| 2026-12-15 22:01 | [PR #34 opened](https://github.com/Foxy9795/packready/pull/34) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 22:01 | [Commit 1f01cb7](https://github.com/osirisnasbre/packready/commit/1f01cb70971fbfe3bbdaf1b2c1d7c459d73cd747) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
-| 2026-12-15 22:00 | [PR #31 merged](https://github.com/Foxy9795/packready/pull/31) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
-| 2026-12-15 21:58 | [PR #30 merged](https://github.com/Foxy9795/packready/pull/30) | [Foxy9795/packready](https://github.com/Foxy9795/packready) |
 | 2026-12-15 21:58 | [PR #547 closed](https://github.com/Tallybook-Org/tallybook/pull/547) | [Tallybook-Org/tallybook](https://github.com/Tallybook-Org/tallybook) |
 | 2026-12-15 21:58 | [Commit 730ded9](https://github.com/osirisnasbre/OpenRadlr/commit/730ded98f16eec6624594e443446326589c7ff7d) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-15 21:58 | 1 branch created | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
