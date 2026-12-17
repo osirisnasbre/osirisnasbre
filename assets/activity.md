@@ -100,7 +100,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-15 23:48 | [PR #870 opened](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-15 23:43 | [Commit c7ed34f](https://github.com/osirisnasbre/nauro/commit/c7ed34f5428503be988c6bd27023672bf58879bb) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-15 23:42 | 1 fork | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
-| 2026-12-15 23:39 | [Comment on issue #868](https://github.com/Nauro-AI/nauro/issues/868) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-15 22:06 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-15 22:01 | [Commit 1f01cb7](https://github.com/osirisnasbre/packready/commit/1f01cb70971fbfe3bbdaf1b2c1d7c459d73cd747) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
 | 2026-12-15 21:58 | [Commit 730ded9](https://github.com/osirisnasbre/OpenRadlr/commit/730ded98f16eec6624594e443446326589c7ff7d) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
