@@ -108,13 +108,10 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 00:36 | [Commit 2f79a65](https://github.com/osirisnasbre/OpenRadlr/commit/2f79a651ff77439020d9343e64efc672c58a5c62) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:30 | [Commit b312501](https://github.com/osirisnasbre/OpenRadlr/commit/b312501d70ef566752bbdb7a26b2ea1129fdca1b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:22 | [Commit 43992a0](https://github.com/osirisnasbre/OpenRadlr/commit/43992a025d3395100aa5b033d16119a3436873d4) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-15 23:48 | [PR #870 opened](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-15 23:43 | [Commit c7ed34f](https://github.com/osirisnasbre/nauro/commit/c7ed34f5428503be988c6bd27023672bf58879bb) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
-| 2026-12-15 23:42 | 1 fork | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-15 22:06 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-15 22:01 | [Commit 1f01cb7](https://github.com/osirisnasbre/packready/commit/1f01cb70971fbfe3bbdaf1b2c1d7c459d73cd747) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
 | 2026-12-15 21:58 | [Commit 730ded9](https://github.com/osirisnasbre/OpenRadlr/commit/730ded98f16eec6624594e443446326589c7ff7d) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-15 21:58 | 1 branch created | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-15 21:58 | [Commit 24fb38e](https://github.com/osirisnasbre/tallybook/commit/24fb38e2b2cd0b7fe1274d2330d5f224a474d988) | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-15 21:57 | [Commit 17cb8e8](https://github.com/osirisnasbre/packready/commit/17cb8e8c5603d12a81c4cdf7bd58dcd48cad517f) | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
 | 2026-12-15 21:54 | [Commit 50ceb54](https://github.com/osirisnasbre/tallybook/commit/50ceb543fa2a02f65398dcfe8e16be7dd9e91669) | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
