@@ -83,15 +83,10 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 02:26 | [Commit e751a98](https://github.com/osirisnasbre/evalvcr/commit/e751a983dfa5348c2a1d235a7e0b31992ab35545) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 02:26 | [Commit b7faa75](https://github.com/osirisnasbre/evalvcr/commit/b7faa7577cff3a55273781df82664c4984e0f0d2) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 02:22 | [PR #84 opened](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/84) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
-| 2026-12-16 02:21 | [PR #146 opened](https://github.com/evalvcr/evalvcr/pull/146) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
-| 2026-12-16 02:21 | 1 fork | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 02:21 | [Commit 2e5e369](https://github.com/osirisnasbre/NoCodeComments/commit/2e5e3697385e08418063febaecae02db3d17b352) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 02:20 | [Commit 3f47cc5](https://github.com/osirisnasbre/evalvcr/commit/3f47cc564499d8f3ac1bfd2e314b93d56de0637b) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
-| 2026-12-16 02:18 | [PR #229 opened](https://github.com/Lethonium/OpenRadlr/pull/229) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 02:01 | [Commit 824ed98](https://github.com/osirisnasbre/OpenRadlr/commit/824ed9857995587a6292cae5b392a946f4124944) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-16 02:01 | [PR #82 opened](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/82) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 02:00 | [Commit d7179e8](https://github.com/osirisnasbre/NoCodeComments/commit/d7179e830579dc6fd632b7a938c4384a48437b75) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
-| 2026-12-16 02:00 | 1 fork | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 00:49 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:36 | [Commit 2f79a65](https://github.com/osirisnasbre/OpenRadlr/commit/2f79a651ff77439020d9343e64efc672c58a5c62) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:30 | [Commit b312501](https://github.com/osirisnasbre/OpenRadlr/commit/b312501d70ef566752bbdb7a26b2ea1129fdca1b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
