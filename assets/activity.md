@@ -100,9 +100,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 00:50 | [PR #228 opened](https://github.com/Lethonium/OpenRadlr/pull/228) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 00:49 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:45 | 1 star | [RonaldF-Alvarez/P7](https://github.com/RonaldF-Alvarez/P7) |
-| 2026-12-16 00:45 | 1 star | [RonaldF-Alvarez/PS](https://github.com/RonaldF-Alvarez/PS) |
-| 2026-12-16 00:45 | 1 star | [RonaldF-Alvarez/QrCod](https://github.com/RonaldF-Alvarez/QrCod) |
-| 2026-12-16 00:45 | 1 star | [RonaldF-Alvarez/RonaldF-Alvarez](https://github.com/RonaldF-Alvarez/RonaldF-Alvarez) |
 | 2026-12-16 00:36 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:36 | [Commit 2f79a65](https://github.com/osirisnasbre/OpenRadlr/commit/2f79a651ff77439020d9343e64efc672c58a5c62) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:30 | [Commit b312501](https://github.com/osirisnasbre/OpenRadlr/commit/b312501d70ef566752bbdb7a26b2ea1129fdca1b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
