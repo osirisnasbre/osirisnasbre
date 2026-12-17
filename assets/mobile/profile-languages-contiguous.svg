@@ -59,7 +59,7 @@
   <text x="304" y="84" fill="#a9b3be" text-anchor="end" font-size="13">15.45%</text>
   <text x="16" y="106" fill="#c9d1d9" text-anchor="start" font-size="13">Python</text>
   <rect x="112" y="101" width="132" height="1" fill="#30363d" />
-  <rect x="112" y="96" width="59.65" height="11" fill="#3572A5" class="language-3" />
+  <rect x="112" y="96" width="59.68" height="11" fill="#3572A5" class="language-3" />
   <text x="304" y="106" fill="#a9b3be" text-anchor="end" font-size="13">10.20%</text>
   <text x="16" y="128" fill="#c9d1d9" text-anchor="start" font-size="13">Objective-C</text>
   <rect x="112" y="123" width="132" height="1" fill="#30363d" />
