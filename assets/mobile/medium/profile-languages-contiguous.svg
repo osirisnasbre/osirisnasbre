@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">JavaScript 22.21%, CSS 21.36%, TypeScript 16.54%, Python 10.67%, Objective-C 9.17%, HTML 6.37%, QML 5.79%, Java 3.55%, Rust 1.15%, Others 3.19%</desc>
+  <desc id="desc">JavaScript 22.20%, CSS 21.35%, TypeScript 16.54%, Python 10.68%, Objective-C 9.17%, HTML 6.37%, QML 5.79%, Java 3.55%, Rust 1.15%, Others 3.19%</desc>
   <rect x="0.0" y="0" width="540.0" height="273" fill="#0d1117" />
   <rect x="5.91" y="11.5" width="528.19" height="250" fill="none" rx="5" stroke="#30363d" />
   <rect x="22.38" y="3" width="92.86" height="17" fill="#0d1117" />
@@ -48,19 +48,19 @@
   <text x="27.0" y="40" fill="#c9d1d9" text-anchor="start" font-size="13">JavaScript</text>
   <rect x="189.0" y="35" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="30" width="222.75" height="11" fill="#f1e05a" class="language-0" />
-  <text x="513.0" y="40" fill="#a9b3be" text-anchor="end" font-size="13">22.21%</text>
+  <text x="513.0" y="40" fill="#a9b3be" text-anchor="end" font-size="13">22.20%</text>
   <text x="27.0" y="62" fill="#c9d1d9" text-anchor="start" font-size="13">CSS</text>
   <rect x="189.0" y="57" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="52" width="214.23" height="11" fill="#663399" class="language-1" />
-  <text x="513.0" y="62" fill="#a9b3be" text-anchor="end" font-size="13">21.36%</text>
+  <text x="513.0" y="62" fill="#a9b3be" text-anchor="end" font-size="13">21.35%</text>
   <text x="27.0" y="84" fill="#c9d1d9" text-anchor="start" font-size="13">TypeScript</text>
   <rect x="189.0" y="79" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="74" width="165.9" height="11" fill="#3178c6" class="language-2" />
   <text x="513.0" y="84" fill="#a9b3be" text-anchor="end" font-size="13">16.54%</text>
   <text x="27.0" y="106" fill="#c9d1d9" text-anchor="start" font-size="13">Python</text>
   <rect x="189.0" y="101" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="96" width="107.02" height="11" fill="#3572A5" class="language-3" />
-  <text x="513.0" y="106" fill="#a9b3be" text-anchor="end" font-size="13">10.67%</text>
+  <rect x="189.0" y="96" width="107.12" height="11" fill="#3572A5" class="language-3" />
+  <text x="513.0" y="106" fill="#a9b3be" text-anchor="end" font-size="13">10.68%</text>
   <text x="27.0" y="128" fill="#c9d1d9" text-anchor="start" font-size="13">Objective-C</text>
   <rect x="189.0" y="123" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="118" width="91.99" height="11" fill="#438eff" class="language-4" />
