@@ -49,15 +49,15 @@
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
 <text x="197" y="118" text-anchor="middle" >Commits</text>
-<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,014 · 77.3%</text>
+<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,024 · 77.3%</text>
 <text x="300" y="199" text-anchor="middle" >Pull requests</text>
-<text x="300" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">295 · 22.5%</text>
+<text x="300" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">298 · 22.5%</text>
 <text x="403" y="118" text-anchor="middle" >Issues</text>
 <text x="403" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.2%</text>
 <text x="300" y="37" text-anchor="middle" >Code reviews</text>
 <text x="300" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="253.59,120.00 300.00,133.50 300.09,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="253.59" cy="120.00" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="253.60,120.00 300.00,133.50 300.09,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="253.60" cy="120.00" r="3"/>
 <circle cx="300.00" cy="133.50" r="3"/>
 <circle cx="300.09" cy="120.00" r="3"/>
 </g></g></svg>
