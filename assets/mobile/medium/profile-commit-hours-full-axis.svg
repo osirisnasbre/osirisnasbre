@@ -14,7 +14,7 @@
   }
 </style>
   <title id="title">Commits by hour</title>
-  <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. 21, 40, 26, 34, 56, 78, 103, 66, 60, 38, 51, 68, 56, 57, 58, 18, 57, 26, 26, 39, 18, 21, 16, 29.</desc>
+  <desc id="desc">Authored commits by local hour from 00 to 23, America/Sao_Paulo. 21, 40, 26, 34, 56, 78, 103, 66, 60, 38, 51, 68, 56, 57, 58, 18, 57, 26, 26, 39, 20, 21, 16, 29.</desc>
   <rect x="0.0" y="0" width="540.0" height="169" fill="#0d1117" />
   <rect x="5.91" y="11.5" width="528.19" height="146" fill="none" rx="5" stroke="#30363d" />
   <rect x="22.38" y="3" width="144.1" height="17" fill="#0d1117" />
@@ -88,8 +88,8 @@
   <rect x="414.28" y="82.68" width="15.19" height="33.32" fill="#ffba18" opacity="0.826">
     <title>19:00 · 39 commits</title>
   </rect>
-  <rect x="434.53" y="100.62" width="15.19" height="15.38" fill="#ffba18" opacity="0.769">
-    <title>20:00 · 18 commits</title>
+  <rect x="434.53" y="98.92" width="15.19" height="17.08" fill="#ffba18" opacity="0.774">
+    <title>20:00 · 20 commits</title>
   </rect>
   <rect x="454.78" y="98.06" width="15.19" height="17.94" fill="#ffba18" opacity="0.777">
     <title>21:00 · 21 commits</title>
