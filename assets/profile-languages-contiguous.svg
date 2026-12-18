@@ -82,7 +82,7 @@
     <text x="823" y="89" text-anchor="end" fill="#a9b3be">1.19%</text>
     <text x="442" y="105" fill="#c9d1d9">Others</text>
     <rect x="548" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="92.5" width="32.27" height="16" fill="#8b949e" class="language-9"/>
+    <rect x="548" y="92.5" width="32.30" height="16" fill="#8b949e" class="language-9"/>
     <text x="823" y="105" text-anchor="end" fill="#a9b3be">3.29%</text>
     <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used by lines</text>
   </g>

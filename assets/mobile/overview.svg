@@ -23,41 +23,41 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="362" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 18 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">PR #216 merged</text>
-<text x="188" y="299" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="299" text-anchor="start" font-size="12">1 commit</text>
+<text x="188" y="299" text-anchor="start" class="repo" font-size="12">~/gtrash</text>
+<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">08:35</text>
+<text x="28" y="326" text-anchor="start" font-size="12">PR #216 merged</text>
 <text x="188" y="326" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="362" y="326" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="353" text-anchor="start" font-size="12">PR #216 opened</text>
+<text x="28" y="353" text-anchor="start" font-size="12">1 commit</text>
 <text x="188" y="353" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="362" y="353" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="380" text-anchor="start" font-size="12">PR #216 opened</text>
 <text x="188" y="380" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="362" y="380" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="407" text-anchor="start" font-size="12">PR #98 opened</text>
-<text x="188" y="407" text-anchor="start" class="repo" font-size="12">fukubie/Nabeh</text>
-<text x="362" y="407" text-anchor="end" fill="#a9b3be" font-size="12">07:46</text>
-<text x="28" y="434" text-anchor="start" font-size="12">1 fork</text>
+<text x="28" y="407" text-anchor="start" font-size="12">1 commit</text>
+<text x="188" y="407" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
+<text x="362" y="407" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
+<text x="28" y="434" text-anchor="start" font-size="12">PR #98 opened</text>
 <text x="188" y="434" text-anchor="start" class="repo" font-size="12">fukubie/Nabeh</text>
 <text x="362" y="434" text-anchor="end" fill="#a9b3be" font-size="12">07:46</text>
-<text x="28" y="461" text-anchor="start" font-size="12">1 commit</text>
-<text x="188" y="461" text-anchor="start" class="repo" font-size="12">~/Nabeh</text>
+<text x="28" y="461" text-anchor="start" font-size="12">1 fork</text>
+<text x="188" y="461" text-anchor="start" class="repo" font-size="12">fukubie/Nabeh</text>
 <text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">07:46</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 522 more events</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 523 more events</text>
 <text x="362" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M135 120h120M195 60v120" stroke="#818b98"/>
 <text x="92" y="118" text-anchor="middle" >Commits</text>
-<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">977 · 77.4%</text>
+<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">978 · 77.4%</text>
 <text x="195" y="199" text-anchor="middle" >Pull requests</text>
 <text x="195" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">284 · 22.5%</text>
 <text x="298" y="118" text-anchor="middle" >Issues</text>
 <text x="298" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.2%</text>
 <text x="195" y="37" text-anchor="middle" >Code reviews</text>
 <text x="195" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="148.59,120.00 195.00,133.49 195.10,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="148.59" cy="120.00" r="3"/>
-<circle cx="195.00" cy="133.49" r="3"/>
-<circle cx="195.10" cy="120.00" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="148.58,120.00 195.00,133.48 195.09,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="148.58" cy="120.00" r="3"/>
+<circle cx="195.00" cy="133.48" r="3"/>
+<circle cx="195.09" cy="120.00" r="3"/>
 </g></g></svg>

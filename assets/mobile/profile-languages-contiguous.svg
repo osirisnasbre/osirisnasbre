@@ -83,6 +83,6 @@
   <text x="304" y="216" fill="#a9b3be" text-anchor="end" font-size="13">1.19%</text>
   <text x="16" y="238" fill="#c9d1d9" text-anchor="start" font-size="13">Others</text>
   <rect x="112" y="233" width="132" height="1" fill="#30363d" />
-  <rect x="112" y="228" width="19.27" height="11" fill="#8b949e" class="language-9" />
+  <rect x="112" y="228" width="19.29" height="11" fill="#8b949e" class="language-9" />
   <text x="304" y="238" fill="#a9b3be" text-anchor="end" font-size="13">3.29%</text>
 </svg>
