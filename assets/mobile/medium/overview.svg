@@ -23,28 +23,28 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="572" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 18 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">PR #2059 merged</text>
-<text x="192" y="299" text-anchor="start" class="repo" font-size="12">NOAA-FIMS/FIMS</text>
-<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">09:42</text>
-<text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="299" text-anchor="start" font-size="12">1 star</text>
+<text x="192" y="299" text-anchor="start" class="repo" font-size="12">LuanCF4/Horus-Design-Android</text>
+<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">13:46</text>
+<text x="28" y="326" text-anchor="start" font-size="12">PR #2059 merged</text>
 <text x="192" y="326" text-anchor="start" class="repo" font-size="12">NOAA-FIMS/FIMS</text>
 <text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">09:42</text>
 <text x="28" y="353" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="353" text-anchor="start" class="repo" font-size="12">~/gtrash</text>
-<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">08:35</text>
-<text x="28" y="380" text-anchor="start" font-size="12">PR #216 merged</text>
-<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="407" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="353" text-anchor="start" class="repo" font-size="12">NOAA-FIMS/FIMS</text>
+<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">09:42</text>
+<text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/gtrash</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">08:35</text>
+<text x="28" y="407" text-anchor="start" font-size="12">PR #216 merged</text>
 <text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="434" text-anchor="start" font-size="12">PR #216 opened</text>
+<text x="28" y="434" text-anchor="start" font-size="12">1 commit</text>
 <text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="461" text-anchor="start" font-size="12">1 commit</text>
+<text x="28" y="461" text-anchor="start" font-size="12">PR #216 opened</text>
 <text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">08:16</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 523 more events</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 524 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
