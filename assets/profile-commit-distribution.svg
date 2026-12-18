@@ -23,22 +23,22 @@
   <text x="29" y="38.5" fill="#c9d1d9">Morning (06–11)</text>
   <text x="325" y="38.5" text-anchor="end" fill="#c9d1d9">386 commits</text>
   <rect x="353" y="28.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="28.5" width="126.70" height="10" fill="#ffba18"/>
-  <text x="815" y="38.5" text-anchor="end" fill="#8b949e">36.94%</text>
+  <rect x="353" y="28.5" width="126.45" height="10" fill="#ffba18"/>
+  <text x="815" y="38.5" text-anchor="end" fill="#8b949e">36.87%</text>
   <text x="29" y="59.5" fill="#c9d1d9">Daytime (12–17)</text>
-  <text x="325" y="59.5" text-anchor="end" fill="#c9d1d9">265 commits</text>
+  <text x="325" y="59.5" text-anchor="end" fill="#c9d1d9">267 commits</text>
   <rect x="353" y="49.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="49.5" width="86.98" height="10" fill="#ffba18"/>
-  <text x="815" y="59.5" text-anchor="end" fill="#8b949e">25.36%</text>
+  <rect x="353" y="49.5" width="87.47" height="10" fill="#ffba18"/>
+  <text x="815" y="59.5" text-anchor="end" fill="#8b949e">25.50%</text>
   <text x="29" y="80.5" fill="#c9d1d9">Evening (18–23)</text>
   <text x="325" y="80.5" text-anchor="end" fill="#c9d1d9">139 commits</text>
   <rect x="353" y="70.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="70.5" width="45.62" height="10" fill="#ffba18"/>
-  <text x="815" y="80.5" text-anchor="end" fill="#8b949e">13.30%</text>
+  <rect x="353" y="70.5" width="45.54" height="10" fill="#ffba18"/>
+  <text x="815" y="80.5" text-anchor="end" fill="#8b949e">13.28%</text>
   <text x="29" y="101.5" fill="#c9d1d9">Night (00–05)</text>
   <text x="325" y="101.5" text-anchor="end" fill="#c9d1d9">255 commits</text>
   <rect x="353" y="91.5" width="343" height="10" fill="#262e39"/>
-  <rect x="353" y="91.5" width="83.70" height="10" fill="#ffba18"/>
-  <text x="815" y="101.5" text-anchor="end" fill="#8b949e">24.40%</text>
+  <rect x="353" y="91.5" width="83.54" height="10" fill="#ffba18"/>
+  <text x="815" y="101.5" text-anchor="end" fill="#8b949e">24.36%</text>
   </g>
 </svg>
