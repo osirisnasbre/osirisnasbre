@@ -23,28 +23,28 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="572" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 18 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">17 commits</text>
-<text x="192" y="299" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">06:27</text>
-<text x="28" y="326" text-anchor="start" font-size="12">Review of PR #237</text>
-<text x="192" y="326" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">05:03</text>
+<text x="28" y="299" text-anchor="start" font-size="12">Comment on PR #2059</text>
+<text x="192" y="299" text-anchor="start" class="repo" font-size="12">NOAA-FIMS/FIMS</text>
+<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">06:49</text>
+<text x="28" y="326" text-anchor="start" font-size="12">Comment on PR #29</text>
+<text x="192" y="326" text-anchor="start" class="repo" font-size="12">umlx5h/gtrash</text>
+<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">06:41</text>
 <text x="28" y="353" text-anchor="start" font-size="12">Comment on PR #237</text>
 <text x="192" y="353" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">05:03</text>
-<text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
+<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">06:37</text>
+<text x="28" y="380" text-anchor="start" font-size="12">17 commits</text>
 <text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">04:56</text>
-<text x="28" y="407" text-anchor="start" font-size="12">2 commits</text>
-<text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">17/12 16:40</text>
-<text x="28" y="434" text-anchor="start" font-size="12">3 PRs merged</text>
-<text x="192" y="434" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
-<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">16/12 22:11</text>
-<text x="28" y="461" text-anchor="start" font-size="12">3 PR comments</text>
-<text x="192" y="461" text-anchor="start" class="repo" font-size="12">manohosnyy/apimend</text>
-<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">16/12 21:39</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 495 more events</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">06:27</text>
+<text x="28" y="407" text-anchor="start" font-size="12">Review of PR #237</text>
+<text x="192" y="407" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
+<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">05:03</text>
+<text x="28" y="434" text-anchor="start" font-size="12">Comment on PR #237</text>
+<text x="192" y="434" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
+<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">05:03</text>
+<text x="28" y="461" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
+<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">04:56</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 498 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
