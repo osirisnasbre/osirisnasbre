@@ -42,6 +42,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 08:16 | [PR #216 merged](https://github.com/osirisnasbre/osirisnasbre/pull/216) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [Commit 5533c1f](https://github.com/osirisnasbre/osirisnasbre/commit/5533c1f5eaa5ec43126401d10c17cb9eec963f0f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [PR #216 opened](https://github.com/osirisnasbre/osirisnasbre/pull/216) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
+| 2026-12-18 08:16 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [Commit addf443](https://github.com/osirisnasbre/osirisnasbre/commit/addf443ea3156beea677a16eabe0bfa8dc828fce) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 07:46 | [PR #98 opened](https://github.com/fukubie/Nabeh/pull/98) | [fukubie/Nabeh](https://github.com/fukubie/Nabeh) |
 | 2026-12-18 07:46 | 1 branch created | [osirisnasbre/Nabeh](https://github.com/osirisnasbre/Nabeh) |
@@ -106,10 +107,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 19:28 | [Comment on PR #444](https://github.com/graysky2/profile-sync-daemon/pull/444) | [graysky2/profile-sync-daemon](https://github.com/graysky2/profile-sync-daemon) |
 | 2026-12-16 19:19 | [Comment on PR #2059](https://github.com/NOAA-FIMS/FIMS/pull/2059) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-16 15:25 | [PR #870 merged](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
-| 2026-12-16 05:47 | [PR #225 merged](https://github.com/Lethonium/OpenRadlr/pull/225) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 05:47 | [Commit 800850d](https://github.com/osirisnasbre/OpenRadlr/commit/800850d2b0d945f84262ae7e944a81f76b94e378) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-16 05:17 | 1 star | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
-| 2026-12-16 05:17 | 1 star | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-16 05:11 | [Commit 866652f](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/866652ffb6641cb29e005ea98959f02f8942dd42) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:08 | [Commit 87811d6](https://github.com/osirisnasbre/NoCodeComments/commit/87811d637460ae901a36062c561f9b8b22379f66) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 05:01 | [Commit 8065c8a](https://github.com/osirisnasbre/nauro/commit/8065c8ab93c506cccf2a5364680b28141300e258) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
