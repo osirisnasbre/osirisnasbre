@@ -127,7 +127,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 04:38 | [Commit e27e590](https://github.com/osirisnasbre/osirisnasbre/commit/e27e5904438a78cf57da1c609bf15dbf8d9102b6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-16 04:36 | [Commit b452c6b](https://github.com/osirisnasbre/OpenRadlr/commit/b452c6bcc38f855ed0fea711effdb02cf68b0ed1) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 04:34 | [Commit a376802](https://github.com/osirisnasbre/osirisnasbre/commit/a3768025d6dbac7be38dba0b406d44fa7db436c6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-16 04:24 | [PR #237 opened](https://github.com/Lethonium/OpenRadlr/pull/237) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 04:22 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 04:20 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 04:12 | [Commit bf6500b](https://github.com/osirisnasbre/OpenRadlr/commit/bf6500b95474ac74edfc05ccb0ad8510ef056757) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
@@ -198,7 +197,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-15 07:53 | 1 branch created | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 07:53 | [Commit fcfe744](https://github.com/osirisnasbre/osirisnasbre/commit/fcfe744d6c34c7824d277e9226c88d7fc4cadc80) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-15 07:26 | [Commit 197c4f3](https://github.com/osirisnasbre/osirisnasbre/commit/197c4f35a7f2e60e83a1cff785c0c20c497aa828) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-14 14:34 | 1 branch deleted | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:34 | [Commit c00db77](https://github.com/osirisnasbre/osirisnasbre/commit/c00db7711a1678179dfaed875e5a8573b24b0ae6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:33 | [Commit 388d8b0](https://github.com/osirisnasbre/osirisnasbre/commit/388d8b0052ce457fab87f636c5d1c16d7948d920) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-14 14:04 | [Commit ed3dc18](https://github.com/osirisnasbre/osirisnasbre/commit/ed3dc18e6566841cf5a704b5f713921fdde72a6d) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
