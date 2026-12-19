@@ -135,8 +135,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 04:12 | [Commit 3d37e54](https://github.com/osirisnasbre/OpenRadlr/commit/3d37e54d24622722848de73f6bcfcddf4934d610) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 04:11 | [PR #235 opened](https://github.com/Lethonium/OpenRadlr/pull/235) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 04:05 | [Commit bce96cd](https://github.com/osirisnasbre/OpenRadlr/commit/bce96cdf3af926db8022319a42633380f0bf296b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-16 03:48 | [PR #234 opened](https://github.com/Lethonium/OpenRadlr/pull/234) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-16 03:47 | [PR #233 opened](https://github.com/Lethonium/OpenRadlr/pull/233) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 03:47 | [Commit 555aa6d](https://github.com/osirisnasbre/OpenRadlr/commit/555aa6d2b8149d8512d49823ba5d5fa4e662a2a1) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 03:45 | [Commit e59f6e8](https://github.com/osirisnasbre/OpenRadlr/commit/e59f6e8339854ce93f82162bd225de5518f8fed5) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 03:19 | [Commit 23b494f](https://github.com/osirisnasbre/OpenRadlr/commit/23b494f5301ae7041bc662551f9aa7f9374b1569) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
