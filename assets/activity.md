@@ -140,8 +140,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 03:47 | [Commit 555aa6d](https://github.com/osirisnasbre/OpenRadlr/commit/555aa6d2b8149d8512d49823ba5d5fa4e662a2a1) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 03:45 | [Commit e59f6e8](https://github.com/osirisnasbre/OpenRadlr/commit/e59f6e8339854ce93f82162bd225de5518f8fed5) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 03:19 | [Commit 23b494f](https://github.com/osirisnasbre/OpenRadlr/commit/23b494f5301ae7041bc662551f9aa7f9374b1569) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-16 03:07 | [PR #232 opened](https://github.com/Lethonium/OpenRadlr/pull/232) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-16 03:06 | [PR #231 opened](https://github.com/Lethonium/OpenRadlr/pull/231) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-16 03:05 | [Commit fbd209e](https://github.com/osirisnasbre/OpenRadlr/commit/fbd209e7f39dc7975a214e88cf5f50b74acc7678) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 02:48 | [Commit aa8c0ad](https://github.com/osirisnasbre/OpenRadlr/commit/aa8c0ad4f610c322144f13e342e0af93ce2979b0) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 02:45 | [Commit 4015d0f](https://github.com/osirisnasbre/OpenRadlr/commit/4015d0f955039b85317d4df9bd1081d40d2e45d7) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
@@ -153,7 +151,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 02:20 | [Commit 3f47cc5](https://github.com/osirisnasbre/evalvcr/commit/3f47cc564499d8f3ac1bfd2e314b93d56de0637b) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 02:01 | [Commit 824ed98](https://github.com/osirisnasbre/OpenRadlr/commit/824ed9857995587a6292cae5b392a946f4124944) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 02:00 | [Commit d7179e8](https://github.com/osirisnasbre/NoCodeComments/commit/d7179e830579dc6fd632b7a938c4384a48437b75) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
-| 2026-12-16 00:49 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:36 | 1 branch created | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:36 | [Commit 2f79a65](https://github.com/osirisnasbre/OpenRadlr/commit/2f79a651ff77439020d9343e64efc672c58a5c62) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 00:30 | [Commit b312501](https://github.com/osirisnasbre/OpenRadlr/commit/b312501d70ef566752bbdb7a26b2ea1129fdca1b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
