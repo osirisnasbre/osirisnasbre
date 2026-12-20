@@ -5,7 +5,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
 | 2026-12-20 17:52 | [PR #239 merged](https://github.com/Lethonium/OpenRadlr/pull/239) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-20 17:52 | [Commit 7d2db3f](https://github.com/Lethonium/OpenRadlr/commit/7d2db3f2c21d7c2f5dbec3f8c6496136355bab8c) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
+| 2026-12-20 17:52 | [Commit 7d2db3f](https://github.com/osirisnasbre/OpenRadlr/commit/7d2db3f2c21d7c2f5dbec3f8c6496136355bab8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 16:25 | [PR #238 merged](https://github.com/Lethonium/OpenRadlr/pull/238) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 16:25 | [Commit 6430e00](https://github.com/osirisnasbre/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 13:56 | [PR #236 merged](https://github.com/Lethonium/OpenRadlr/pull/236) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
@@ -147,7 +147,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 05:11 | [Commit 866652f](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/866652ffb6641cb29e005ea98959f02f8942dd42) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:09 | [Comment on PR #82](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/82) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:08 | [Commit 87811d6](https://github.com/osirisnasbre/NoCodeComments/commit/87811d637460ae901a36062c561f9b8b22379f66) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
-| 2026-12-16 05:01 | [Comment on PR #870](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-16 05:01 | [Commit 8065c8a](https://github.com/osirisnasbre/nauro/commit/8065c8ab93c506cccf2a5364680b28141300e258) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-16 05:01 | [Commit 1630ab4](https://github.com/osirisnasbre/NoCodeComments/commit/1630ab4529da5170dfebadbd22f83bf77ff5f49f) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 05:01 | [Commit edb7f6d](https://github.com/osirisnasbre/NoCodeComments/commit/edb7f6d1a30f9381ea256bd5124edffdb5654d38) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
