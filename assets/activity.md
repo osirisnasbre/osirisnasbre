@@ -4,6 +4,8 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
+| 2026-12-20 10:50 | [PR #231 merged](https://github.com/Lethonium/OpenRadlr/pull/231) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
+| 2026-12-20 10:50 | [Commit c7219be](https://github.com/osirisnasbre/OpenRadlr/commit/c7219beb2b4d7b5aeda632005870b0048fb00c43) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 10:35 | [PR #230 merged](https://github.com/Lethonium/OpenRadlr/pull/230) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 10:35 | [Commit a4079e8](https://github.com/osirisnasbre/OpenRadlr/commit/a4079e8db1fb9ff8d6de2c1ec084e1c4ccddde70) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 10:22 | [PR #228 merged](https://github.com/Lethonium/OpenRadlr/pull/228) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
@@ -133,7 +135,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 05:11 | [Commit 866652f](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/866652ffb6641cb29e005ea98959f02f8942dd42) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:09 | [Comment on PR #82](https://github.com/Aaqibhafeezkhan/NoCodeComments/pull/82) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:08 | [Commit 87811d6](https://github.com/osirisnasbre/NoCodeComments/commit/87811d637460ae901a36062c561f9b8b22379f66) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
-| 2026-12-16 05:01 | [Comment on PR #870](https://github.com/Nauro-AI/nauro/pull/870) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-16 05:01 | [Commit 8065c8a](https://github.com/osirisnasbre/nauro/commit/8065c8ab93c506cccf2a5364680b28141300e258) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-16 05:01 | [Commit 1630ab4](https://github.com/osirisnasbre/NoCodeComments/commit/1630ab4529da5170dfebadbd22f83bf77ff5f49f) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 05:01 | [Commit edb7f6d](https://github.com/osirisnasbre/NoCodeComments/commit/edb7f6d1a30f9381ea256bd5124edffdb5654d38) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
