@@ -14,7 +14,7 @@
   }
 </style>
   <title id="title">GitHub commit streaks and active days</title>
-  <desc id="desc">streak Current Streak 11 Dec 10 – Dec 20, 2026 Longest Streak 11 Dec 10 – Dec 20, 2026 Average Streak 3.0 days 10 streaks Most Active Day 285 commits Dec 14, 2026 Active Days 30 All time Commits per Active Day 36.1 1,084 commits</desc>
+  <desc id="desc">streak Current Streak 11 Dec 10 – Dec 20, 2026 Longest Streak 11 Dec 10 – Dec 20, 2026 Average Streak 3.0 days 10 streaks Most Active Day 285 commits Dec 14, 2026 Active Days 30 All time Commits per Active Day 36.2 1,085 commits</desc>
   <rect x="0" y="0" width="320" height="300" fill="#0d1117" />
   <rect x="3.5" y="11.5" width="313" height="277" fill="none" rx="5" stroke="#30363d" />
   <rect x="12" y="3" width="63.599999999999994" height="17" fill="#0d1117" />
@@ -38,6 +38,6 @@
   <text x="82" y="246" fill="#ffba18" text-anchor="middle" font-size="21" font-weight="700">30</text>
   <text x="82" y="266" fill="#a9b3be" text-anchor="middle" font-size="11">All time</text>
   <text x="238" y="220" fill="#c9d1d9" text-anchor="middle" font-size="12.88888888888889">Commits/active day</text>
-  <text x="238" y="246" fill="#ffba18" text-anchor="middle" font-size="21" font-weight="700">36.1</text>
-  <text x="238" y="266" fill="#a9b3be" text-anchor="middle" font-size="11">1,084 commits</text>
+  <text x="238" y="246" fill="#ffba18" text-anchor="middle" font-size="21" font-weight="700">36.2</text>
+  <text x="238" y="266" fill="#a9b3be" text-anchor="middle" font-size="11">1,085 commits</text>
 </svg>
