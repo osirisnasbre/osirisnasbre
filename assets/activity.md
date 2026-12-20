@@ -5,7 +5,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
 | 2026-12-20 16:25 | [PR #238 merged](https://github.com/Lethonium/OpenRadlr/pull/238) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-20 16:25 | [Commit 6430e00](https://github.com/Lethonium/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
+| 2026-12-20 16:25 | [Commit 6430e00](https://github.com/osirisnasbre/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 13:56 | [PR #236 merged](https://github.com/Lethonium/OpenRadlr/pull/236) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 13:56 | [Commit 752ef7a](https://github.com/osirisnasbre/OpenRadlr/commit/752ef7ac25fda9493fb105ea12c81bdfc5231599) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 13:46 | [PR #227 merged](https://github.com/Lethonium/OpenRadlr/pull/227) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
