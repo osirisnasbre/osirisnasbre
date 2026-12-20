@@ -23,41 +23,41 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="362" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 20 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">PR #227 merged</text>
+<text x="28" y="299" text-anchor="start" font-size="12">PR #236 merged</text>
 <text x="188" y="299" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">13:46</text>
+<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">13:56</text>
 <text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
 <text x="188" y="326" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="362" y="326" text-anchor="end" fill="#a9b3be" font-size="12">13:46</text>
-<text x="28" y="353" text-anchor="start" font-size="12">PR #234 merged</text>
+<text x="362" y="326" text-anchor="end" fill="#a9b3be" font-size="12">13:56</text>
+<text x="28" y="353" text-anchor="start" font-size="12">PR #227 merged</text>
 <text x="188" y="353" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="353" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
+<text x="362" y="353" text-anchor="end" fill="#a9b3be" font-size="12">13:46</text>
 <text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
 <text x="188" y="380" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="362" y="380" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
-<text x="28" y="407" text-anchor="start" font-size="12">PR #237 merged</text>
+<text x="362" y="380" text-anchor="end" fill="#a9b3be" font-size="12">13:46</text>
+<text x="28" y="407" text-anchor="start" font-size="12">PR #234 merged</text>
 <text x="188" y="407" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="407" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
+<text x="362" y="407" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
 <text x="28" y="434" text-anchor="start" font-size="12">1 commit</text>
 <text x="188" y="434" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="362" y="434" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
-<text x="28" y="461" text-anchor="start" font-size="12">PR #231 merged</text>
+<text x="362" y="434" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
+<text x="28" y="461" text-anchor="start" font-size="12">PR #237 merged</text>
 <text x="188" y="461" text-anchor="start" class="repo" font-size="12">OpenRadlr</text>
-<text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">10:50</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 584 more events</text>
+<text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 585 more events</text>
 <text x="362" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M135 120h120M195 60v120" stroke="#818b98"/>
 <text x="92" y="118" text-anchor="middle" >Commits</text>
-<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,082 · 77.3%</text>
+<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,083 · 77.3%</text>
 <text x="195" y="199" text-anchor="middle" >Pull requests</text>
 <text x="195" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">316 · 22.6%</text>
 <text x="298" y="118" text-anchor="middle" >Issues</text>
 <text x="298" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.1%</text>
 <text x="195" y="37" text-anchor="middle" >Code reviews</text>
 <text x="195" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="148.63,120.00 195.00,133.54 195.09,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="148.63" cy="120.00" r="3"/>
-<circle cx="195.00" cy="133.54" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="148.62,120.00 195.00,133.53 195.09,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="148.62" cy="120.00" r="3"/>
+<circle cx="195.00" cy="133.53" r="3"/>
 <circle cx="195.09" cy="120.00" r="3"/>
 </g></g></svg>
