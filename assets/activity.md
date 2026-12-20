@@ -17,6 +17,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 20:30 | 1 branch created | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:30 | [Commit 4a90153](https://github.com/osirisnasbre/evalvcr/commit/4a90153ed1b460e8b5b2740d4163cb4720422baa) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:30 | [PR #176 opened](https://github.com/evalvcr/evalvcr/pull/176) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
+| 2026-12-18 20:30 | 1 branch created | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:30 | [Commit e8d0569](https://github.com/osirisnasbre/evalvcr/commit/e8d0569faa0e0bc792d82190bbe3c9041b0f7850) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:29 | [PR #175 opened](https://github.com/evalvcr/evalvcr/pull/175) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-18 20:29 | 1 branch created | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
@@ -91,7 +92,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 20:18 | [PR #152 merged](https://github.com/evalvcr/evalvcr/pull/152) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-16 20:18 | [Commit 6e31923](https://github.com/osirisnasbre/evalvcr/commit/6e319230f5de8b96f72a434614f4fd39f9e0e40a) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 20:11 | [PR #52 opened](https://github.com/manohosnyy/apimend/pull/52) | [manohosnyy/apimend](https://github.com/manohosnyy/apimend) |
-| 2026-12-16 20:11 | 1 branch created | [osirisnasbre/apimend](https://github.com/osirisnasbre/apimend) |
 | 2026-12-16 20:11 | [Commit 6d573e0](https://github.com/osirisnasbre/apimend/commit/6d573e071d6fc901975abc91b70fe9e6770d633c) | [osirisnasbre/apimend](https://github.com/osirisnasbre/apimend) |
 | 2026-12-16 20:11 | [PR #51 opened](https://github.com/manohosnyy/apimend/pull/51) | [manohosnyy/apimend](https://github.com/manohosnyy/apimend) |
 | 2026-12-16 20:11 | [Commit fd62801](https://github.com/osirisnasbre/apimend/commit/fd62801bc3a257922900b7f225bcf895c3997b42) | [osirisnasbre/apimend](https://github.com/osirisnasbre/apimend) |
@@ -115,6 +115,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/tallybook](https://github.com/osirisnasbre/tallybook) |
 | 2026-12-16 05:17 | 1 star | [osirisnasbre/packready](https://github.com/osirisnasbre/packready) |
+| 2026-12-16 05:17 | 1 star | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-16 05:11 | [Commit 866652f](https://github.com/Aaqibhafeezkhan/NoCodeComments/commit/866652ffb6641cb29e005ea98959f02f8942dd42) | [Aaqibhafeezkhan/NoCodeComments](https://github.com/Aaqibhafeezkhan/NoCodeComments) |
 | 2026-12-16 05:08 | [Commit 87811d6](https://github.com/osirisnasbre/NoCodeComments/commit/87811d637460ae901a36062c561f9b8b22379f66) | [osirisnasbre/NoCodeComments](https://github.com/osirisnasbre/NoCodeComments) |
 | 2026-12-16 05:01 | [Commit 8065c8a](https://github.com/osirisnasbre/nauro/commit/8065c8ab93c506cccf2a5364680b28141300e258) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
