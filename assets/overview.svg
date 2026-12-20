@@ -23,41 +23,41 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="448" y="43" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="822" y="43" text-anchor="end" fill="#a9b3be" font-size="12">Dec 20 · BRT</text>
-<text x="448" y="71" text-anchor="start" font-size="12">PR #237 merged</text>
+<text x="448" y="71" text-anchor="start" font-size="12">PR #234 merged</text>
 <text x="612" y="71" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
+<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
 <text x="448" y="96" text-anchor="start" font-size="12">1 commit</text>
 <text x="612" y="96" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="822" y="96" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
-<text x="448" y="121" text-anchor="start" font-size="12">PR #231 merged</text>
+<text x="822" y="96" text-anchor="end" fill="#a9b3be" font-size="12">13:02</text>
+<text x="448" y="121" text-anchor="start" font-size="12">PR #237 merged</text>
 <text x="612" y="121" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="822" y="121" text-anchor="end" fill="#a9b3be" font-size="12">10:50</text>
+<text x="822" y="121" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
 <text x="448" y="146" text-anchor="start" font-size="12">1 commit</text>
 <text x="612" y="146" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="822" y="146" text-anchor="end" fill="#a9b3be" font-size="12">10:50</text>
-<text x="448" y="171" text-anchor="start" font-size="12">PR #230 merged</text>
+<text x="822" y="146" text-anchor="end" fill="#a9b3be" font-size="12">12:36</text>
+<text x="448" y="171" text-anchor="start" font-size="12">PR #231 merged</text>
 <text x="612" y="171" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="822" y="171" text-anchor="end" fill="#a9b3be" font-size="12">10:35</text>
+<text x="822" y="171" text-anchor="end" fill="#a9b3be" font-size="12">10:50</text>
 <text x="448" y="196" text-anchor="start" font-size="12">1 commit</text>
 <text x="612" y="196" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="822" y="196" text-anchor="end" fill="#a9b3be" font-size="12">10:35</text>
-<text x="448" y="221" text-anchor="start" font-size="12">PR #228 merged</text>
+<text x="822" y="196" text-anchor="end" fill="#a9b3be" font-size="12">10:50</text>
+<text x="448" y="221" text-anchor="start" font-size="12">PR #230 merged</text>
 <text x="612" y="221" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="822" y="221" text-anchor="end" fill="#a9b3be" font-size="12">10:22</text>
-<text x="448" y="244" text-anchor="start" fill="#a9b3be" font-size="12">and 582 more events</text>
+<text x="822" y="221" text-anchor="end" fill="#a9b3be" font-size="12">10:35</text>
+<text x="448" y="244" text-anchor="start" fill="#a9b3be" font-size="12">and 583 more events</text>
 <text x="822" y="244" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M152 134h120M212 74v120" stroke="#818b98"/>
 <text x="109" y="132" text-anchor="middle" >Commits</text>
-<text x="109" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,080 · 77.3%</text>
+<text x="109" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,081 · 77.3%</text>
 <text x="212" y="213" text-anchor="middle" >Pull requests</text>
 <text x="212" y="230" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">316 · 22.6%</text>
 <text x="315" y="132" text-anchor="middle" >Issues</text>
 <text x="315" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.1%</text>
 <text x="212" y="51" text-anchor="middle" >Code reviews</text>
 <text x="212" y="68" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="165.65,134.00 212.00,147.56 212.09,134.00 212.00,134.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="165.65" cy="134.00" r="3"/>
-<circle cx="212.00" cy="147.56" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="165.64,134.00 212.00,147.55 212.09,134.00 212.00,134.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="165.64" cy="134.00" r="3"/>
+<circle cx="212.00" cy="147.55" r="3"/>
 <circle cx="212.09" cy="134.00" r="3"/>
 </g></g></svg>
