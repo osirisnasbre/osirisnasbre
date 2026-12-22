@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="251" viewBox="0 0 320 251" role="img" font-family="monospace" aria-labelledby="title desc">
   <title id="title">Code evolution</title>
-  <desc id="desc">Lines added and removed. Last 7 Days: Wed 16 Dec +13022 −1714, Thu 17 Dec +13 −13, Fri 18 Dec +10812 −2547, Sat 19 Dec +181 −27, Sun 20 Dec +7559 −513, Mon 21 Dec +0 −0, Tue 22 Dec +2924229 −1350260. Last 6 Months: Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +3137232 −1409322. This Year: Jan +0 −0, Feb +0 −0, Mar +0 −0, Apr +0 −0, May +0 −0, Jun +0 −0, Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +3137232 −1409322</desc>
+  <desc id="desc">Lines added and removed. Last 7 Days: Wed 16 Dec +13022 −1714, Thu 17 Dec +13 −13, Fri 18 Dec +10812 −2547, Sat 19 Dec +181 −27, Sun 20 Dec +7559 −513, Mon 21 Dec +0 −0, Tue 22 Dec +2924247 −1350274. Last 6 Months: Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +3137250 −1409336. This Year: Jan +0 −0, Feb +0 −0, Mar +0 −0, Apr +0 −0, May +0 −0, Jun +0 −0, Jul +0 −0, Aug +14276 −622, Sep +6367 −1852, Oct +0 −0, Nov +20849 −404, Dec +3137250 −1409336</desc>
   <style>
   @media (prefers-color-scheme: light) {
     [fill="#0d1117"] { fill: #ffffff }
@@ -74,9 +74,9 @@
   <g class="period" opacity="1" style="animation-delay:0s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 7 Days</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +2,955,816)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +2,955,834)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,355,074)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,355,088)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
@@ -111,9 +111,9 @@
   <g class="period" opacity="0" style="animation-delay:-20s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 6 Months</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +3,178,724)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +3,178,742)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,412,200)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,412,214)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
@@ -144,9 +144,9 @@
   <g class="period year" opacity="0" style="animation-delay:-10s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +3,178,724)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +3,178,742)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,412,200)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -1,412,214)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
