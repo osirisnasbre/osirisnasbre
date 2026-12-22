@@ -71,7 +71,7 @@
   <text x="304" y="150" fill="#a9b3be" text-anchor="end" font-size="13">0.32%</text>
   <text x="16" y="172" fill="#c9d1d9" text-anchor="start" font-size="13">Objective-C</text>
   <rect x="112" y="167" width="132" height="1" fill="#30363d" />
-  <rect x="112" y="162" width="0.58" height="11" fill="#438eff" class="language-6" />
+  <rect x="112" y="162" width="0.57" height="11" fill="#438eff" class="language-6" />
   <text x="304" y="172" fill="#a9b3be" text-anchor="end" font-size="13">0.29%</text>
   <text x="16" y="194" fill="#c9d1d9" text-anchor="start" font-size="13">PowerShell</text>
   <rect x="112" y="189" width="132" height="1" fill="#30363d" />
