@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="170" height="80" viewBox="0 0 170 80">
+<title>Artificial Intelligence</title>
+<style>
+.band{fill:#161b22}
+text{font-family:Arial,sans-serif;fill:#e6edf3;font-size:14px;font-weight:600}
+.accent{color:#72baff;fill:#72baff}.tile{fill:#161b22;stroke:#30363d}.detail{fill:#a8b3c0;font-size:13px;font-weight:400}
+@media(prefers-color-scheme:light){.band{fill:#f3f5f7}text{fill:#1f2328}.accent{color:#0969da;fill:#0969da}.tile{fill:#f6f8fa;stroke:#d1d9e0}.detail{fill:#57606a}}
+</style>
+<rect class="band" x="0" y="4" width="182" height="72" rx="11"/>
+<g transform="translate(10 17)">
+<rect x="1" y="7" width="32" height="32" rx="8" class="accent" opacity=".14"/>
+<path transform="translate(7 13) scale(.83)" d="M5 5h14v14H5z M9 9h6v6H9z M9 2v3m6-3v3M9 19v3m6-3v3M2 9h3m-3 6h3m14-6h3m-3 6h3" class="accent" stroke="currentColor" style="fill:none" stroke-width="1.9" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="43" y="20">Artificial</text><text x="43" y="37">Intelligence</text>
+</g></svg>
