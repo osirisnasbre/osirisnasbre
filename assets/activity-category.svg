@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="850" height="268" viewBox="0 0 850 268" role="img" font-family="monospace" aria-labelledby="title desc">
   <title id="title">Lines by category</title>
-  <desc id="desc">Added minus removed lines by primary project category. Artificial Intelligence: 74,153, Themes: 57,185, Web: 40,500, Systems: 25,221, iOS Jailbreaking: 21,714, GitHub: 11,574, Mobile Modding: 9,481, Infrastructure: 2,569, Minecraft: 2,287, Other: 698,537</desc>
+  <desc id="desc">Added minus removed lines by primary project category. Artificial Intelligence: 75,552, Themes: 57,185, Web: 40,500, Systems: 25,221, iOS Jailbreaking: 21,714, GitHub: 11,652, Mobile Modding: 9,481, Infrastructure: 2,569, Minecraft: 2,287, Other: 698,697</desc>
   <style>
   @media (prefers-color-scheme: light) {
     [fill="#0d1117"] { fill: #ffffff }
@@ -20,42 +20,42 @@
   <rect x="22" y="3" width="160.2" height="16" fill="#0d1117" />
   <text x="29" y="16" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">lines by category</text>
   <rect x="625.4" y="247" width="204.60000000000002" height="17" fill="#0d1117" />
-  <text x="823" y="259" fill="#a9b3be" text-anchor="end" font-size="13">943,221 lines · all time</text>
+  <text x="823" y="259" fill="#a9b3be" text-anchor="end" font-size="13">944,858 lines · all time</text>
   <text x="29" y="41" fill="#c9d1d9" text-anchor="start" font-size="13">Artificial Intelligence</text>
-  <text x="325" y="41" fill="#a9b3be" text-anchor="end" font-size="13">74,153 lines</text>
-  <text x="821" y="41" fill="#a9b3be" text-anchor="end" font-size="13">7.86%</text>
+  <text x="325" y="41" fill="#a9b3be" text-anchor="end" font-size="13">75,552 lines</text>
+  <text x="821" y="41" fill="#a9b3be" text-anchor="end" font-size="13">8.00%</text>
   <rect x="360" y="32" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="32" width="27.04" height="10" fill="#ffba18" />
+  <rect x="360" y="32" width="27.51" height="10" fill="#ffba18" />
   <text x="29" y="63" fill="#c9d1d9" text-anchor="start" font-size="13">Themes</text>
   <text x="325" y="63" fill="#a9b3be" text-anchor="end" font-size="13">57,185 lines</text>
-  <text x="821" y="63" fill="#a9b3be" text-anchor="end" font-size="13">6.06%</text>
+  <text x="821" y="63" fill="#a9b3be" text-anchor="end" font-size="13">6.05%</text>
   <rect x="360" y="54" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="54" width="20.86" height="10" fill="#ffba18" />
+  <rect x="360" y="54" width="20.82" height="10" fill="#ffba18" />
   <text x="29" y="85" fill="#c9d1d9" text-anchor="start" font-size="13">Web</text>
   <text x="325" y="85" fill="#a9b3be" text-anchor="end" font-size="13">40,500 lines</text>
   <text x="821" y="85" fill="#a9b3be" text-anchor="end" font-size="13">4.29%</text>
   <rect x="360" y="76" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="76" width="14.77" height="10" fill="#ffba18" />
+  <rect x="360" y="76" width="14.75" height="10" fill="#ffba18" />
   <text x="29" y="107" fill="#c9d1d9" text-anchor="start" font-size="13">Systems</text>
   <text x="325" y="107" fill="#a9b3be" text-anchor="end" font-size="13">25,221 lines</text>
   <text x="821" y="107" fill="#a9b3be" text-anchor="end" font-size="13">2.67%</text>
   <rect x="360" y="98" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="98" width="9.2" height="10" fill="#ffba18" />
+  <rect x="360" y="98" width="9.18" height="10" fill="#ffba18" />
   <text x="29" y="129" fill="#c9d1d9" text-anchor="start" font-size="13">iOS Jailbreaking</text>
   <text x="325" y="129" fill="#a9b3be" text-anchor="end" font-size="13">21,714 lines</text>
   <text x="821" y="129" fill="#a9b3be" text-anchor="end" font-size="13">2.30%</text>
   <rect x="360" y="120" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="120" width="7.92" height="10" fill="#ffba18" />
+  <rect x="360" y="120" width="7.91" height="10" fill="#ffba18" />
   <text x="29" y="151" fill="#c9d1d9" text-anchor="start" font-size="13">GitHub</text>
-  <text x="325" y="151" fill="#a9b3be" text-anchor="end" font-size="13">11,574 lines</text>
+  <text x="325" y="151" fill="#a9b3be" text-anchor="end" font-size="13">11,652 lines</text>
   <text x="821" y="151" fill="#a9b3be" text-anchor="end" font-size="13">1.23%</text>
   <rect x="360" y="142" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="142" width="4.22" height="10" fill="#ffba18" />
+  <rect x="360" y="142" width="4.24" height="10" fill="#ffba18" />
   <text x="29" y="173" fill="#c9d1d9" text-anchor="start" font-size="13">Mobile Modding</text>
   <text x="325" y="173" fill="#a9b3be" text-anchor="end" font-size="13">9,481 lines</text>
-  <text x="821" y="173" fill="#a9b3be" text-anchor="end" font-size="13">1.01%</text>
+  <text x="821" y="173" fill="#a9b3be" text-anchor="end" font-size="13">1.00%</text>
   <rect x="360" y="164" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="164" width="3.46" height="10" fill="#ffba18" />
+  <rect x="360" y="164" width="3.45" height="10" fill="#ffba18" />
   <text x="29" y="195" fill="#c9d1d9" text-anchor="start" font-size="13">Infrastructure</text>
   <text x="325" y="195" fill="#a9b3be" text-anchor="end" font-size="13">2,569 lines</text>
   <text x="821" y="195" fill="#a9b3be" text-anchor="end" font-size="13">0.27%</text>
@@ -67,8 +67,8 @@
   <rect x="360" y="208" width="344" height="10" fill="#262e39" />
   <rect x="360" y="208" width="0.83" height="10" fill="#ffba18" />
   <text x="29" y="239" fill="#c9d1d9" text-anchor="start" font-size="13">Other</text>
-  <text x="325" y="239" fill="#a9b3be" text-anchor="end" font-size="13">698,537 lines</text>
-  <text x="821" y="239" fill="#a9b3be" text-anchor="end" font-size="13">74.06%</text>
+  <text x="325" y="239" fill="#a9b3be" text-anchor="end" font-size="13">698,697 lines</text>
+  <text x="821" y="239" fill="#a9b3be" text-anchor="end" font-size="13">73.95%</text>
   <rect x="360" y="230" width="344" height="10" fill="#262e39" />
-  <rect x="360" y="230" width="254.76" height="10" fill="#ffba18" />
+  <rect x="360" y="230" width="254.38" height="10" fill="#ffba18" />
 </svg>
