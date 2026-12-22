@@ -13,8 +13,8 @@
     [fill="#ef5350"] { fill: #cf222e }
   }
   @media (prefers-color-scheme: light) {
-    rect.language-0 { fill: #a2910e }
-    rect.language-1 { fill: #306794 }
+    rect.language-0 { fill: #306794 }
+    rect.language-1 { fill: #a2910e }
     rect.language-2 { fill: #5c2e8a }
     rect.language-3 { fill: #2c6cb2 }
     rect.language-4 { fill: #237bff }
@@ -25,8 +25,8 @@
     rect.language-9 { fill: #7b8590 }
   }
   @media (prefers-color-scheme: dark) {
-    rect.language-0 { fill: #f1e05a }
-    rect.language-1 { fill: #3572a5 }
+    rect.language-0 { fill: #3572a5 }
+    rect.language-1 { fill: #f1e05a }
     rect.language-2 { fill: #874bc3 }
     rect.language-3 { fill: #3178c6 }
     rect.language-4 { fill: #438eff }
@@ -38,52 +38,52 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">JavaScript 24.78%, Python 24.60%, CSS 15.69%, TypeScript 11.92%, Objective-C 6.56%, HTML 5.82%, QML 4.14%, Java 2.55%, Rust 1.50%, Others 2.46%</desc>
+  <desc id="desc">Python 24.89%, JavaScript 24.58%, CSS 15.56%, TypeScript 11.83%, Objective-C 6.50%, HTML 6.08%, QML 4.11%, Java 2.53%, Rust 1.48%, Others 2.44%</desc>
   <rect width="850" height="135" fill="#0d1117"/>
   <rect x="9.5" y="10.5" width="831" height="110" rx="4" fill="none" stroke="#30363d"/>
   <path d="M21 10.5H106 M684 120.5H832" stroke="#0d1117" stroke-width="15"/>
   <g font-family="monospace" font-size="13">
     <text x="29" y="15" fill="#ffba18" font-weight="700">languages</text>
-    <text x="29" y="41" fill="#c9d1d9">JavaScript</text>
+    <text x="29" y="41" fill="#c9d1d9">Python</text>
     <rect x="135" y="36" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="28.5" width="221.00" height="16" fill="#f1e05a" class="language-0"/>
-    <text x="410" y="41" text-anchor="end" fill="#a9b3be">24.78%</text>
-    <text x="29" y="57" fill="#c9d1d9">Python</text>
+    <rect x="135" y="28.5" width="221.00" height="16" fill="#3572A5" class="language-0"/>
+    <text x="410" y="41" text-anchor="end" fill="#a9b3be">24.89%</text>
+    <text x="29" y="57" fill="#c9d1d9">JavaScript</text>
     <rect x="135" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="44.5" width="219.36" height="16" fill="#3572A5" class="language-1"/>
-    <text x="410" y="57" text-anchor="end" fill="#a9b3be">24.60%</text>
+    <rect x="135" y="44.5" width="218.20" height="16" fill="#f1e05a" class="language-1"/>
+    <text x="410" y="57" text-anchor="end" fill="#a9b3be">24.58%</text>
     <text x="29" y="73" fill="#c9d1d9">CSS</text>
     <rect x="135" y="68" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="60.5" width="139.89" height="16" fill="#663399" class="language-2"/>
-    <text x="410" y="73" text-anchor="end" fill="#a9b3be">15.69%</text>
+    <rect x="135" y="60.5" width="138.12" height="16" fill="#663399" class="language-2"/>
+    <text x="410" y="73" text-anchor="end" fill="#a9b3be">15.56%</text>
     <text x="29" y="89" fill="#c9d1d9">TypeScript</text>
     <rect x="135" y="84" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="76.5" width="106.32" height="16" fill="#3178c6" class="language-3"/>
-    <text x="410" y="89" text-anchor="end" fill="#a9b3be">11.92%</text>
+    <rect x="135" y="76.5" width="104.97" height="16" fill="#3178c6" class="language-3"/>
+    <text x="410" y="89" text-anchor="end" fill="#a9b3be">11.83%</text>
     <text x="29" y="105" fill="#c9d1d9">Objective-C</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="92.5" width="58.48" height="16" fill="#438eff" class="language-4"/>
-    <text x="410" y="105" text-anchor="end" fill="#a9b3be">6.56%</text>
+    <rect x="135" y="92.5" width="57.74" height="16" fill="#438eff" class="language-4"/>
+    <text x="410" y="105" text-anchor="end" fill="#a9b3be">6.50%</text>
     <text x="442" y="41" fill="#c9d1d9">HTML</text>
     <rect x="548" y="36" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="28.5" width="51.91" height="16" fill="#e34c26" class="language-5"/>
-    <text x="823" y="41" text-anchor="end" fill="#a9b3be">5.82%</text>
+    <rect x="548" y="28.5" width="53.99" height="16" fill="#e34c26" class="language-5"/>
+    <text x="823" y="41" text-anchor="end" fill="#a9b3be">6.08%</text>
     <text x="442" y="57" fill="#c9d1d9">QML</text>
     <rect x="548" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="44.5" width="36.94" height="16" fill="#44a51c" class="language-6"/>
-    <text x="823" y="57" text-anchor="end" fill="#a9b3be">4.14%</text>
+    <rect x="548" y="44.5" width="36.47" height="16" fill="#44a51c" class="language-6"/>
+    <text x="823" y="57" text-anchor="end" fill="#a9b3be">4.11%</text>
     <text x="442" y="73" fill="#c9d1d9">Java</text>
     <rect x="548" y="68" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="60.5" width="22.71" height="16" fill="#b07219" class="language-7"/>
-    <text x="823" y="73" text-anchor="end" fill="#a9b3be">2.55%</text>
+    <rect x="548" y="60.5" width="22.42" height="16" fill="#b07219" class="language-7"/>
+    <text x="823" y="73" text-anchor="end" fill="#a9b3be">2.53%</text>
     <text x="442" y="89" fill="#c9d1d9">Rust</text>
     <rect x="548" y="84" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="76.5" width="13.34" height="16" fill="#dea584" class="language-8"/>
-    <text x="823" y="89" text-anchor="end" fill="#a9b3be">1.50%</text>
+    <rect x="548" y="76.5" width="13.17" height="16" fill="#dea584" class="language-8"/>
+    <text x="823" y="89" text-anchor="end" fill="#a9b3be">1.48%</text>
     <text x="442" y="105" fill="#c9d1d9">Others</text>
     <rect x="548" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="92.5" width="21.92" height="16" fill="#8b949e" class="language-9"/>
-    <text x="823" y="105" text-anchor="end" fill="#a9b3be">2.46%</text>
+    <rect x="548" y="92.5" width="21.64" height="16" fill="#8b949e" class="language-9"/>
+    <text x="823" y="105" text-anchor="end" fill="#a9b3be">2.44%</text>
     <text x="831" y="125" text-anchor="end" fill="#a9b3be">most used by lines</text>
   </g>
 </svg>
