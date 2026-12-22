@@ -63,8 +63,12 @@ def lines_by_category(counts, width, style):
     for index, (name, count) in enumerate(items):
         y = 41 + index*step
         x, w, h = (16, 288, 7) if small else (360, 344, 10)
-        _label(svg, 16 if small else 29, y, name if len(name) <= 20 else name[:19]+"…",
-               size=12 if small else 13)
+        # Leave space for the line count in the same row, including on phones.
+        label = "AI" if small and name == "Artificial Intelligence" else name
+        limit = (27 if small else 36) - len(f"{count:,} lines")
+        if len(label) > limit:
+            label = label[:limit - 1] + "…"
+        _label(svg, 16 if small else 29, y, label, size=12 if small else 13)
         _label(svg, 235 if small else 325, y, f"{count:,} lines", DIM, "end", 12 if small else 13)
         _label(svg, width-(16 if small else 29), y, f"{count/scale:.2%}", DIM, "end", 12 if small else 13)
         top = y+6 if small else y-9
