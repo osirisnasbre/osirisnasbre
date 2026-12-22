@@ -23,28 +23,28 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="448" y="43" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="822" y="43" text-anchor="end" fill="#a9b3be" font-size="12">Dec 22 · BRT</text>
-<text x="448" y="71" text-anchor="start" font-size="12">1 release</text>
-<text x="612" y="71" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">05:13</text>
-<text x="448" y="96" text-anchor="start" font-size="12">1 commit</text>
-<text x="612" y="96" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="96" text-anchor="end" fill="#a9b3be" font-size="12">05:12</text>
-<text x="448" y="121" text-anchor="start" font-size="12">1 release</text>
-<text x="612" y="121" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="121" text-anchor="end" fill="#a9b3be" font-size="12">04:19</text>
-<text x="448" y="146" text-anchor="start" font-size="12">1 commit</text>
+<text x="448" y="71" text-anchor="start" font-size="12">1 star</text>
+<text x="612" y="71" text-anchor="start" class="repo" font-size="12">~/ultron-showcase</text>
+<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">05:41</text>
+<text x="448" y="96" text-anchor="start" font-size="12">1 star</text>
+<text x="612" y="96" text-anchor="start" class="repo" font-size="12">nasbre-infra-showcase</text>
+<text x="822" y="96" text-anchor="end" fill="#a9b3be" font-size="12">05:41</text>
+<text x="448" y="121" text-anchor="start" font-size="12">1 star</text>
+<text x="612" y="121" text-anchor="start" class="repo" font-size="12">~/git-guard-showcase</text>
+<text x="822" y="121" text-anchor="end" fill="#a9b3be" font-size="12">05:41</text>
+<text x="448" y="146" text-anchor="start" font-size="12">1 star</text>
 <text x="612" y="146" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="146" text-anchor="end" fill="#a9b3be" font-size="12">04:18</text>
+<text x="822" y="146" text-anchor="end" fill="#a9b3be" font-size="12">05:41</text>
 <text x="448" y="171" text-anchor="start" font-size="12">1 release</text>
 <text x="612" y="171" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="171" text-anchor="end" fill="#a9b3be" font-size="12">04:07</text>
-<text x="448" y="196" text-anchor="start" font-size="12">1 branch created</text>
+<text x="822" y="171" text-anchor="end" fill="#a9b3be" font-size="12">05:13</text>
+<text x="448" y="196" text-anchor="start" font-size="12">1 commit</text>
 <text x="612" y="196" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="196" text-anchor="end" fill="#a9b3be" font-size="12">04:07</text>
-<text x="448" y="221" text-anchor="start" font-size="12">1 commit</text>
+<text x="822" y="196" text-anchor="end" fill="#a9b3be" font-size="12">05:12</text>
+<text x="448" y="221" text-anchor="start" font-size="12">1 release</text>
 <text x="612" y="221" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
-<text x="822" y="221" text-anchor="end" fill="#a9b3be" font-size="12">04:04</text>
-<text x="448" y="244" text-anchor="start" fill="#a9b3be" font-size="12">and 562 more events</text>
+<text x="822" y="221" text-anchor="end" fill="#a9b3be" font-size="12">04:19</text>
+<text x="448" y="244" text-anchor="start" fill="#a9b3be" font-size="12">and 566 more events</text>
 <text x="822" y="244" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M152 134h120M212 74v120" stroke="#818b98"/>
