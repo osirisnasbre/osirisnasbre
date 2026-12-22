@@ -79,12 +79,8 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 08:16 | [PR #216 opened](https://github.com/osirisnasbre/osirisnasbre/pull/216) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [Commit addf443](https://github.com/osirisnasbre/osirisnasbre/commit/addf443ea3156beea677a16eabe0bfa8dc828fce) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 07:46 | [PR #98 opened](https://github.com/fukubie/Nabeh/pull/98) | [fukubie/Nabeh](https://github.com/fukubie/Nabeh) |
-| 2026-12-18 07:46 | 1 fork | [fukubie/Nabeh](https://github.com/fukubie/Nabeh) |
 | 2026-12-18 07:46 | [Commit 4929c1a](https://github.com/osirisnasbre/Nabeh/commit/4929c1a13a0a653a69e2065e14ce9c8ea011275c) | [osirisnasbre/Nabeh](https://github.com/osirisnasbre/Nabeh) |
 | 2026-12-18 07:44 | [Commit 6846bac](https://github.com/osirisnasbre/urls-list/commit/6846bac1d27ed32a79b216a601eb39139a4afa38) | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
-| 2026-12-18 06:49 | [Comment on PR #2059](https://github.com/NOAA-FIMS/FIMS/pull/2059) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-18 06:41 | [Comment on PR #29](https://github.com/umlx5h/gtrash/pull/29) | [umlx5h/gtrash](https://github.com/umlx5h/gtrash) |
-| 2026-12-18 06:37 | [Comment on PR #237](https://github.com/Lethonium/OpenRadlr/pull/237) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-18 06:27 | [Commit 00c33b5](https://github.com/osirisnasbre/OpenRadlr/commit/00c33b5ea9a268e5e34c9cf7db938da4ab375536) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-18 06:27 | [Commit 573e149](https://github.com/osirisnasbre/OpenRadlr/commit/573e149645d97a562af27b196414e71cc144049c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-18 06:27 | [Commit d917973](https://github.com/osirisnasbre/OpenRadlr/commit/d917973de167ebd6b0f2b21b921c0a0d4a7adc32) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
