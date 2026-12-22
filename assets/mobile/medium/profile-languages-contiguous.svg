@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">Python 66.79%, TypeScript 27.65%, JavaScript 2.72%, CSS 0.95%, HTML 0.35%, Bash 0.31%, Objective-C 0.30%, PowerShell 0.25%, Rust 0.24%, Others 0.44%</desc>
+  <desc id="desc">Python 66.78%, TypeScript 27.63%, JavaScript 2.73%, CSS 0.95%, HTML 0.37%, Bash 0.31%, Objective-C 0.30%, PowerShell 0.25%, Rust 0.24%, Others 0.44%</desc>
   <rect x="0.0" y="0" width="540.0" height="273" fill="#0d1117" />
   <rect x="5.91" y="11.5" width="528.19" height="250" fill="none" rx="5" stroke="#30363d" />
   <rect x="22.38" y="3" width="92.86" height="17" fill="#0d1117" />
@@ -48,23 +48,23 @@
   <text x="27.0" y="40" fill="#c9d1d9" text-anchor="start" font-size="13">Python</text>
   <rect x="189.0" y="35" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="30" width="222.75" height="11" fill="#3572A5" class="language-0" />
-  <text x="513.0" y="40" fill="#a9b3be" text-anchor="end" font-size="13">66.79%</text>
+  <text x="513.0" y="40" fill="#a9b3be" text-anchor="end" font-size="13">66.78%</text>
   <text x="27.0" y="62" fill="#c9d1d9" text-anchor="start" font-size="13">TypeScript</text>
   <rect x="189.0" y="57" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="52" width="92.22" height="11" fill="#3178c6" class="language-1" />
-  <text x="513.0" y="62" fill="#a9b3be" text-anchor="end" font-size="13">27.65%</text>
+  <rect x="189.0" y="52" width="92.17" height="11" fill="#3178c6" class="language-1" />
+  <text x="513.0" y="62" fill="#a9b3be" text-anchor="end" font-size="13">27.63%</text>
   <text x="27.0" y="84" fill="#c9d1d9" text-anchor="start" font-size="13">JavaScript</text>
   <rect x="189.0" y="79" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="74" width="9.06" height="11" fill="#f1e05a" class="language-2" />
-  <text x="513.0" y="84" fill="#a9b3be" text-anchor="end" font-size="13">2.72%</text>
+  <rect x="189.0" y="74" width="9.11" height="11" fill="#f1e05a" class="language-2" />
+  <text x="513.0" y="84" fill="#a9b3be" text-anchor="end" font-size="13">2.73%</text>
   <text x="27.0" y="106" fill="#c9d1d9" text-anchor="start" font-size="13">CSS</text>
   <rect x="189.0" y="101" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="96" width="3.16" height="11" fill="#663399" class="language-3" />
   <text x="513.0" y="106" fill="#a9b3be" text-anchor="end" font-size="13">0.95%</text>
   <text x="27.0" y="128" fill="#c9d1d9" text-anchor="start" font-size="13">HTML</text>
   <rect x="189.0" y="123" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="118" width="1.16" height="11" fill="#e34c26" class="language-4" />
-  <text x="513.0" y="128" fill="#a9b3be" text-anchor="end" font-size="13">0.35%</text>
+  <rect x="189.0" y="118" width="1.23" height="11" fill="#e34c26" class="language-4" />
+  <text x="513.0" y="128" fill="#a9b3be" text-anchor="end" font-size="13">0.37%</text>
   <text x="27.0" y="150" fill="#c9d1d9" text-anchor="start" font-size="13">Bash</text>
   <rect x="189.0" y="145" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="140" width="1.05" height="11" fill="#89e051" class="language-5" />
