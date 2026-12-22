@@ -20,7 +20,7 @@ def category_counts(rows):
     assignments = {}
     for number, name, members in sorted(boards, key=lambda b: (len(b[2]), b[0])):
         for slug in members:
-            for key in (slug, slug.removesuffix("-showcase")):
+            for key in (slug, catalog.source_slug(slug) if hasattr(catalog, "source_slug") else slug.removesuffix("-showcase")):
                 assignments.setdefault(f"{catalog.OWNER}/{key}", name)
         if name == "GitHub":
             assignments[f"{catalog.OWNER}/{catalog.OWNER}"] = name
