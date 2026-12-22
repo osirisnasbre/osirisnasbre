@@ -23,28 +23,28 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="572" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 22 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="299" text-anchor="start" class="repo" font-size="12">~/ultron-showcase</text>
-<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">02:08</text>
-<text x="28" y="326" text-anchor="start" font-size="12">PR #235 merged</text>
-<text x="192" y="326" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">20/12 18:30</text>
+<text x="28" y="299" text-anchor="start" font-size="12">Comment on issue #91</text>
+<text x="192" y="299" text-anchor="start" class="repo" font-size="12">Rolv-Apneseth/clipvault</text>
+<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">03:33</text>
+<text x="28" y="326" text-anchor="start" font-size="12">Comment on issue #875</text>
+<text x="192" y="326" text-anchor="start" class="repo" font-size="12">Nauro-AI/nauro</text>
+<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">03:33</text>
 <text x="28" y="353" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="353" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">20/12 18:30</text>
-<text x="28" y="380" text-anchor="start" font-size="12">PR #239 merged</text>
+<text x="192" y="353" text-anchor="start" class="repo" font-size="12">~/ultron-showcase</text>
+<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">02:08</text>
+<text x="28" y="380" text-anchor="start" font-size="12">PR #235 merged</text>
 <text x="192" y="380" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">20/12 17:52</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">20/12 18:30</text>
 <text x="28" y="407" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">20/12 17:52</text>
-<text x="28" y="434" text-anchor="start" font-size="12">PR #238 merged</text>
+<text x="192" y="407" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
+<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">20/12 18:30</text>
+<text x="28" y="434" text-anchor="start" font-size="12">PR #239 merged</text>
 <text x="192" y="434" text-anchor="start" class="repo" font-size="12">Lethonium/OpenRadlr</text>
-<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">20/12 16:25</text>
+<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">20/12 17:52</text>
 <text x="28" y="461" text-anchor="start" font-size="12">1 commit</text>
 <text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/OpenRadlr</text>
-<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">20/12 16:25</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 555 more events</text>
+<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">20/12 17:52</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 554 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
