@@ -102,12 +102,9 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 06:09 | [Commit c8d2dd9](https://github.com/osirisnasbre/OpenRadlr/commit/c8d2dd9cfde69a2806e85d11ee5eabbf77a90456) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-18 06:08 | [Commit bc751a4](https://github.com/osirisnasbre/OpenRadlr/commit/bc751a4b94fd4bf097d2bd260c9d0ccd99681ab1) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-18 06:08 | [Commit 323a93c](https://github.com/osirisnasbre/OpenRadlr/commit/323a93c9fe4dbfd3e5e892621f037835ebfb36be) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-18 05:03 | [Review of PR #237](https://github.com/Lethonium/OpenRadlr/pull/237) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-18 05:03 | [Comment on PR #237](https://github.com/Lethonium/OpenRadlr/pull/237) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-18 04:56 | [Commit 342fd27](https://github.com/osirisnasbre/OpenRadlr/commit/342fd27598981c8baf957deccb789a4e08030af1) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-17 16:40 | [Commit 69dabbb](https://github.com/osirisnasbre/osirisnasbre/commit/69dabbbf6fb4767616bf71e0d456c7128b34c730) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-17 01:18 | [Commit b8f90de](https://github.com/osirisnasbre/osirisnasbre/commit/b8f90def8bcba271e996794f945ab0506c5b2171) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-16 22:11 | [PR #50 merged](https://github.com/manohosnyy/apimend/pull/50) | [manohosnyy/apimend](https://github.com/manohosnyy/apimend) |
 | 2026-12-16 20:25 | [Commit 529cd6b](https://github.com/osirisnasbre/OpenRadlr/commit/529cd6b0ce697ab5605d32839e8ef84623f5df8b) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-16 20:18 | [Commit 6e31923](https://github.com/osirisnasbre/evalvcr/commit/6e319230f5de8b96f72a434614f4fd39f9e0e40a) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-16 20:11 | [Commit 6d573e0](https://github.com/osirisnasbre/apimend/commit/6d573e071d6fc901975abc91b70fe9e6770d633c) | [osirisnasbre/apimend](https://github.com/osirisnasbre/apimend) |
