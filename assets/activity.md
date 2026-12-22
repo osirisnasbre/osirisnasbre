@@ -76,7 +76,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 08:35 | [Commit 73d693d](https://github.com/osirisnasbre/gtrash/commit/73d693d98b400f2e1f75015285179a3fa53f8e71) | [osirisnasbre/gtrash](https://github.com/osirisnasbre/gtrash) |
 | 2026-12-18 08:16 | [PR #216 merged](https://github.com/osirisnasbre/osirisnasbre/pull/216) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [Commit 5533c1f](https://github.com/osirisnasbre/osirisnasbre/commit/5533c1f5eaa5ec43126401d10c17cb9eec963f0f) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-18 08:16 | [PR #216 opened](https://github.com/osirisnasbre/osirisnasbre/pull/216) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 08:16 | [Commit addf443](https://github.com/osirisnasbre/osirisnasbre/commit/addf443ea3156beea677a16eabe0bfa8dc828fce) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-18 07:46 | [Commit 4929c1a](https://github.com/osirisnasbre/Nabeh/commit/4929c1a13a0a653a69e2065e14ce9c8ea011275c) | [osirisnasbre/Nabeh](https://github.com/osirisnasbre/Nabeh) |
 | 2026-12-18 07:44 | [Commit 6846bac](https://github.com/osirisnasbre/urls-list/commit/6846bac1d27ed32a79b216a601eb39139a4afa38) | [osirisnasbre/urls-list](https://github.com/osirisnasbre/urls-list) |
