@@ -44,20 +44,20 @@
 <text x="28" y="461" text-anchor="start" font-size="12">1 star</text>
 <text x="188" y="461" text-anchor="start" class="repo" font-size="12">~/ultron-showcase</text>
 <text x="362" y="461" text-anchor="end" fill="#a9b3be" font-size="12">05:41</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 564 more events</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 562 more events</text>
 <text x="362" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M135 120h120M195 60v120" stroke="#818b98"/>
 <text x="92" y="118" text-anchor="middle" >Commits</text>
-<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,118 · 77.6%</text>
+<text x="92" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,120 · 77.6%</text>
 <text x="195" y="199" text-anchor="middle" >Pull requests</text>
-<text x="195" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">321 · 22.3%</text>
+<text x="195" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">322 · 22.3%</text>
 <text x="298" y="118" text-anchor="middle" >Issues</text>
 <text x="298" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">2 · 0.1%</text>
 <text x="195" y="37" text-anchor="middle" >Code reviews</text>
 <text x="195" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="148.45,120.00 195.00,133.37 195.08,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="148.45" cy="120.00" r="3"/>
-<circle cx="195.00" cy="133.37" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="148.46,120.00 195.00,133.38 195.08,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="148.46" cy="120.00" r="3"/>
+<circle cx="195.00" cy="133.38" r="3"/>
 <circle cx="195.08" cy="120.00" r="3"/>
 </g></g></svg>
