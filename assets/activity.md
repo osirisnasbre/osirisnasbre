@@ -75,7 +75,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-18 20:44 | [PR #176 merged](https://github.com/evalvcr/evalvcr/pull/176) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-18 20:44 | [Commit 4e92c59](https://github.com/osirisnasbre/evalvcr/commit/4e92c5971028194ab57da3449dcfaf080a39e2c7) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:42 | [Commit d0cf2ae](https://github.com/osirisnasbre/evalvcr/commit/d0cf2aea04b8b846a777f970935901fdd7e1fb38) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
-| 2026-12-18 20:35 | [PR #175 merged](https://github.com/evalvcr/evalvcr/pull/175) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-18 20:35 | [Commit 7f9931e](https://github.com/osirisnasbre/evalvcr/commit/7f9931ee6b6551f6f4705f641324c3c5bf92533b) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:30 | [Commit 4a90153](https://github.com/osirisnasbre/evalvcr/commit/4a90153ed1b460e8b5b2740d4163cb4720422baa) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-18 20:30 | [Commit e8d0569](https://github.com/osirisnasbre/evalvcr/commit/e8d0569faa0e0bc792d82190bbe3c9041b0f7850) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
