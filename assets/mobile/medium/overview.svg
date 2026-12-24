@@ -29,22 +29,22 @@
 <text x="28" y="326" text-anchor="start" font-size="12">4 commits</text>
 <text x="192" y="326" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
 <text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">05:54</text>
-<text x="28" y="353" text-anchor="start" font-size="12">Issue #217 closed</text>
-<text x="192" y="353" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">05:34</text>
-<text x="28" y="380" text-anchor="start" font-size="12">Comment on issue #217</text>
-<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">05:34</text>
-<text x="28" y="407" text-anchor="start" font-size="12">Comment on PR #885</text>
-<text x="192" y="407" text-anchor="start" class="repo" font-size="12">Nauro-AI/nauro</text>
-<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:57</text>
-<text x="28" y="434" text-anchor="start" font-size="12">1 commit</text>
-<text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/nauro</text>
-<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:53</text>
-<text x="28" y="461" text-anchor="start" font-size="12">Comment on issue #91</text>
-<text x="192" y="461" text-anchor="start" class="repo" font-size="12">Rolv-Apneseth/clipvault</text>
-<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:52</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 565 more events</text>
+<text x="28" y="353" text-anchor="start" font-size="12">Comment on PR #885</text>
+<text x="192" y="353" text-anchor="start" class="repo" font-size="12">Nauro-AI/nauro</text>
+<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:57</text>
+<text x="28" y="380" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/nauro</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:53</text>
+<text x="28" y="407" text-anchor="start" font-size="12">Comment on issue #91</text>
+<text x="192" y="407" text-anchor="start" class="repo" font-size="12">Rolv-Apneseth/clipvault</text>
+<text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">22/12 22:52</text>
+<text x="28" y="434" text-anchor="start" font-size="12">6 commits</text>
+<text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/ps2-slim-90000-case</text>
+<text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">22/12 06:48</text>
+<text x="28" y="461" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/ultron-showcase</text>
+<text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">22/12 03:50</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 528 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>

@@ -11,71 +11,39 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-23 05:53 | [Commit 5577ff7](https://github.com/osirisnasbre/osirisnasbre/commit/5577ff795b67c1bbad78a57deebf36e494723d69) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:51 | [Commit 3e5bff2](https://github.com/osirisnasbre/osirisnasbre/commit/3e5bff203b48695f2a303e9949b2e7bfcdd70ef4) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:49 | [Commit 6535ded](https://github.com/osirisnasbre/osirisnasbre/commit/6535ded7ec2c34ecdac20eb7c4bc991b597fcfe6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-23 05:34 | [Issue #217 closed](https://github.com/osirisnasbre/osirisnasbre/issues/217) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-23 05:34 | [Comment on issue #217](https://github.com/osirisnasbre/osirisnasbre/issues/217) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 22:57 | [Comment on PR #885](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 22:53 | [Commit f2c88fb](https://github.com/osirisnasbre/nauro/commit/f2c88fbbae6056be0de3958a3a9e7840cf6e8ef4) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-22 22:52 | [Comment on issue #91](https://github.com/Rolv-Apneseth/clipvault/issues/91) | [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) |
-| 2026-12-22 06:49 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:48 | [Commit af93702](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/af937027ecdc0481d38324fc935f9b59cd616eba) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 06:18 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:17 | [Commit 3471529](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/347152922a1a51d7285797b37f205fe774542168) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 06:01 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:00 | [Commit ee579aa](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/ee579aacf3d02053f994be6bdea19271da8d784f) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 05:13 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 05:12 | [Commit 6d875f9](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/6d875f993272de50179a645f57ffb6c8031d20f8) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 04:19 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:18 | [Commit 166f930](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/166f930e87a4d933a882f3b9f1161c63d8d6cd63) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 04:07 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 04:07 | 1 branch created | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:04 | [Commit c83d017](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/c83d0171aa83fc11ff7670574ab83351b59de4bf) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 03:50 | [Commit 6760904](https://github.com/osirisnasbre/ultron-showcase/commit/67609041fcab00a23164cef7c2c0ab8a21b4e68c) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 03:50 | [Commit 8730fdf](https://github.com/osirisnasbre/osirisnasbre/commit/8730fdf22d4e3c82ec5a4516cff78970c95ae279) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:50 | [Commit e8cf844](https://github.com/osirisnasbre/nasbre-infra-showcase/commit/e8cf844f7a4eef16022f551dc774aef2c097e650) | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
-| 2026-12-22 03:50 | 1 publication | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
 | 2026-12-22 03:49 | [Commit 728b0cd](https://github.com/osirisnasbre/git-guard-showcase/commit/728b0cda2ffee1540f11d6fd1bf237c71ed62fc7) | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
-| 2026-12-22 03:49 | 1 publication | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
 | 2026-12-22 03:49 | [Commit 6d0b6c0](https://github.com/osirisnasbre/osirisnasbre/commit/6d0b6c06a7faa6d4b67de10d5a610f56d193754b) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:49 | [Commit ca76787](https://github.com/osirisnasbre/reset-notifier-showcase/commit/ca767873936405c6022982336910b0ab731288c5) | [osirisnasbre/reset-notifier-showcase](https://github.com/osirisnasbre/reset-notifier-showcase) |
 | 2026-12-22 03:48 | [Commit 94e5b0e](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase/commit/94e5b0ecf5c6895f089e6740f820b9ac15b57701) | [osirisnasbre/nasbre-limitless-network-sharing-showcase](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase) |
 | 2026-12-22 03:48 | [Commit 656a21a](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase/commit/656a21abe289b38fb1562a5165f4eb1cff19187b) | [osirisnasbre/minecraft-alpha-player-sync-showcase](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase) |
-| 2026-12-22 03:42 | [PR #885 opened](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 03:42 | [Commit 509d1f7](https://github.com/osirisnasbre/nauro/commit/509d1f792a7a307fae724ab782cb88f14fd43ff7) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
-| 2026-12-22 03:33 | [Comment on issue #91](https://github.com/Rolv-Apneseth/clipvault/issues/91) | [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) |
-| 2026-12-22 03:33 | [Comment on issue #875](https://github.com/Nauro-AI/nauro/issues/875) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 02:09 | 1 branch created | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 02:08 | [Commit 08977ab](https://github.com/osirisnasbre/ultron-showcase/commit/08977abb9b8e6b3e72807c3c8b4539b1308494a2) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
-| 2026-12-20 18:30 | [PR #235 merged](https://github.com/Lethonium/OpenRadlr/pull/235) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 18:30 | [Commit 40123e2](https://github.com/Lethonium/OpenRadlr/commit/40123e23b663005d3bb50b6ad5a6bd10500e4c8c) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
-| 2026-12-20 17:52 | [PR #239 merged](https://github.com/Lethonium/OpenRadlr/pull/239) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 17:52 | [Commit 7d2db3f](https://github.com/osirisnasbre/OpenRadlr/commit/7d2db3f2c21d7c2f5dbec3f8c6496136355bab8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 16:25 | [PR #238 merged](https://github.com/Lethonium/OpenRadlr/pull/238) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 16:25 | [Commit 6430e00](https://github.com/osirisnasbre/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 13:56 | [PR #236 merged](https://github.com/Lethonium/OpenRadlr/pull/236) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 13:56 | [Commit 752ef7a](https://github.com/osirisnasbre/OpenRadlr/commit/752ef7ac25fda9493fb105ea12c81bdfc5231599) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 13:46 | [PR #227 merged](https://github.com/Lethonium/OpenRadlr/pull/227) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 13:46 | [Commit 2f7f569](https://github.com/osirisnasbre/OpenRadlr/commit/2f7f569d4f59388f5a20cbcb77ce0107b4f63d0c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 13:02 | [PR #234 merged](https://github.com/Lethonium/OpenRadlr/pull/234) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 13:02 | [Commit ea01301](https://github.com/osirisnasbre/OpenRadlr/commit/ea01301a7b2b886eceb766728a5c3d6ac2c1a774) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 12:36 | [PR #237 merged](https://github.com/Lethonium/OpenRadlr/pull/237) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 12:36 | [Commit 0a8b989](https://github.com/osirisnasbre/OpenRadlr/commit/0a8b989c7ead178ebf8d31668c6a86d49e18c004) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 10:50 | [PR #231 merged](https://github.com/Lethonium/OpenRadlr/pull/231) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 10:50 | [Commit c7219be](https://github.com/osirisnasbre/OpenRadlr/commit/c7219beb2b4d7b5aeda632005870b0048fb00c43) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 10:35 | [PR #230 merged](https://github.com/Lethonium/OpenRadlr/pull/230) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 10:35 | [Commit a4079e8](https://github.com/osirisnasbre/OpenRadlr/commit/a4079e8db1fb9ff8d6de2c1ec084e1c4ccddde70) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 10:22 | [PR #228 merged](https://github.com/Lethonium/OpenRadlr/pull/228) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 10:22 | [Commit 0cf6a44](https://github.com/osirisnasbre/OpenRadlr/commit/0cf6a44878f73c1f56c6c3de3353afbb02a7cad9) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 09:55 | [PR #233 merged](https://github.com/Lethonium/OpenRadlr/pull/233) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 09:55 | [Commit 21cc498](https://github.com/osirisnasbre/OpenRadlr/commit/21cc498c08c47efe92a33025ad8de218a3dabe2a) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 09:10 | [PR #232 merged](https://github.com/Lethonium/OpenRadlr/pull/232) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 09:10 | [Commit d5860de](https://github.com/osirisnasbre/OpenRadlr/commit/d5860de3b5e8faeab9ec900462fcaf7b0e824de3) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 08:57 | [PR #229 merged](https://github.com/Lethonium/OpenRadlr/pull/229) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 08:57 | [Commit e77f72e](https://github.com/osirisnasbre/OpenRadlr/commit/e77f72ea5a94f8ed4881ec6302be4d8b94645d82) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
-| 2026-12-20 08:48 | [PR #226 merged](https://github.com/Lethonium/OpenRadlr/pull/226) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 08:48 | [Commit 040a131](https://github.com/osirisnasbre/OpenRadlr/commit/040a131463b252797208d70bab5705e552ebcec2) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-19 15:01 | [Commit 73d84d0](https://github.com/fukubie/Nabeh/commit/73d84d0b06c7880365e95d683efa76512fd9fa84) | [fukubie/Nabeh](https://github.com/fukubie/Nabeh) |
 | 2026-12-18 20:46 | [Commit 0f37748](https://github.com/evalvcr/evalvcr/commit/0f37748156b0ea9532343221e09513054e60366f) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
