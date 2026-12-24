@@ -23,9 +23,9 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="362" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 24 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">Issue #2150 opened</text>
+<text x="28" y="299" text-anchor="start" font-size="12">2 issues opened</text>
 <text x="188" y="299" text-anchor="start" class="repo" font-size="12">NOAA-FIMS/FIMS</text>
-<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">08:04</text>
+<text x="362" y="299" text-anchor="end" fill="#a9b3be" font-size="12">11:06</text>
 <text x="28" y="326" text-anchor="start" font-size="12">Comment on PR #885</text>
 <text x="188" y="326" text-anchor="start" class="repo" font-size="12">Nauro-AI/nauro</text>
 <text x="362" y="326" text-anchor="end" fill="#a9b3be" font-size="12">07:31</text>
@@ -53,11 +53,11 @@
 <text x="195" y="199" text-anchor="middle" >Pull requests</text>
 <text x="195" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">339 · 22.6%</text>
 <text x="298" y="118" text-anchor="middle" >Issues</text>
-<text x="298" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">6 · 0.4%</text>
+<text x="298" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">7 · 0.5%</text>
 <text x="195" y="37" text-anchor="middle" >Code reviews</text>
 <text x="195" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="148.78,120.00 195.00,133.54 195.24,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="148.78" cy="120.00" r="3"/>
-<circle cx="195.00" cy="133.54" r="3"/>
-<circle cx="195.24" cy="120.00" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="148.81,120.00 195.00,133.53 195.28,120.00 195.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="148.81" cy="120.00" r="3"/>
+<circle cx="195.00" cy="133.53" r="3"/>
+<circle cx="195.28" cy="120.00" r="3"/>
 </g></g></svg>
