@@ -55,7 +55,7 @@
   <text x="304" y="62" fill="#a9b3be" text-anchor="end" font-size="13">23.15%</text>
   <text x="16" y="84" fill="#c9d1d9" text-anchor="start" font-size="13">TypeScript</text>
   <rect x="112" y="79" width="132" height="1" fill="#30363d" />
-  <rect x="112" y="74" width="98.8" height="11" fill="#3178c6" class="language-2" />
+  <rect x="112" y="74" width="98.81" height="11" fill="#3178c6" class="language-2" />
   <text x="304" y="84" fill="#a9b3be" text-anchor="end" font-size="13">17.57%</text>
   <text x="16" y="106" fill="#c9d1d9" text-anchor="start" font-size="13">CSS</text>
   <rect x="112" y="101" width="132" height="1" fill="#30363d" />
