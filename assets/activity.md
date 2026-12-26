@@ -4,6 +4,8 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
+| 2026-12-26 18:02 | [Comment on issue #1763](https://github.com/NOAA-FIMS/FIMS/issues/1763) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
+| 2026-12-26 17:58 | [Comment on issue #256](https://github.com/Lethonium/OpenRadlr/issues/256) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-26 17:49 | [Comment on issue #902](https://github.com/Nauro-AI/nauro/issues/902) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-24 11:06 | [Issue #2151 opened](https://github.com/NOAA-FIMS/FIMS/issues/2151) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-24 08:04 | [Issue #2150 opened](https://github.com/NOAA-FIMS/FIMS/issues/2150) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
