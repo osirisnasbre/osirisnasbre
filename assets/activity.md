@@ -5,7 +5,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
 | 2026-12-27 00:52 | [PR #202 merged](https://github.com/evalvcr/evalvcr/pull/202) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
-| 2026-12-27 00:52 | [Commit b388ec6](https://github.com/evalvcr/evalvcr/commit/b388ec67dac62ddae2d18dc77ef355316c16df78) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
+| 2026-12-27 00:52 | [Commit b388ec6](https://github.com/osirisnasbre/evalvcr/commit/b388ec67dac62ddae2d18dc77ef355316c16df78) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-26 20:14 | [PR #100 merged](https://github.com/modelpath-dev/Distill/pull/100) | [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) |
 | 2026-12-26 20:14 | [PR #23 merged](https://github.com/modelpath-dev/Facematch/pull/23) | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) |
 | 2026-12-26 19:17 | [PR #477 merged](https://github.com/lijunzh/hunch/pull/477) | [lijunzh/hunch](https://github.com/lijunzh/hunch) |
@@ -68,17 +68,12 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:50 | [Commit 6760904](https://github.com/osirisnasbre/ultron-showcase/commit/67609041fcab00a23164cef7c2c0ab8a21b4e68c) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 03:50 | [Commit 8730fdf](https://github.com/osirisnasbre/osirisnasbre/commit/8730fdf22d4e3c82ec5a4516cff78970c95ae279) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:50 | [Commit e8cf844](https://github.com/osirisnasbre/nasbre-infra-showcase/commit/e8cf844f7a4eef16022f551dc774aef2c097e650) | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
-| 2026-12-22 03:50 | 1 publication | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
 | 2026-12-22 03:49 | [Commit 728b0cd](https://github.com/osirisnasbre/git-guard-showcase/commit/728b0cda2ffee1540f11d6fd1bf237c71ed62fc7) | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
-| 2026-12-22 03:49 | 1 publication | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
 | 2026-12-22 03:49 | [Commit 6d0b6c0](https://github.com/osirisnasbre/osirisnasbre/commit/6d0b6c06a7faa6d4b67de10d5a610f56d193754b) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:49 | [Commit ca76787](https://github.com/osirisnasbre/reset-notifier-showcase/commit/ca767873936405c6022982336910b0ab731288c5) | [osirisnasbre/reset-notifier-showcase](https://github.com/osirisnasbre/reset-notifier-showcase) |
 | 2026-12-22 03:48 | [Commit 94e5b0e](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase/commit/94e5b0ecf5c6895f089e6740f820b9ac15b57701) | [osirisnasbre/nasbre-limitless-network-sharing-showcase](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase) |
 | 2026-12-22 03:48 | [Commit 656a21a](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase/commit/656a21abe289b38fb1562a5165f4eb1cff19187b) | [osirisnasbre/minecraft-alpha-player-sync-showcase](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase) |
-| 2026-12-22 03:42 | [PR #885 opened](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 03:42 | [Commit 509d1f7](https://github.com/osirisnasbre/nauro/commit/509d1f792a7a307fae724ab782cb88f14fd43ff7) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
-| 2026-12-22 03:33 | [Comment on issue #91](https://github.com/Rolv-Apneseth/clipvault/issues/91) | [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) |
-| 2026-12-22 03:33 | [Comment on issue #875](https://github.com/Nauro-AI/nauro/issues/875) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 02:09 | 1 branch created | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 02:08 | [Commit 08977ab](https://github.com/osirisnasbre/ultron-showcase/commit/08977abb9b8e6b3e72807c3c8b4539b1308494a2) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-20 18:30 | [Commit 40123e2](https://github.com/Lethonium/OpenRadlr/commit/40123e23b663005d3bb50b6ad5a6bd10500e4c8c) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
