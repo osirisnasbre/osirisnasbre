@@ -23,9 +23,9 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="448" y="43" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="822" y="43" text-anchor="end" fill="#a9b3be" font-size="12">Dec 28 · BRT</text>
-<text x="448" y="71" text-anchor="start" font-size="12">4 commits</text>
+<text x="448" y="71" text-anchor="start" font-size="12">9 commits</text>
 <text x="612" y="71" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">00:17</text>
+<text x="822" y="71" text-anchor="end" fill="#a9b3be" font-size="12">00:26</text>
 <text x="448" y="96" text-anchor="start" font-size="12">1 star</text>
 <text x="612" y="96" text-anchor="start" class="repo" font-size="12">~/Facematch</text>
 <text x="822" y="96" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
@@ -49,15 +49,15 @@
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M152 134h120M212 74v120" stroke="#818b98"/>
 <text x="109" y="132" text-anchor="middle" >Commits</text>
-<text x="109" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,372 · 75.6%</text>
+<text x="109" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,377 · 75.7%</text>
 <text x="212" y="213" text-anchor="middle" >Pull requests</text>
-<text x="212" y="230" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">435 · 24.0%</text>
+<text x="212" y="230" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">435 · 23.9%</text>
 <text x="315" y="132" text-anchor="middle" >Issues</text>
 <text x="315" y="149" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">7 · 0.4%</text>
 <text x="212" y="51" text-anchor="middle" >Code reviews</text>
 <text x="212" y="68" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="166.62,134.00 212.00,148.39 212.23,134.00 212.00,134.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="166.62" cy="134.00" r="3"/>
-<circle cx="212.00" cy="148.39" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="166.58,134.00 212.00,148.35 212.23,134.00 212.00,134.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="166.58" cy="134.00" r="3"/>
+<circle cx="212.00" cy="148.35" r="3"/>
 <circle cx="212.23" cy="134.00" r="3"/>
 </g></g></svg>
