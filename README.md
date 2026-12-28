@@ -87,16 +87,6 @@
 [![GitHub CLI](./assets/tech-badges/githubcli.svg)](https://cli.github.com/)
 [![uv](./assets/tech-badges/uv.svg)](https://docs.astral.sh/uv/)
 
-### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Build & Testing
-
-[![pytest](./assets/tech-badges/pytest.svg)](https://pytest.org)
-[![Vitest](./assets/tech-badges/vitest.svg)](https://vitest.dev)
-[![CMake](./assets/tech-badges/cmake.svg)](https://cmake.org/)
-[![Clang](./assets/tech-badges/clang.svg)](https://clang.llvm.org/)
-[![node:test](./assets/tech-badges/nodetest.svg)](https://nodejs.org/api/test.html)
-[![GCC](./assets/tech-badges/gcc.svg)](https://gcc.gnu.org/)
-[![GDB](./assets/tech-badges/gdb.svg)](https://sourceware.org/gdb/)
-
 ### <picture><img align="absmiddle" src="./assets/tech-topics/shield.svg" width="18" height="18" alt=""></picture>&ensp;Dependency & Secret Scanning
 
 [![Dependabot](./assets/tech-badges/dependabot.svg)](https://docs.github.com/en/code-security/dependabot)
