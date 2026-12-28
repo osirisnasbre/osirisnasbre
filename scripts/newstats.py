@@ -9,9 +9,10 @@ from mobile_stats import _box, _label, BG, DIM, EDGE, GOLD, TRACK
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[2] / "projects"))
 import catalog
+import authored_lines
 
 
-def category_counts(rows):
+def category_counts(repos, authors):
     # Use the most specific public board when a project belongs to multiple boards.
     # A matching source and its showcase share the same category.
     boards = list(catalog.projects())
@@ -24,9 +25,20 @@ def category_counts(rows):
                 assignments.setdefault(f"{catalog.OWNER}/{key}", name)
         if name == "GitHub":
             assignments[f"{catalog.OWNER}/{catalog.OWNER}"] = name
+    # Use the language chart's source-only additions, never raw GitHub diff
+    # totals (which include exported CAD, documentation and other data).
     counts = Counter()
-    for repo, _, added, removed in rows:
-        counts[assignments.get(repo, "Other")] += added - removed
+    for repo in repos:
+        owner, slug = repo["nameWithOwner"].split("/", 1)
+        if owner != catalog.OWNER or repo["isFork"]:
+            continue
+        source = catalog.source_slug(slug)
+        name = assignments.get(f"{owner}/{source}", "Other")
+        if name.casefold() == "artificial intelligence":
+            continue
+        added = sum(authored_lines.snapshot(repo, authors).values())
+        if added:
+            counts[name] += added
     return counts
 
 
@@ -55,16 +67,16 @@ def lines_by_category(counts, width, style):
     total = sum(counts.values())
     scale = max(1, sum(map(abs, counts.values())))
     items = sorted(counts.items(), key=lambda c: (c[0] == "Other", -c[1], c[0]))
-    desc = "Added minus removed lines by primary project category. " + ", ".join(
+    desc = "Source lines added by the owner in non-fork repositories, by primary category. " + ", ".join(
         f"{label}: {value:,}" for label, value in items)
     step = 37 if small else 22
     svg = frame(width, 48+step*len(items), "lines by category", desc,
-                f"{total:,} lines · all time", style)
+                f"{total:,} lines added", style)
     for index, (name, count) in enumerate(items):
         y = 41 + index*step
         x, w, h = (16, 288, 7) if small else (360, 344, 10)
         # Leave space for the line count in the same row, including on phones.
-        label = "AI" if small and name == "Artificial Intelligence" else name
+        label = "iOS Jailbreak" if small and name == "iOS Jailbreaking" else name
         limit = (27 if small else 36) - len(f"{count:,} lines")
         if len(label) > limit:
             label = label[:limit - 1] + "…"
@@ -197,10 +209,10 @@ def evolution(rows, width, style, today=None):
     return svg
 
 
-def publish(rows, root):
+def publish(rows, root, repos, authors):
     assets = root / "assets"
     style = ET.parse(assets / "profile-commit-hours-full-axis.svg").getroot().findtext("{*}style")
-    counts = category_counts(rows)
+    counts = category_counts(repos, authors)
     for folder, width in ((assets, 850), (assets/"mobile", 320)):
         folder.mkdir(exist_ok=True)
         for name, chart in (("activity-category", lines_by_category(counts, width, style)),

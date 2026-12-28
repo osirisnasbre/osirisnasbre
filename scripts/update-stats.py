@@ -121,7 +121,7 @@ repositories = list(pages("""
 query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
-      nodes { id nameWithOwner visibility stargazerCount owner { login }
+      nodes { id nameWithOwner isFork visibility stargazerCount owner { login }
               languages(first:100) { nodes { name color } } }
       pageInfo { hasNextPage endCursor }
     }
@@ -572,7 +572,7 @@ def render_languages(totals, colors):
 )
 
 from newstats import publish
-publish(trend, ROOT)
+publish(trend, ROOT, owned, primary_authored)
 
 from city_month import render as render_month
 for device in ("desktop", "mobile"):

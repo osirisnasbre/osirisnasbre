@@ -144,7 +144,7 @@
 
 <picture><source media="(max-width: 1149px) and (min-width: 768px) and (pointer: fine), (min-width: 1100px) and (max-width: 1149px)" srcset="./assets/mobile/medium/code-evolution-totals.svg"><source media="(min-width: 768px) and (pointer: fine), (min-width: 1100px)" srcset="./assets/code-evolution-totals.svg?v=auto251"><img src="./assets/mobile/code-evolution-totals.svg?v=auto251" width="100%" alt="Lines added and removed per day or month"></picture>
 
-<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/activity-category.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/activity-category.svg?v=2"><img src="./assets/activity-category.svg?v=2" width="100%" alt="Lines added minus lines removed by project category"></picture>
+<picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/activity-category.svg?v=3"><source media="(max-width: 924px)" srcset="./assets/mobile/activity-category.svg?v=3"><img src="./assets/activity-category.svg?v=3" width="100%" alt="Source lines added by project category in my own non-fork repositories"></picture>
 
 <picture><source media="(min-width: 576px) and (max-width: 767px), (min-width: 925px) and (max-width: 1149px)" srcset="./assets/mobile/medium/profile-streak-grid.svg"><source media="(max-width: 924px)" srcset="./assets/mobile/profile-streak-grid.svg"><img src="./assets/profile-streak-grid.svg" width="100%" alt="Commit streaks, active days and busiest day, excluding automated profile updates"></picture>
 
