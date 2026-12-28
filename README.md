@@ -25,9 +25,12 @@
 [![TypeScript](./assets/tech-badges/typescript.svg)](https://www.typescriptlang.org/)
 [![JavaScript](./assets/tech-badges/javascript.svg)](https://tc39.es/ecma262/)
 [![Python](./assets/tech-badges/python.svg)](https://www.python.org/)
+[![Rust](./assets/tech-badges/rust.svg)](https://rust-lang.org)
+[![Go](./assets/tech-badges/go.svg)](https://go.dev)
 [![Java](./assets/tech-badges/java.svg)](https://dev.java/)
 [![PHP](./assets/tech-badges/php.svg)](https://www.php.net/)
 [![Bash](./assets/tech-badges/bash.svg)](https://www.gnu.org/software/bash/)
+[![PowerShell](./assets/tech-badges/powershell.svg)](https://learn.microsoft.com/powershell/)
 [![C](./assets/tech-badges/c.svg)](https://www.open-std.org/jtc1/sc22/wg14/)
 [![C++](./assets/tech-badges/cplusplus.svg)](https://isocpp.org/)
 [![Objective-C](./assets/tech-badges/objective-c.svg)](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
@@ -62,6 +65,9 @@
 [![GitHub Actions](./assets/tech-badges/github-actions.svg)](https://docs.github.com/actions)
 [![Node.js](./assets/tech-badges/node-js.svg)](https://nodejs.org/)
 [![npm](./assets/tech-badges/npm.svg)](https://docs.npmjs.com/)
+[![pnpm](./assets/tech-badges/pnpm.svg)](https://pnpm.io)
+[![pytest](./assets/tech-badges/pytest.svg)](https://pytest.org)
+[![Vitest](./assets/tech-badges/vitest.svg)](https://vitest.dev)
 [![CMake](./assets/tech-badges/cmake.svg)](https://cmake.org/)
 [![Clang](./assets/tech-badges/clang.svg)](https://clang.llvm.org/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
@@ -70,12 +76,21 @@
 [![Arduino](./assets/tech-badges/arduino.svg)](https://www.arduino.cc/)
 [![ESP32](./assets/tech-badges/esp32.svg)](https://www.espressif.com/en/products/socs/esp32)
 
+### <picture><img align="absmiddle" src="./assets/tech-topics/cad.svg" width="18" height="18" alt=""></picture>&ensp;CAD & Scientific Computing
+
+[![CadQuery](./assets/tech-badges/cadquery.svg)](https://cadquery.readthedocs.io/en/latest/)
+[![Manifold](./assets/tech-badges/manifold.svg)](https://manifoldcad.org)
+[![VTK](./assets/tech-badges/vtk.svg)](https://vtk.org)
+[![NumPy](./assets/tech-badges/numpy.svg)](https://numpy.org)
+[![SciPy](./assets/tech-badges/scipy.svg)](https://scipy.org)
+
 ### <picture><img align="absmiddle" src="./assets/tech-topics/cloud.svg" width="18" height="18" alt=""></picture>&ensp;Cloud & Infrastructure
 
 [![AWS](./assets/tech-badges/aws.svg)](https://aws.amazon.com/)
 [![Docker](./assets/tech-badges/docker.svg)](https://www.docker.com/)
 [![ngrok](./assets/tech-badges/ngrok.svg)](https://ngrok.com/)
 [![Cloudflare](./assets/tech-badges/cloudflare.svg)](https://www.cloudflare.com/)
+[![Cloudflare Workers](./assets/tech-badges/cloudflareworkers.svg)](https://developers.cloudflare.com/workers/)
 [![Cloudflare Tunnel](./assets/tech-badges/cloudflare-tunnel.svg)](https://developers.cloudflare.com/tunnel/)
 [![Tailscale](./assets/tech-badges/tailscale.svg)](https://tailscale.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
 
