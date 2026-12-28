@@ -4,6 +4,9 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 
 | Date and time | Activity | Repository |
 | --- | --- | --- |
+| 2026-12-27 21:01 | [PR #928 opened](https://github.com/Nauro-AI/nauro/pull/928) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
+| 2026-12-27 21:01 | [Commit 799222c](https://github.com/osirisnasbre/nauro/commit/799222cd5531fa00082ab8ba4e8d99e372f88ff1) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
+| 2026-12-27 20:52 | [Commit 2d63b87](https://github.com/osirisnasbre/dsa-cheatsheet/commit/2d63b8719fce6ccc42a346730cdd93bf02aded1e) | [osirisnasbre/dsa-cheatsheet](https://github.com/osirisnasbre/dsa-cheatsheet) |
 | 2026-12-27 20:38 | [Commit 250c158](https://github.com/osirisnasbre/dsa-cheatsheet/commit/250c158092c0dabf91706b6f1f1b57512bd5f2ec) | [osirisnasbre/dsa-cheatsheet](https://github.com/osirisnasbre/dsa-cheatsheet) |
 | 2026-12-27 20:30 | [Commit f691b57](https://github.com/osirisnasbre/OpenRadlr/commit/f691b579980f277c96c6cda5b930bef0f08e9f24) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-27 20:22 | [Commit 5e110ba](https://github.com/osirisnasbre/framework/commit/5e110ba181c391ac58b754f6b5b407b752f08e00) | [osirisnasbre/framework](https://github.com/osirisnasbre/framework) |
@@ -108,7 +111,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:42 | [Commit 509d1f7](https://github.com/osirisnasbre/nauro/commit/509d1f792a7a307fae724ab782cb88f14fd43ff7) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-22 02:09 | 1 branch created | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 02:08 | [Commit 08977ab](https://github.com/osirisnasbre/ultron-showcase/commit/08977abb9b8e6b3e72807c3c8b4539b1308494a2) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
-| 2026-12-20 18:30 | [Commit 40123e2](https://github.com/Lethonium/OpenRadlr/commit/40123e23b663005d3bb50b6ad5a6bd10500e4c8c) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
+| 2026-12-20 18:30 | [Commit 40123e2](https://github.com/osirisnasbre/OpenRadlr/commit/40123e23b663005d3bb50b6ad5a6bd10500e4c8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 17:52 | [Commit 7d2db3f](https://github.com/osirisnasbre/OpenRadlr/commit/7d2db3f2c21d7c2f5dbec3f8c6496136355bab8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 16:25 | [Commit 6430e00](https://github.com/osirisnasbre/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 13:56 | [Commit 752ef7a](https://github.com/osirisnasbre/OpenRadlr/commit/752ef7ac25fda9493fb105ea12c81bdfc5231599) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
