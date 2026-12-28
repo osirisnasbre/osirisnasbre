@@ -1,5 +1,6 @@
 from base64 import b64encode
 from collections import Counter
+from concurrent.futures import ThreadPoolExecutor
 from decimal import Decimal, InvalidOperation
 from datetime import datetime, timedelta, timezone
 from html import escape
@@ -45,15 +46,41 @@ def graphql(query, *, allow_missing=False, **variables):
     return payload['data']
 
 
-def pages(query, select, **variables):
-    cursor = None
+def pages(query, select, *, initial=None, **variables):
+    connection = initial if initial is not None else select(graphql(query, cursor=None, **variables))
     while True:
-        connection = select(graphql(query, cursor=cursor, **variables))
         yield from connection['nodes']
         info = connection['pageInfo']
         if not info['hasNextPage']:
             return
-        cursor = info['endCursor']
+        connection = select(graphql(query, cursor=info['endCursor'], **variables))
+
+
+def histories(batch):
+    """Batch independent histories, keeping a separate cursor for each tip."""
+    rows = [[] for _ in batch]
+    cursors = dict.fromkeys(range(len(batch)))
+    while cursors:
+        fields = []
+        for i, cursor in cursors.items():
+            repo, tip = batch[i]
+            fields.append(
+                f"r{i}:node(id:{json.dumps(repo['id'])})"
+                "{ ... on Repository { object(oid:" + json.dumps(tip) + ") { ... on Commit {"
+                " history(first:100, author:{id:$author}, after:" + json.dumps(cursor) + """) {
+                    nodes { oid additions deletions messageHeadline authoredDate author { user { id } } }
+                    pageInfo { hasNextPage endCursor }
+                  }
+                } } } }""")
+        data = graphql('query($author:ID!) {' + ' '.join(fields) + '}', author=viewer['id'])
+        pending = {}
+        for i in cursors:
+            page = data[f'r{i}']['object']['history']
+            rows[i].extend(page['nodes'])
+            if page['pageInfo']['hasNextPage']:
+                pending[i] = page['pageInfo']['endCursor']
+        cursors = pending
+    return [(repo, rows[i]) for i, (repo, _) in enumerate(batch)]
 
 
 def read_profile_views():
@@ -122,7 +149,11 @@ query($cursor:String) {
   viewer {
     repositories(first:100, after:$cursor, affiliations:[OWNER,COLLABORATOR,ORGANIZATION_MEMBER]) {
       nodes { id nameWithOwner isFork visibility stargazerCount owner { login }
-              languages(first:100) { nodes { name color } } }
+              languages(first:100) { nodes { name color } }
+              refs(refPrefix:"refs/heads/", first:100) {
+                nodes { target { oid } }
+                pageInfo { hasNextPage endCursor }
+              } }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -145,7 +176,11 @@ for repo in pages("""
 query($cursor:String) {
   viewer {
     repositoriesContributedTo(first:100, after:$cursor, includeUserRepositories:false, contributionTypes:[COMMIT]) {
-      nodes { id nameWithOwner visibility }
+      nodes { id nameWithOwner visibility
+              refs(refPrefix:"refs/heads/", first:100) {
+                nodes { target { oid } }
+                pageInfo { hasNextPage endCursor }
+              } }
       pageInfo { hasNextPage endCursor }
     }
   }
@@ -155,6 +190,7 @@ query($cursor:String) {
 
 # Process owned repositories first so shared history counts only once.
 trend = []
+tips = []
 for repo in [*owned, *external.values()]:
     branches = pages("""
     query($repo:ID!, $cursor:String) {
@@ -167,29 +203,21 @@ for repo in [*owned, *external.values()]:
         }
       }
     }
-    """, lambda data: data['node']['refs'], repo=repo['id'])
+    """, lambda data: data['node']['refs'], repo=repo['id'], initial=repo['refs'])
     for branch in branches:
         tip = branch['target']['oid']
         if tip in branch_tips:
             continue
         branch_tips.add(tip)
-        for commit in pages("""
-        query($repo:ID!, $tip:GitObjectID!, $author:ID!, $cursor:String) {
-          node(id:$repo) {
-            ... on Repository {
-              object(oid:$tip) {
-                ... on Commit {
-                  history(first:100, after:$cursor, author:{id:$author}) {
-                    nodes { oid additions deletions messageHeadline authoredDate author { user { id } } }
-                    pageInfo { hasNextPage endCursor }
-                  }
-                }
-              }
-            }
-          }
-        }
-        """, lambda data: data['node']['object']['history'],
-            repo=repo['id'], tip=tip, author=viewer['id']):
+        tips.append((repo, tip))
+
+# Bound request size and concurrency. map returns batches in input order so
+# deduplication and attribution always favor the first repository above.
+batches = (tips[i:i + 8] for i in range(0, len(tips), 8))
+with ThreadPoolExecutor(max_workers=3) as pool:
+    ordered = pool.map(histories, batches)
+    for repo, history in (row for batch in ordered for row in batch):
+        for commit in history:
             if commit['oid'] in seen:
                 continue
             if (repo['nameWithOwner'] == f'{ACCOUNT}/{ACCOUNT}'
