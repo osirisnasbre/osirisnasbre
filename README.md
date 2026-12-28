@@ -83,8 +83,6 @@
 [![npm](./assets/tech-badges/npm.svg)](https://docs.npmjs.com/)
 [![pnpm](./assets/tech-badges/pnpm.svg)](https://pnpm.io)
 [![Cargo](./assets/tech-badges/cargo.svg)](https://doc.rust-lang.org/cargo/)
-[![GNU nano](./assets/tech-badges/nano.svg)](https://savannah.gnu.org/projects/nano/)
-[![GitHub CLI](./assets/tech-badges/githubcli.svg)](https://cli.github.com/)
 [![uv](./assets/tech-badges/uv.svg)](https://docs.astral.sh/uv/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Build & Testing
@@ -138,7 +136,6 @@
 [![Cloudflare Tunnel](./assets/tech-badges/cloudflare-tunnel.svg)](https://developers.cloudflare.com/tunnel/)
 [![Tailscale](./assets/tech-badges/tailscale.svg)](https://tailscale.com/)
 [![Docker Compose](./assets/tech-badges/dockercompose.svg)](https://docs.docker.com/compose/)
-[![Wrangler](./assets/tech-badges/wrangler.svg)](https://developers.cloudflare.com/workers/wrangler/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/systems.svg" width="18" height="18" alt=""></picture>&ensp;System Administration
 
@@ -151,7 +148,6 @@
 
 [![Blockbench](./assets/tech-badges/blockbench.svg)](https://www.blockbench.net/)
 [![Aseprite](./assets/tech-badges/aseprite.svg)](https://www.aseprite.org/)
-[![Modrinth](./assets/tech-badges/modrinth.svg)](https://modrinth.com/user/osirisnasbre)
 [![Crafty Controller](./assets/tech-badges/crafty-controller.svg)](https://craftycontrol.com/)
 [![Minecraft Server](./assets/tech-badges/minecraftserver.svg)](https://minecraft.wiki/w/Server)
 
@@ -162,7 +158,6 @@
 [![Sketch](./assets/tech-badges/sketch.svg)](https://www.sketch.com/)
 [![Framer](./assets/tech-badges/framer.svg)](https://www.framer.com/)
 [![GIMP](./assets/tech-badges/gimp.svg)](https://www.gimp.org/)
-[![Coolors](./assets/tech-badges/coolors.svg)](https://coolors.co/)
 [![Adobe Lightroom](./assets/tech-badges/adobe-lightroom.svg)](https://www.adobe.com/products/photoshop-lightroom.html)
 [![Voicemeeter](./assets/tech-badges/voicemeeter.svg)](https://vb-audio.com/Voicemeeter/)
 [![Adobe Audition](./assets/tech-badges/adobe-audition.svg)](https://www.adobe.com/products/audition.html)
@@ -176,9 +171,7 @@
 [![Lavalink](./assets/tech-badges/lavalink.svg)](https://lavalink.dev/)
 [![PipeWire](./assets/tech-badges/pipewire.svg)](https://pipewire.org/)
 [![WirePlumber](./assets/tech-badges/wireplumber.svg)](https://pipewire.pages.freedesktop.org/wireplumber/)
-[![EasyEffects](./assets/tech-badges/easyeffects.svg)](https://github.com/wwmm/easyeffects)
 [![FFmpeg](./assets/tech-badges/ffmpeg.svg)](https://ffmpeg.org/)
-[![Kodi](./assets/tech-badges/kodi.svg)](https://github.com/xbmc/xbmc)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/smartphone.svg" width="18" height="18" alt=""></picture>&ensp;Mobile
 
@@ -205,17 +198,13 @@
 ### <picture><img align="absmiddle" src="./assets/tech-topics/desktop.svg" width="18" height="18" alt=""></picture>&ensp;Linux Desktop
 
 [![KDE Plasma](./assets/tech-badges/kdeplasma.svg)](https://kde.org/plasma-desktop/)
-[![KWin](./assets/tech-badges/kwin.svg)](https://invent.kde.org/plasma/kwin)
 [![Wayland](./assets/tech-badges/wayland.svg)](https://wayland.freedesktop.org/)
 [![Fish](./assets/tech-badges/fishshell.svg)](https://fishshell.com/)
 [![Wine](./assets/tech-badges/wine.svg)](https://github.com/wine-mirror/wine)
-[![LACT](./assets/tech-badges/lact.svg)](https://github.com/ilya-zlobintsev/LACT)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/packages.svg" width="18" height="18" alt=""></picture>&ensp;Linux Packaging
 
 [![pacman](./assets/tech-badges/pacman.svg)](https://man.archlinux.org/man/pacman.8)
-[![yay](./assets/tech-badges/yay.svg)](https://github.com/Jguer/yay)
-[![paru](./assets/tech-badges/paru.svg)](https://github.com/Morganamilo/paru)
 [![Flatpak](./assets/tech-badges/flatpak.svg)](https://flatpak.org/)
 [![AppImage](./assets/tech-badges/appimage.svg)](https://appimage.org/)
 
