@@ -23,41 +23,41 @@
 <text x="28" y="16" text-anchor="start" fill="#ffba18" font-weight="bold">activity overview</text>
 <text x="28" y="271" text-anchor="start" font-weight="bold">Recent activity</text>
 <text x="572" y="271" text-anchor="end" fill="#a9b3be" font-size="12">Dec 28 · BRT</text>
-<text x="28" y="299" text-anchor="start" font-size="12">PR #199 merged</text>
-<text x="192" y="299" text-anchor="start" class="repo" font-size="12">debrajrout/cargo-depcheck</text>
-<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">01:48</text>
-<text x="28" y="326" text-anchor="start" font-size="12">9 commits</text>
-<text x="192" y="326" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
-<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">00:26</text>
-<text x="28" y="353" text-anchor="start" font-size="12">1 star</text>
-<text x="192" y="353" text-anchor="start" class="repo" font-size="12">~/Facematch</text>
-<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
-<text x="28" y="380" text-anchor="start" font-size="12">1 star</text>
-<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/Distill</text>
-<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
+<text x="28" y="299" text-anchor="start" font-size="12">PR #379 merged</text>
+<text x="192" y="299" text-anchor="start" class="repo" font-size="12">Dash10107/dsa-cheatsheet</text>
+<text x="572" y="299" text-anchor="end" fill="#a9b3be" font-size="12">06:53</text>
+<text x="28" y="326" text-anchor="start" font-size="12">1 commit</text>
+<text x="192" y="326" text-anchor="start" class="repo" font-size="12">Dash10107/dsa-cheatsheet</text>
+<text x="572" y="326" text-anchor="end" fill="#a9b3be" font-size="12">06:53</text>
+<text x="28" y="353" text-anchor="start" font-size="12">PR #199 merged</text>
+<text x="192" y="353" text-anchor="start" class="repo" font-size="12">debrajrout/cargo-depcheck</text>
+<text x="572" y="353" text-anchor="end" fill="#a9b3be" font-size="12">01:48</text>
+<text x="28" y="380" text-anchor="start" font-size="12">9 commits</text>
+<text x="192" y="380" text-anchor="start" class="repo" font-size="12">~/osirisnasbre</text>
+<text x="572" y="380" text-anchor="end" fill="#a9b3be" font-size="12">00:26</text>
 <text x="28" y="407" text-anchor="start" font-size="12">1 star</text>
-<text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/hunch</text>
+<text x="192" y="407" text-anchor="start" class="repo" font-size="12">~/Facematch</text>
 <text x="572" y="407" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
 <text x="28" y="434" text-anchor="start" font-size="12">1 star</text>
-<text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/earthlapse</text>
+<text x="192" y="434" text-anchor="start" class="repo" font-size="12">~/Distill</text>
 <text x="572" y="434" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
 <text x="28" y="461" text-anchor="start" font-size="12">1 star</text>
-<text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/cargo-depcheck</text>
+<text x="192" y="461" text-anchor="start" class="repo" font-size="12">~/hunch</text>
 <text x="572" y="461" text-anchor="end" fill="#a9b3be" font-size="12">27/12 23:27</text>
-<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 632 more events</text>
+<text x="28" y="488" text-anchor="start" fill="#a9b3be" font-size="12">and 634 more events</text>
 <text x="572" y="488" text-anchor="end" class="repo" font-size="12">View history →</text>
 <text x="28" y="39" text-anchor="start" fill="#a9b3be" font-size="12">All time</text>
 <path d="M240 120h120M300 60v120" stroke="#818b98"/>
 <text x="197" y="118" text-anchor="middle" >Commits</text>
-<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,377 · 75.7%</text>
+<text x="197" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">1,378 · 75.7%</text>
 <text x="300" y="199" text-anchor="middle" >Pull requests</text>
 <text x="300" y="216" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">435 · 23.9%</text>
 <text x="403" y="118" text-anchor="middle" >Issues</text>
 <text x="403" y="135" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">7 · 0.4%</text>
 <text x="300" y="37" text-anchor="middle" >Code reviews</text>
 <text x="300" y="54" text-anchor="middle" class="ink" fill="currentColor" font-weight="bold">0 · 0%</text>
-<g class="ink" fill="currentColor"><polygon points="254.58,120.00 300.00,134.35 300.23,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
-<circle cx="254.58" cy="120.00" r="3"/>
-<circle cx="300.00" cy="134.35" r="3"/>
+<g class="ink" fill="currentColor"><polygon points="254.57,120.00 300.00,134.34 300.23,120.00 300.00,120.00" stroke="currentColor" stroke-width="2" fill-opacity=".24"/>
+<circle cx="254.57" cy="120.00" r="3"/>
+<circle cx="300.00" cy="134.34" r="3"/>
 <circle cx="300.23" cy="120.00" r="3"/>
 </g></g></svg>
