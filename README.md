@@ -73,14 +73,6 @@
 [![SQLite](./assets/tech-badges/sqlite.svg)](https://www.sqlite.org/)
 [![pgvector](./assets/tech-badges/pgvector.svg)](https://github.com/pgvector/pgvector)
 
-### <picture><img align="absmiddle" src="./assets/tech-topics/api.svg" width="18" height="18" alt=""></picture>&ensp;APIs & Integrations
-
-[![Discord API](./assets/tech-badges/discord.svg)](https://discord.com/developers/docs/intro)
-[![Google OAuth 2.0](./assets/tech-badges/google.svg)](https://developers.google.com/identity/protocols/oauth2)
-[![Gmail API](./assets/tech-badges/gmail.svg)](https://developers.google.com/workspace/gmail/api)
-[![Google Calendar API](./assets/tech-badges/googlecalendar.svg)](https://developers.google.com/workspace/calendar/api)
-[![Spotify Web API](./assets/tech-badges/spotify.svg)](https://developer.spotify.com/documentation/web-api)
-
 ### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Development Tools
 
 [![Visual Studio Code](./assets/tech-badges/visual-studio-code.svg)](https://code.visualstudio.com/)
