@@ -306,12 +306,14 @@ for theme, bg, text, label, value, dim, green, red in [
         *(f'<text x="{10 if first else 24}" y="{y}" font-size="12">'
           f'{dot if first else ""}<tspan fill="{value}"{fit}>{escape(line)}</tspan></text>'
           for y, first, line, fit in (
-              (70, True, 'I like Linux, iOS jailbreaking,', ''),
-              (89, False, 'automation, and electromechanics.', ''),
-              (117, True, 'Sometimes I make websites, themes for', ''),
-              (136, False, 'apps, Minecraft servers, skins,', ''),
-              (155, False, 'mods and textures.', ''),
-              (183, True, '(Future mechanical engineer.)', ''),
+              (68, True, 'I tinker with a bit of everything', ''),
+              (85, False, 'just to see how it works.', ''),
+              (108, True, "I'm into Linux, iOS jailbreaking,", ''),
+              (125, False, 'automation, and electromechanics.', ''),
+              (148, True, 'I build websites and app themes,', ''),
+              (165, False, 'plus Minecraft servers, skins,', ''),
+              (182, False, 'mods, and textures.', ''),
+              (205, True, 'Future mechanical engineer.', ''),
           )),
         '</g>',
         marquee,

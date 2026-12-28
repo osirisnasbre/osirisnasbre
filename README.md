@@ -34,7 +34,7 @@
 [![C](./assets/tech-badges/c.svg)](https://www.open-std.org/jtc1/sc22/wg14/)
 [![C++](./assets/tech-badges/cplusplus.svg)](https://isocpp.org/)
 [![Objective-C](./assets/tech-badges/objective-c.svg)](https://developer.apple.com/library/archive/documentation/Cocoa/Conceptual/ProgrammingWithObjectiveC/Introduction/Introduction.html)
-[![GLSL](./assets/tech-badges/glsl.svg)](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![GLSL](./assets/tech-badges/glsl.svg)](https://registry.khronos.org/OpenGL/specs/gl/GLSLangSpec.4.60.html)
 [![SQL](./assets/tech-badges/sql.svg)](https://www.postgresql.org/docs/current/tutorial-sql.html)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/panels-top-left.svg" width="18" height="18" alt=""></picture>&ensp;Front-end & UI
@@ -46,16 +46,40 @@
 [![Next.js](./assets/tech-badges/next-js.svg)](https://nextjs.org/)
 [![Tailwind CSS](./assets/tech-badges/tailwind-css.svg)](https://tailwindcss.com/)
 [![Framer Motion](./assets/tech-badges/framer-motion.svg)](https://motion.dev/docs/react)
-[![Qt / QML](./assets/tech-badges/qt-qml.svg)](https://doc.qt.io/qt-6/qmlreference.html)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Qt / QML](./assets/tech-badges/qt-qml.svg)](https://doc.qt.io/qt-6/qmlreference.html)
 [![Electron](./assets/tech-badges/electron.svg)](https://www.electronjs.org/)
+[![Three.js](./assets/tech-badges/threejs.svg)](https://threejs.org/)
+[![Vite](./assets/tech-badges/vite.svg)](https://vite.dev/)
+[![lil-gui](./assets/tech-badges/lilgui.svg)](https://lil-gui.georgealways.com/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/server.svg" width="18" height="18" alt=""></picture>&ensp;Backend & Protocols
+
+[![GraphQL](./assets/tech-badges/graphql.svg)](https://graphql.org/)
+[![REST APIs](./assets/tech-badges/rest.svg)](https://developer.mozilla.org/en-US/docs/Glossary/REST)
+[![Tokio](./assets/tech-badges/tokio.svg)](https://tokio.rs/)
+[![Serde](./assets/tech-badges/serde.svg)](https://serde.rs/)
+[![Typer](./assets/tech-badges/typer.svg)](https://typer.tiangolo.com/)
+[![asyncio](./assets/tech-badges/asyncio.svg)](https://docs.python.org/3/library/asyncio.html)
+[![FastAPI](./assets/tech-badges/fastapi.svg)](https://fastapi.tiangolo.com/)
+[![Uvicorn](./assets/tech-badges/uvicorn.svg)](https://uvicorn.dev/)
+[![WebSockets](./assets/tech-badges/websocket.svg)](https://developer.mozilla.org/en-US/docs/Web/API/WebSockets_API)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/database.svg" width="18" height="18" alt=""></picture>&ensp;Databases
 
 [![PostgreSQL](./assets/tech-badges/postgresql.svg)](https://www.postgresql.org/)
 [![MariaDB](./assets/tech-badges/mariadb.svg)](https://mariadb.org/)
 [![MySQL](./assets/tech-badges/mysql.svg)](https://www.mysql.com/)
-[![Redis](./assets/tech-badges/redis.svg)](https://redis.io/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Redis](./assets/tech-badges/redis.svg)](https://redis.io/)
 [![SQLite](./assets/tech-badges/sqlite.svg)](https://www.sqlite.org/)
+[![pgvector](./assets/tech-badges/pgvector.svg)](https://github.com/pgvector/pgvector)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/api.svg" width="18" height="18" alt=""></picture>&ensp;APIs & Integrations
+
+[![Discord API](./assets/tech-badges/discord.svg)](https://discord.com/developers/docs/intro)
+[![Google OAuth 2.0](./assets/tech-badges/google.svg)](https://developers.google.com/identity/protocols/oauth2)
+[![Gmail API](./assets/tech-badges/gmail.svg)](https://developers.google.com/workspace/gmail/api)
+[![Google Calendar API](./assets/tech-badges/googlecalendar.svg)](https://developers.google.com/workspace/calendar/api)
+[![Spotify Web API](./assets/tech-badges/spotify.svg)](https://developer.spotify.com/documentation/web-api)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Development Tools
 
@@ -66,10 +90,27 @@
 [![Node.js](./assets/tech-badges/node-js.svg)](https://nodejs.org/)
 [![npm](./assets/tech-badges/npm.svg)](https://docs.npmjs.com/)
 [![pnpm](./assets/tech-badges/pnpm.svg)](https://pnpm.io)
+[![Cargo](./assets/tech-badges/cargo.svg)](https://doc.rust-lang.org/cargo/)
+[![GNU nano](./assets/tech-badges/nano.svg)](https://savannah.gnu.org/projects/nano/)
+[![GitHub CLI](./assets/tech-badges/githubcli.svg)](https://cli.github.com/)
+[![uv](./assets/tech-badges/uv.svg)](https://docs.astral.sh/uv/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/square-terminal.svg" width="18" height="18" alt=""></picture>&ensp;Build & Testing
+
 [![pytest](./assets/tech-badges/pytest.svg)](https://pytest.org)
 [![Vitest](./assets/tech-badges/vitest.svg)](https://vitest.dev)
 [![CMake](./assets/tech-badges/cmake.svg)](https://cmake.org/)
-[![Clang](./assets/tech-badges/clang.svg)](https://clang.llvm.org/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Clang](./assets/tech-badges/clang.svg)](https://clang.llvm.org/)
+[![node:test](./assets/tech-badges/nodetest.svg)](https://nodejs.org/api/test.html)
+[![GCC](./assets/tech-badges/gcc.svg)](https://gcc.gnu.org/)
+[![GDB](./assets/tech-badges/gdb.svg)](https://sourceware.org/gdb/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/shield.svg" width="18" height="18" alt=""></picture>&ensp;Dependency & Secret Scanning
+
+[![Dependabot](./assets/tech-badges/dependabot.svg)](https://docs.github.com/en/code-security/dependabot)
+[![Syft](./assets/tech-badges/syft.svg)](https://github.com/anchore/syft)
+[![Grype](./assets/tech-badges/grype.svg)](https://github.com/anchore/grype)
+[![GitGuardian](./assets/tech-badges/gitguardian.svg)](https://www.gitguardian.com/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/cpu.svg" width="18" height="18" alt=""></picture>&ensp;Embedded & Hardware
 
@@ -83,6 +124,17 @@
 [![VTK](./assets/tech-badges/vtk.svg)](https://vtk.org)
 [![NumPy](./assets/tech-badges/numpy.svg)](https://numpy.org)
 [![SciPy](./assets/tech-badges/scipy.svg)](https://scipy.org)
+[![Trimesh](./assets/tech-badges/trimesh.svg)](https://trimesh.org/)
+[![Matplotlib](./assets/tech-badges/matplotlib.svg)](https://matplotlib.org/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/image.svg" width="18" height="18" alt=""></picture>&ensp;Imaging & Documents
+
+[![Pillow](./assets/tech-badges/pillow.svg)](https://python-pillow.org/)
+[![Sharp](./assets/tech-badges/sharp.svg)](https://sharp.pixelplumbing.com/)
+[![OpenCV](./assets/tech-badges/opencv.svg)](https://github.com/opencv/opencv)
+[![Rasterio](./assets/tech-badges/rasterio.svg)](https://rasterio.readthedocs.io/)
+[![ReportLab](./assets/tech-badges/reportlab.svg)](https://docs.reportlab.com/)
+[![FontTools](./assets/tech-badges/fonttools.svg)](https://fonttools.readthedocs.io/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/cloud.svg" width="18" height="18" alt=""></picture>&ensp;Cloud & Infrastructure
 
@@ -92,16 +144,26 @@
 [![Cloudflare](./assets/tech-badges/cloudflare.svg)](https://www.cloudflare.com/)
 [![Cloudflare Workers](./assets/tech-badges/cloudflareworkers.svg)](https://developers.cloudflare.com/workers/)
 [![Cloudflare Tunnel](./assets/tech-badges/cloudflare-tunnel.svg)](https://developers.cloudflare.com/tunnel/)
-[![Tailscale](./assets/tech-badges/tailscale.svg)](https://tailscale.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Tailscale](./assets/tech-badges/tailscale.svg)](https://tailscale.com/)
+[![Docker Compose](./assets/tech-badges/dockercompose.svg)](https://docs.docker.com/compose/)
+[![Wrangler](./assets/tech-badges/wrangler.svg)](https://developers.cloudflare.com/workers/wrangler/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/systems.svg" width="18" height="18" alt=""></picture>&ensp;System Administration
+
+[![systemd](./assets/tech-badges/systemd.svg)](https://systemd.io/)
+[![OpenSSH](./assets/tech-badges/openssh.svg)](https://www.openssh.com/)
+[![NetworkManager](./assets/tech-badges/networkmanager.svg)](https://networkmanager.dev/)
+[![smartmontools](./assets/tech-badges/smartmontools.svg)](https://www.smartmontools.org/)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/minecraft-block.svg" width="18" height="18" alt=""></picture>&ensp;Minecraft
 
 [![Blockbench](./assets/tech-badges/blockbench.svg)](https://www.blockbench.net/)
 [![Aseprite](./assets/tech-badges/aseprite.svg)](https://www.aseprite.org/)
 [![Modrinth](./assets/tech-badges/modrinth.svg)](https://modrinth.com/user/osirisnasbre)
-[![Crafty Controller](./assets/tech-badges/crafty-controller.svg)](https://craftycontrol.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![Crafty Controller](./assets/tech-badges/crafty-controller.svg)](https://craftycontrol.com/)
+[![Minecraft Server](./assets/tech-badges/minecraftserver.svg)](https://minecraft.wiki/w/Server)
 
-### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design & Audiovisual
+### <picture><img align="absmiddle" src="./assets/tech-topics/palette.svg" width="18" height="18" alt=""></picture>&ensp;Design & Creative Tools
 
 [![Figma](./assets/tech-badges/figma.svg)](https://www.figma.com/)
 [![Inkscape](./assets/tech-badges/inkscape.svg)](https://inkscape.org/)
@@ -113,14 +175,31 @@
 [![Voicemeeter](./assets/tech-badges/voicemeeter.svg)](https://vb-audio.com/Voicemeeter/)
 [![Adobe Audition](./assets/tech-badges/adobe-audition.svg)](https://www.adobe.com/products/audition.html)
 [![Audacity](./assets/tech-badges/audacity.svg)](https://www.audacityteam.org/)
-[![FL Studio](./assets/tech-badges/fl-studio.svg)](https://www.image-line.com/fl-studio/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![FL Studio](./assets/tech-badges/fl-studio.svg)](https://www.image-line.com/fl-studio/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/sound.svg" width="18" height="18" alt=""></picture>&ensp;Audio & Media
+
+[![Mutagen](./assets/tech-badges/mutagen.svg)](https://mutagen.readthedocs.io/)
+[![Spicetify](./assets/tech-badges/spicetify.svg)](https://spicetify.app/)
+[![Lavalink](./assets/tech-badges/lavalink.svg)](https://lavalink.dev/)
+[![PipeWire](./assets/tech-badges/pipewire.svg)](https://pipewire.org/)
+[![WirePlumber](./assets/tech-badges/wireplumber.svg)](https://pipewire.pages.freedesktop.org/wireplumber/)
+[![EasyEffects](./assets/tech-badges/easyeffects.svg)](https://github.com/wwmm/easyeffects)
+[![FFmpeg](./assets/tech-badges/ffmpeg.svg)](https://ffmpeg.org/)
+[![Kodi](./assets/tech-badges/kodi.svg)](https://github.com/xbmc/xbmc)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/smartphone.svg" width="18" height="18" alt=""></picture>&ensp;Mobile
 
 [![ADB](./assets/tech-badges/adb.svg)](https://developer.android.com/tools/adb)
 [![Android SDK](./assets/tech-badges/android-sdk.svg)](https://developer.android.com/tools)
 [![Xposed](./assets/tech-badges/xposed.svg)](https://github.com/rovo89/Xposed)
-[![MobileSubstrate](./assets/tech-badges/mobile-substrate.svg)](https://www.cydiasubstrate.com/)<picture><img align="top" src="./assets/profile-link-gap.svg" width="1" height="31" alt=""></picture>
+[![MobileSubstrate](./assets/tech-badges/mobile-substrate.svg)](https://www.cydiasubstrate.com/)
+[![UIKit](./assets/tech-badges/uikitapple.svg)](https://developer.apple.com/documentation/uikit)
+[![Foundation](./assets/tech-badges/foundationapple.svg)](https://developer.apple.com/documentation/foundation)
+[![libimobiledevice](./assets/tech-badges/libimobiledevice.svg)](https://libimobiledevice.org/)
+[![Theos](./assets/tech-badges/theos.svg)](https://theos.dev/)
+[![Legacy iOS Kit](./assets/tech-badges/legacyioskit.svg)](https://github.com/LukeZGD/Legacy-iOS-Kit)
+[![scrcpy](./assets/tech-badges/scrcpy.svg)](https://github.com/Genymobile/scrcpy)
 
 ### <picture><img align="absmiddle" src="./assets/tech-topics/monitor.svg" width="18" height="18" alt=""></picture>&ensp;Operating Systems
 
@@ -130,6 +209,23 @@
 [![macOS](./assets/tech-badges/macos.svg)](https://www.apple.com/macos/)
 [![Android](./assets/tech-badges/android.svg)](https://www.android.com/)
 [![iOS](./assets/tech-badges/ios.svg)](https://developer.apple.com/ios/)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/desktop.svg" width="18" height="18" alt=""></picture>&ensp;Linux Desktop
+
+[![KDE Plasma](./assets/tech-badges/kdeplasma.svg)](https://kde.org/plasma-desktop/)
+[![KWin](./assets/tech-badges/kwin.svg)](https://invent.kde.org/plasma/kwin)
+[![Wayland](./assets/tech-badges/wayland.svg)](https://wayland.freedesktop.org/)
+[![Fish](./assets/tech-badges/fishshell.svg)](https://fishshell.com/)
+[![Wine](./assets/tech-badges/wine.svg)](https://github.com/wine-mirror/wine)
+[![LACT](./assets/tech-badges/lact.svg)](https://github.com/ilya-zlobintsev/LACT)
+
+### <picture><img align="absmiddle" src="./assets/tech-topics/packages.svg" width="18" height="18" alt=""></picture>&ensp;Linux Packaging
+
+[![pacman](./assets/tech-badges/pacman.svg)](https://man.archlinux.org/man/pacman.8)
+[![yay](./assets/tech-badges/yay.svg)](https://github.com/Jguer/yay)
+[![paru](./assets/tech-badges/paru.svg)](https://github.com/Morganamilo/paru)
+[![Flatpak](./assets/tech-badges/flatpak.svg)](https://flatpak.org/)
+[![AppImage](./assets/tech-badges/appimage.svg)](https://appimage.org/)
 
 </details>
 
