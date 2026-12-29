@@ -151,7 +151,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:49 | [Commit ca76787](https://github.com/osirisnasbre/reset-notifier-showcase/commit/ca767873936405c6022982336910b0ab731288c5) | [osirisnasbre/reset-notifier-showcase](https://github.com/osirisnasbre/reset-notifier-showcase) |
 | 2026-12-22 03:48 | [Commit 94e5b0e](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase/commit/94e5b0ecf5c6895f089e6740f820b9ac15b57701) | [osirisnasbre/nasbre-limitless-network-sharing-showcase](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase) |
 | 2026-12-22 03:48 | [Commit 656a21a](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase/commit/656a21abe289b38fb1562a5165f4eb1cff19187b) | [osirisnasbre/minecraft-alpha-player-sync-showcase](https://github.com/osirisnasbre/minecraft-alpha-player-sync-showcase) |
-| 2026-12-22 03:42 | [PR #885 opened](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 03:42 | [Commit 509d1f7](https://github.com/osirisnasbre/nauro/commit/509d1f792a7a307fae724ab782cb88f14fd43ff7) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
 | 2026-12-22 02:09 | 1 branch created | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 02:08 | [Commit 08977ab](https://github.com/osirisnasbre/ultron-showcase/commit/08977abb9b8e6b3e72807c3c8b4539b1308494a2) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
