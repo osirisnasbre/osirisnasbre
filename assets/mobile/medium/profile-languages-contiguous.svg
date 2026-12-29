@@ -38,7 +38,7 @@
   }
 </style>
   <title id="title">Languages</title>
-  <desc id="desc">Python 24.28%, JavaScript 22.10%, TypeScript 17.55%, CSS 13.54%, HTML 5.75%, Objective-C 5.57%, QML 3.52%, Rust 3.26%, Java 2.16%, Others 2.28%</desc>
+  <desc id="desc">Python 24.28%, JavaScript 22.10%, TypeScript 17.55%, CSS 13.53%, HTML 5.75%, Objective-C 5.57%, QML 3.52%, Rust 3.26%, Java 2.16%, Others 2.28%</desc>
   <rect x="0.0" y="0" width="540.0" height="273" fill="#0d1117" />
   <rect x="5.91" y="11.5" width="528.19" height="250" fill="none" rx="5" stroke="#30363d" />
   <rect x="22.38" y="3" width="92.86" height="17" fill="#0d1117" />
@@ -59,8 +59,8 @@
   <text x="513.0" y="84" fill="#a9b3be" text-anchor="end" font-size="13">17.55%</text>
   <text x="27.0" y="106" fill="#c9d1d9" text-anchor="start" font-size="13">CSS</text>
   <rect x="189.0" y="101" width="222.75" height="1" fill="#30363d" />
-  <rect x="189.0" y="96" width="124.2" height="11" fill="#663399" class="language-3" />
-  <text x="513.0" y="106" fill="#a9b3be" text-anchor="end" font-size="13">13.54%</text>
+  <rect x="189.0" y="96" width="124.18" height="11" fill="#663399" class="language-3" />
+  <text x="513.0" y="106" fill="#a9b3be" text-anchor="end" font-size="13">13.53%</text>
   <text x="27.0" y="128" fill="#c9d1d9" text-anchor="start" font-size="13">HTML</text>
   <rect x="189.0" y="123" width="222.75" height="1" fill="#30363d" />
   <rect x="189.0" y="118" width="52.77" height="11" fill="#e34c26" class="language-4" />
