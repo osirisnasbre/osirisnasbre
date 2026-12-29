@@ -50,23 +50,23 @@
     <text x="410" y="41" text-anchor="end" fill="#a9b3be">24.28%</text>
     <text x="29" y="57" fill="#c9d1d9">JavaScript</text>
     <rect x="135" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="44.5" width="201.21" height="16" fill="#f1e05a" class="language-1"/>
+    <rect x="135" y="44.5" width="201.20" height="16" fill="#f1e05a" class="language-1"/>
     <text x="410" y="57" text-anchor="end" fill="#a9b3be">22.10%</text>
     <text x="29" y="73" fill="#c9d1d9">TypeScript</text>
     <rect x="135" y="68" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="60.5" width="159.74" height="16" fill="#3178c6" class="language-2"/>
+    <rect x="135" y="60.5" width="159.73" height="16" fill="#3178c6" class="language-2"/>
     <text x="410" y="73" text-anchor="end" fill="#a9b3be">17.55%</text>
     <text x="29" y="89" fill="#c9d1d9">CSS</text>
     <rect x="135" y="84" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="76.5" width="123.23" height="16" fill="#663399" class="language-3"/>
+    <rect x="135" y="76.5" width="123.22" height="16" fill="#663399" class="language-3"/>
     <text x="410" y="89" text-anchor="end" fill="#a9b3be">13.54%</text>
     <text x="29" y="105" fill="#c9d1d9">HTML</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="92.5" width="52.36" height="16" fill="#e34c26" class="language-4"/>
+    <rect x="135" y="92.5" width="52.35" height="16" fill="#e34c26" class="language-4"/>
     <text x="410" y="105" text-anchor="end" fill="#a9b3be">5.75%</text>
     <text x="442" y="41" fill="#c9d1d9">Objective-C</text>
     <rect x="548" y="36" width="221" height="1" fill="#30363d"/>
-    <rect x="548" y="28.5" width="50.72" height="16" fill="#438eff" class="language-5"/>
+    <rect x="548" y="28.5" width="50.71" height="16" fill="#438eff" class="language-5"/>
     <text x="823" y="41" text-anchor="end" fill="#a9b3be">5.57%</text>
     <text x="442" y="57" fill="#c9d1d9">QML</text>
     <rect x="548" y="52" width="221" height="1" fill="#30363d"/>
