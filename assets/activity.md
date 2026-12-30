@@ -164,7 +164,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:33 | [Comment on issue #875](https://github.com/Nauro-AI/nauro/issues/875) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 02:09 | 1 branch created | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 02:08 | [Commit 08977ab](https://github.com/osirisnasbre/ultron-showcase/commit/08977abb9b8e6b3e72807c3c8b4539b1308494a2) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
-| 2026-12-20 18:30 | [PR #235 merged](https://github.com/Lethonium/OpenRadlr/pull/235) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-20 18:30 | [Commit 40123e2](https://github.com/osirisnasbre/OpenRadlr/commit/40123e23b663005d3bb50b6ad5a6bd10500e4c8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 17:52 | [Commit 7d2db3f](https://github.com/osirisnasbre/OpenRadlr/commit/7d2db3f2c21d7c2f5dbec3f8c6496136355bab8c) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
 | 2026-12-20 16:25 | [Commit 6430e00](https://github.com/osirisnasbre/OpenRadlr/commit/6430e00e46f35573880109e0bb91f2c44c800301) | [osirisnasbre/OpenRadlr](https://github.com/osirisnasbre/OpenRadlr) |
