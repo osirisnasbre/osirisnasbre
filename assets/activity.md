@@ -151,7 +151,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:50 | [Commit 6760904](https://github.com/osirisnasbre/ultron-showcase/commit/67609041fcab00a23164cef7c2c0ab8a21b4e68c) | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 03:50 | [Commit 8730fdf](https://github.com/osirisnasbre/osirisnasbre/commit/8730fdf22d4e3c82ec5a4516cff78970c95ae279) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:50 | [Commit e8cf844](https://github.com/osirisnasbre/nasbre-infra-showcase/commit/e8cf844f7a4eef16022f551dc774aef2c097e650) | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
-| 2026-12-22 03:50 | 1 publication | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
 | 2026-12-22 03:49 | [Commit 728b0cd](https://github.com/osirisnasbre/git-guard-showcase/commit/728b0cda2ffee1540f11d6fd1bf237c71ed62fc7) | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
 | 2026-12-22 03:49 | [Commit 6d0b6c0](https://github.com/osirisnasbre/osirisnasbre/commit/6d0b6c06a7faa6d4b67de10d5a610f56d193754b) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:49 | [Commit ca76787](https://github.com/osirisnasbre/reset-notifier-showcase/commit/ca767873936405c6022982336910b0ab731288c5) | [osirisnasbre/reset-notifier-showcase](https://github.com/osirisnasbre/reset-notifier-showcase) |
