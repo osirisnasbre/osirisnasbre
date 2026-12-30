@@ -140,6 +140,8 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 06:00 | [Commit ee579aa](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/ee579aacf3d02053f994be6bdea19271da8d784f) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 05:41 | 1 star | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
 | 2026-12-22 05:41 | 1 star | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
+| 2026-12-22 05:41 | 1 star | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
+| 2026-12-22 05:41 | 1 star | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 05:12 | [Commit 6d875f9](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/6d875f993272de50179a645f57ffb6c8031d20f8) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:18 | [Commit 166f930](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/166f930e87a4d933a882f3b9f1161c63d8d6cd63) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:04 | [Commit c83d017](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/c83d0171aa83fc11ff7670574ab83351b59de4bf) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
