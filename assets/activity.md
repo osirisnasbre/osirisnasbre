@@ -153,7 +153,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-22 03:50 | [Commit e8cf844](https://github.com/osirisnasbre/nasbre-infra-showcase/commit/e8cf844f7a4eef16022f551dc774aef2c097e650) | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
 | 2026-12-22 03:50 | 1 publication | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
 | 2026-12-22 03:49 | [Commit 728b0cd](https://github.com/osirisnasbre/git-guard-showcase/commit/728b0cda2ffee1540f11d6fd1bf237c71ed62fc7) | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
-| 2026-12-22 03:49 | 1 publication | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
 | 2026-12-22 03:49 | [Commit 6d0b6c0](https://github.com/osirisnasbre/osirisnasbre/commit/6d0b6c06a7faa6d4b67de10d5a610f56d193754b) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-22 03:49 | [Commit ca76787](https://github.com/osirisnasbre/reset-notifier-showcase/commit/ca767873936405c6022982336910b0ab731288c5) | [osirisnasbre/reset-notifier-showcase](https://github.com/osirisnasbre/reset-notifier-showcase) |
 | 2026-12-22 03:48 | [Commit 94e5b0e](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase/commit/94e5b0ecf5c6895f089e6740f820b9ac15b57701) | [osirisnasbre/nasbre-limitless-network-sharing-showcase](https://github.com/osirisnasbre/nasbre-limitless-network-sharing-showcase) |
