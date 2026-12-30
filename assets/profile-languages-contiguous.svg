@@ -50,15 +50,15 @@
     <text x="410" y="41" text-anchor="end" fill="#a9b3be">24.41%</text>
     <text x="29" y="57" fill="#c9d1d9">JavaScript</text>
     <rect x="135" y="52" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="44.5" width="199.66" height="16" fill="#f1e05a" class="language-1"/>
+    <rect x="135" y="44.5" width="199.65" height="16" fill="#f1e05a" class="language-1"/>
     <text x="410" y="57" text-anchor="end" fill="#a9b3be">22.05%</text>
     <text x="29" y="73" fill="#c9d1d9">TypeScript</text>
     <rect x="135" y="68" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="60.5" width="158.71" height="16" fill="#3178c6" class="language-2"/>
+    <rect x="135" y="60.5" width="158.70" height="16" fill="#3178c6" class="language-2"/>
     <text x="410" y="73" text-anchor="end" fill="#a9b3be">17.53%</text>
     <text x="29" y="89" fill="#c9d1d9">CSS</text>
     <rect x="135" y="84" width="221" height="1" fill="#30363d"/>
-    <rect x="135" y="76.5" width="122.23" height="16" fill="#663399" class="language-3"/>
+    <rect x="135" y="76.5" width="122.22" height="16" fill="#663399" class="language-3"/>
     <text x="410" y="89" text-anchor="end" fill="#a9b3be">13.50%</text>
     <text x="29" y="105" fill="#c9d1d9">HTML</text>
     <rect x="135" y="100" width="221" height="1" fill="#30363d"/>
