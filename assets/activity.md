@@ -118,30 +118,14 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-26 18:02 | [Comment on issue #1763](https://github.com/NOAA-FIMS/FIMS/issues/1763) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-26 17:58 | [Comment on issue #256](https://github.com/Lethonium/OpenRadlr/issues/256) | [Lethonium/OpenRadlr](https://github.com/Lethonium/OpenRadlr) |
 | 2026-12-26 17:49 | [Comment on issue #902](https://github.com/Nauro-AI/nauro/issues/902) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
-| 2026-12-24 11:06 | [Issue #2151 opened](https://github.com/NOAA-FIMS/FIMS/issues/2151) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-24 08:04 | [Issue #2150 opened](https://github.com/NOAA-FIMS/FIMS/issues/2150) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-24 07:31 | [Comment on PR #885](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
-| 2026-12-24 07:31 | [Comment on PR #2146](https://github.com/NOAA-FIMS/FIMS/pull/2146) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-23 09:31 | [Issue #2134 opened](https://github.com/NOAA-FIMS/FIMS/issues/2134) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-23 09:18 | [Issue #2133 opened](https://github.com/NOAA-FIMS/FIMS/issues/2133) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
-| 2026-12-23 09:09 | [Issue #2132 opened](https://github.com/NOAA-FIMS/FIMS/issues/2132) | [NOAA-FIMS/FIMS](https://github.com/NOAA-FIMS/FIMS) |
 | 2026-12-23 05:54 | [Commit dac1695](https://github.com/osirisnasbre/osirisnasbre/commit/dac1695999319fd7fbe54accfd4537da4f00e269) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:53 | [Commit 5577ff7](https://github.com/osirisnasbre/osirisnasbre/commit/5577ff795b67c1bbad78a57deebf36e494723d69) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:51 | [Commit 3e5bff2](https://github.com/osirisnasbre/osirisnasbre/commit/3e5bff203b48695f2a303e9949b2e7bfcdd70ef4) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:49 | [Commit 6535ded](https://github.com/osirisnasbre/osirisnasbre/commit/6535ded7ec2c34ecdac20eb7c4bc991b597fcfe6) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
-| 2026-12-22 22:57 | [Comment on PR #885](https://github.com/Nauro-AI/nauro/pull/885) | [Nauro-AI/nauro](https://github.com/Nauro-AI/nauro) |
 | 2026-12-22 22:53 | [Commit f2c88fb](https://github.com/osirisnasbre/nauro/commit/f2c88fbbae6056be0de3958a3a9e7840cf6e8ef4) | [osirisnasbre/nauro](https://github.com/osirisnasbre/nauro) |
-| 2026-12-22 22:52 | [Comment on issue #91](https://github.com/Rolv-Apneseth/clipvault/issues/91) | [Rolv-Apneseth/clipvault](https://github.com/Rolv-Apneseth/clipvault) |
-| 2026-12-22 06:49 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:48 | [Commit af93702](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/af937027ecdc0481d38324fc935f9b59cd616eba) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 06:18 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:17 | [Commit 3471529](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/347152922a1a51d7285797b37f205fe774542168) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 06:01 | 1 release | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 06:00 | [Commit ee579aa](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/ee579aacf3d02053f994be6bdea19271da8d784f) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/ultron-showcase](https://github.com/osirisnasbre/ultron-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/nasbre-infra-showcase](https://github.com/osirisnasbre/nasbre-infra-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/git-guard-showcase](https://github.com/osirisnasbre/git-guard-showcase) |
-| 2026-12-22 05:41 | 1 star | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 05:12 | [Commit 6d875f9](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/6d875f993272de50179a645f57ffb6c8031d20f8) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:18 | [Commit 166f930](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/166f930e87a4d933a882f3b9f1161c63d8d6cd63) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
 | 2026-12-22 04:04 | [Commit c83d017](https://github.com/osirisnasbre/ps2-slim-90000-case/commit/c83d0171aa83fc11ff7670574ab83351b59de4bf) | [osirisnasbre/ps2-slim-90000-case](https://github.com/osirisnasbre/ps2-slim-90000-case) |
