@@ -14,53 +14,53 @@
   }
 </style>
   <title id="title">Commits by weekday</title>
-  <desc id="desc">Authored commits by local weekday from Monday to Sunday, America/Sao_Paulo. 301, 204, 137, 326, 224, 139, 95.</desc>
+  <desc id="desc">Authored commits by local weekday from Monday to Sunday, America/Sao_Paulo. 301, 204, 137, 328, 224, 139, 95.</desc>
   <rect x="0" y="0" width="320" height="197" fill="#0d1117" />
   <rect x="3.5" y="11.5" width="313" height="174" fill="none" rx="5" stroke="#30363d" />
   <rect x="12" y="3" width="166.79999999999998" height="17" fill="#0d1117" />
   <text x="18" y="16" fill="#ffba18" text-anchor="start" font-size="14" font-weight="700">commits by weekday</text>
   <rect x="57.79999999999998" y="177" width="252.20000000000002" height="18" fill="#0d1117" />
   <text x="304" y="190" fill="#a9b3be" text-anchor="end" font-size="12">peak Thursday · America/Sao_Paulo</text>
-  <rect x="26" y="44.75" width="16" height="81.25" fill="#ffba18" opacity="0.979">
-    <title>Monday · 301 commits · 21.11%</title>
+  <rect x="26" y="45.239999999999995" width="16" height="80.76" fill="#ffba18" opacity="0.977">
+    <title>Monday · 301 commits · 21.08%</title>
   </rect>
-  <text x="34.0" y="38.75" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">301</text>
+  <text x="34.0" y="39.239999999999995" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">301</text>
   <text x="34.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Mon</text>
   <text x="34.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">21.1%</text>
-  <rect x="68" y="70.94" width="16" height="55.06" fill="#ffba18" opacity="0.895">
-    <title>Tuesday · 204 commits · 14.31%</title>
+  <rect x="68" y="71.27000000000001" width="16" height="54.73" fill="#ffba18" opacity="0.894">
+    <title>Tuesday · 204 commits · 14.29%</title>
   </rect>
-  <text x="76.0" y="64.94" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">204</text>
+  <text x="76.0" y="65.27000000000001" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">204</text>
   <text x="76.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Tue</text>
   <text x="76.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">14.3%</text>
-  <rect x="110" y="89.02000000000001" width="16" height="36.98" fill="#ffba18" opacity="0.838">
-    <title>Wednesday · 137 commits · 9.61%</title>
+  <rect x="110" y="89.24000000000001" width="16" height="36.76" fill="#ffba18" opacity="0.837">
+    <title>Wednesday · 137 commits · 9.59%</title>
   </rect>
-  <text x="118.0" y="83.02000000000001" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">137</text>
+  <text x="118.0" y="83.24000000000001" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">137</text>
   <text x="118.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Wed</text>
   <text x="118.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">9.6%</text>
   <rect x="152" y="38.0" width="16" height="88.0" fill="#ffba18" opacity="1.000">
-    <title>Thursday · 326 commits · 22.86%</title>
+    <title>Thursday · 328 commits · 22.97%</title>
   </rect>
-  <text x="160.0" y="32.0" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">326</text>
+  <text x="160.0" y="32.0" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">328</text>
   <text x="160.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Thu</text>
-  <text x="160.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">22.9%</text>
-  <rect x="194" y="65.53999999999999" width="16" height="60.46" fill="#ffba18" opacity="0.912">
-    <title>Friday · 224 commits · 15.71%</title>
+  <text x="160.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">23.0%</text>
+  <rect x="194" y="65.9" width="16" height="60.1" fill="#ffba18" opacity="0.911">
+    <title>Friday · 224 commits · 15.69%</title>
   </rect>
-  <text x="202.0" y="59.53999999999999" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">224</text>
+  <text x="202.0" y="59.900000000000006" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">224</text>
   <text x="202.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Fri</text>
   <text x="202.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">15.7%</text>
-  <rect x="236" y="88.47999999999999" width="16" height="37.52" fill="#ffba18" opacity="0.839">
-    <title>Saturday · 139 commits · 9.75%</title>
+  <rect x="236" y="88.71000000000001" width="16" height="37.29" fill="#ffba18" opacity="0.839">
+    <title>Saturday · 139 commits · 9.73%</title>
   </rect>
-  <text x="244.0" y="82.47999999999999" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">139</text>
+  <text x="244.0" y="82.71000000000001" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">139</text>
   <text x="244.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Sat</text>
-  <text x="244.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">9.8%</text>
-  <rect x="278" y="100.35" width="16" height="25.65" fill="#ffba18" opacity="0.802">
-    <title>Sunday · 95 commits · 6.66%</title>
+  <text x="244.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">9.7%</text>
+  <rect x="278" y="100.51" width="16" height="25.49" fill="#ffba18" opacity="0.801">
+    <title>Sunday · 95 commits · 6.65%</title>
   </rect>
-  <text x="286.0" y="94.35" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">95</text>
+  <text x="286.0" y="94.51" fill="#c9d1d9" text-anchor="middle" font-size="12" font-weight="700">95</text>
   <text x="286.0" y="144" fill="#a9b3be" text-anchor="middle" font-size="12">Sun</text>
   <text x="286.0" y="160" fill="#a9b3be" text-anchor="middle" font-size="11">6.7%</text>
 </svg>
