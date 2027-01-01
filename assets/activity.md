@@ -106,9 +106,7 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-26 19:04 | [Commit 2871da4](https://github.com/osirisnasbre/Distill/commit/2871da4fef4be878eeff1844d20db01ed3de8249) | [osirisnasbre/Distill](https://github.com/osirisnasbre/Distill) |
 | 2026-12-26 19:03 | [PR #202 opened](https://github.com/evalvcr/evalvcr/pull/202) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-26 19:03 | [Commit ba10afa](https://github.com/osirisnasbre/evalvcr/commit/ba10afaa40408c1b64610b3055e04ef676d81afe) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
-| 2026-12-26 18:53 | [PR #23 opened](https://github.com/modelpath-dev/Facematch/pull/23) | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) |
 | 2026-12-26 18:53 | 1 branch created | [osirisnasbre/Facematch](https://github.com/osirisnasbre/Facematch) |
-| 2026-12-26 18:53 | 1 fork | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) |
 | 2026-12-26 18:52 | [Commit 753bd83](https://github.com/osirisnasbre/Facematch/commit/753bd832bcf6ef32787be4be1a15ec4a37a396f2) | [osirisnasbre/Facematch](https://github.com/osirisnasbre/Facematch) |
 | 2026-12-23 05:54 | [Commit dac1695](https://github.com/osirisnasbre/osirisnasbre/commit/dac1695999319fd7fbe54accfd4537da4f00e269) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:53 | [Commit 5577ff7](https://github.com/osirisnasbre/osirisnasbre/commit/5577ff795b67c1bbad78a57deebf36e494723d69) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
