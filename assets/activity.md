@@ -114,8 +114,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-26 18:48 | [Comment on issue #181](https://github.com/evalvcr/evalvcr/issues/181) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-26 18:47 | [Comment on issue #139](https://github.com/debrajrout/cargo-depcheck/issues/139) | [debrajrout/cargo-depcheck](https://github.com/debrajrout/cargo-depcheck) |
 | 2026-12-26 18:47 | [Comment on issue #98](https://github.com/modelpath-dev/Distill/issues/98) | [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) |
-| 2026-12-26 18:46 | [Comment on issue #75](https://github.com/clean09/video-sense/issues/75) | [clean09/video-sense](https://github.com/clean09/video-sense) |
-| 2026-12-26 18:46 | [Comment on issue #233](https://github.com/lucifer-135/link-necromancer-cli/issues/233) | [lucifer-135/link-necromancer-cli](https://github.com/lucifer-135/link-necromancer-cli) |
 | 2026-12-23 05:54 | [Commit dac1695](https://github.com/osirisnasbre/osirisnasbre/commit/dac1695999319fd7fbe54accfd4537da4f00e269) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:53 | [Commit 5577ff7](https://github.com/osirisnasbre/osirisnasbre/commit/5577ff795b67c1bbad78a57deebf36e494723d69) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
 | 2026-12-23 05:51 | [Commit 3e5bff2](https://github.com/osirisnasbre/osirisnasbre/commit/3e5bff203b48695f2a303e9949b2e7bfcdd70ef4) | [osirisnasbre/osirisnasbre](https://github.com/osirisnasbre/osirisnasbre) |
