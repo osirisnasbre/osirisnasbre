@@ -104,7 +104,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-26 19:05 | 1 branch created | [osirisnasbre/Distill](https://github.com/osirisnasbre/Distill) |
 | 2026-12-26 19:05 | 1 fork | [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) |
 | 2026-12-26 19:04 | [Commit 2871da4](https://github.com/osirisnasbre/Distill/commit/2871da4fef4be878eeff1844d20db01ed3de8249) | [osirisnasbre/Distill](https://github.com/osirisnasbre/Distill) |
-| 2026-12-26 19:03 | [PR #202 opened](https://github.com/evalvcr/evalvcr/pull/202) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-26 19:03 | [Commit ba10afa](https://github.com/osirisnasbre/evalvcr/commit/ba10afaa40408c1b64610b3055e04ef676d81afe) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-26 18:53 | 1 branch created | [osirisnasbre/Facematch](https://github.com/osirisnasbre/Facematch) |
 | 2026-12-26 18:52 | [Commit 753bd83](https://github.com/osirisnasbre/Facematch/commit/753bd832bcf6ef32787be4be1a15ec4a37a396f2) | [osirisnasbre/Facematch](https://github.com/osirisnasbre/Facematch) |
