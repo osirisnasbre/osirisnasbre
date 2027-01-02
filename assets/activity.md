@@ -92,7 +92,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-27 00:52 | [PR #202 merged](https://github.com/evalvcr/evalvcr/pull/202) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-27 00:52 | [Commit b388ec6](https://github.com/osirisnasbre/evalvcr/commit/b388ec67dac62ddae2d18dc77ef355316c16df78) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-26 20:14 | [PR #100 merged](https://github.com/modelpath-dev/Distill/pull/100) | [modelpath-dev/Distill](https://github.com/modelpath-dev/Distill) |
-| 2026-12-26 20:14 | [PR #23 merged](https://github.com/modelpath-dev/Facematch/pull/23) | [modelpath-dev/Facematch](https://github.com/modelpath-dev/Facematch) |
 | 2026-12-26 19:17 | [Commit c5cb71c](https://github.com/lijunzh/hunch/commit/c5cb71c559887c19571a3a96682d8e5e5a77c032) | [lijunzh/hunch](https://github.com/lijunzh/hunch) |
 | 2026-12-26 19:07 | [Commit 2820b2f](https://github.com/osirisnasbre/hunch/commit/2820b2fec55fb40503cfcf2df6014d14b6b1da0a) | [osirisnasbre/hunch](https://github.com/osirisnasbre/hunch) |
 | 2026-12-26 19:07 | [Commit e2e8a6e](https://github.com/osirisnasbre/earthlapse/commit/e2e8a6e63a794bce70b0e69882ef1ac84fd2efcb) | [osirisnasbre/earthlapse](https://github.com/osirisnasbre/earthlapse) |
