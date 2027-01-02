@@ -76,7 +76,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-27 02:21 | 1 fork | [UnnamedPeople-Chin/zeph](https://github.com/UnnamedPeople-Chin/zeph) |
 | 2026-12-27 02:19 | [PR #199 opened](https://github.com/debrajrout/cargo-depcheck/pull/199) | [debrajrout/cargo-depcheck](https://github.com/debrajrout/cargo-depcheck) |
 | 2026-12-27 02:19 | [PR #203 opened](https://github.com/evalvcr/evalvcr/pull/203) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
-| 2026-12-27 02:19 | [PR #27 opened](https://github.com/supremeinferno/earthlapse/pull/27) | [supremeinferno/earthlapse](https://github.com/supremeinferno/earthlapse) |
 | 2026-12-27 02:18 | 1 branch created | [osirisnasbre/earthlapse](https://github.com/osirisnasbre/earthlapse) |
 | 2026-12-27 02:18 | [Commit ddfa328](https://github.com/osirisnasbre/cargo-depcheck/commit/ddfa3289b91f45e1094e918ce934370347e786f3) | [osirisnasbre/cargo-depcheck](https://github.com/osirisnasbre/cargo-depcheck) |
 | 2026-12-27 02:16 | [Commit a0daa23](https://github.com/osirisnasbre/zeph/commit/a0daa23ad7fabdf339674b510c4de27a77a4184c) | [osirisnasbre/zeph](https://github.com/osirisnasbre/zeph) |
