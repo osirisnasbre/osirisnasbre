@@ -89,7 +89,6 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-27 02:14 | [Commit 75e60ab](https://github.com/osirisnasbre/evalvcr/commit/75e60ab4a81fc56853fc21e65b149fbe270e9c98) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-27 02:14 | [Commit b804190](https://github.com/osirisnasbre/dsa-cheatsheet/commit/b804190df6a46af5b26ffe8ce36668268d0fecab) | [osirisnasbre/dsa-cheatsheet](https://github.com/osirisnasbre/dsa-cheatsheet) |
 | 2026-12-27 02:14 | [Commit 98505c1](https://github.com/osirisnasbre/video-sense/commit/98505c15222b6b274cff56942fe6acbb1eb6cf8c) | [osirisnasbre/video-sense](https://github.com/osirisnasbre/video-sense) |
-| 2026-12-27 00:52 | [PR #202 merged](https://github.com/evalvcr/evalvcr/pull/202) | [evalvcr/evalvcr](https://github.com/evalvcr/evalvcr) |
 | 2026-12-27 00:52 | [Commit b388ec6](https://github.com/osirisnasbre/evalvcr/commit/b388ec67dac62ddae2d18dc77ef355316c16df78) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-26 19:17 | [Commit c5cb71c](https://github.com/lijunzh/hunch/commit/c5cb71c559887c19571a3a96682d8e5e5a77c032) | [lijunzh/hunch](https://github.com/lijunzh/hunch) |
 | 2026-12-26 19:07 | [Commit 2820b2f](https://github.com/osirisnasbre/hunch/commit/2820b2fec55fb40503cfcf2df6014d14b6b1da0a) | [osirisnasbre/hunch](https://github.com/osirisnasbre/hunch) |
