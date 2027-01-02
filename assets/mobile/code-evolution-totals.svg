@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="320" height="251" viewBox="0 0 320 251" role="img" font-family="monospace" aria-labelledby="title desc">
   <title id="title">Code evolution</title>
-  <desc id="desc">Lines added and removed. Last 7 Days: Sun 27 Dec +6227 −3066, Mon 28 Dec +607 −140, Tue 29 Dec +131622 −1046, Wed 30 Dec +951 −6, Thu 31 Dec +1188 −171, Fri 01 Jan +17388 −2382, Sat 02 Jan +0 −0. Last 6 Months: Aug +14276 −622, Sep +5636 −1423, Oct +0 −0, Nov +20849 −404, Dec +469463 −82770, Jan +17388 −2382. This Year: Jan +17388 −2382</desc>
+  <desc id="desc">Lines added and removed. Last 7 Days: Sun 27 Dec +6227 −3066, Mon 28 Dec +607 −140, Tue 29 Dec +131622 −1046, Wed 30 Dec +951 −6, Thu 31 Dec +1188 −171, Fri 01 Jan +17388 −2382, Sat 02 Jan +32 −194. Last 6 Months: Aug +14276 −622, Sep +5636 −1423, Oct +0 −0, Nov +20849 −404, Dec +469463 −82770, Jan +17420 −2576. This Year: Jan +17420 −2576</desc>
   <style>
   @media (prefers-color-scheme: light) {
     [fill="#0d1117"] { fill: #ffffff }
@@ -74,9 +74,9 @@
   <g class="period" opacity="1" style="animation-delay:0s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 7 Days</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +157,983)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +158,015)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -6,811)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -7,005)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
@@ -104,16 +104,16 @@
       <text x="251.07" y="187" fill="#a9b3be" text-anchor="middle" font-size="11">Fri</text>
       <path d="M284.36 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
       <text x="284.36" y="187" fill="#a9b3be" text-anchor="middle" font-size="11">Sat</text>
-      <path d="M84.64 162.43 L117.93 166.55 L151.21 70.48 L184.5 166.3 L217.79 166.13 L251.07 154.25 L284.36 167.0" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
-      <path d="M84.64 164.75 L117.93 166.9 L151.21 166.23 L184.5 167.0 L217.79 166.87 L251.07 165.25 L284.36 167.0" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M84.64 162.43 L117.93 166.55 L151.21 70.48 L184.5 166.3 L217.79 166.13 L251.07 154.25 L284.36 166.98" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M84.64 164.75 L117.93 166.9 L151.21 166.23 L184.5 167.0 L217.79 166.87 L251.07 165.25 L284.36 166.86" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     </g>
   </g>
   <g class="period" opacity="0" style="animation-delay:-20s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">Last 6 Months</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +527,612)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +527,644)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -87,601)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -87,795)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
@@ -140,15 +140,15 @@
       <path d="M281.58 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
       <text x="281.58" y="187" fill="#a9b3be" text-anchor="middle" font-size="11">Jan</text>
       <path d="M87.42 163.86 L126.25 165.76 L165.08 167.0 L203.92 162.41 L242.75 63.72 L281.58 163.17" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
-      <path d="M87.42 166.86 L126.25 166.69 L165.08 167.0 L203.92 166.91 L242.75 148.79 L281.58 166.48" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M87.42 166.86 L126.25 166.69 L165.08 167.0 L203.92 166.91 L242.75 148.79 L281.58 166.43" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     </g>
   </g>
   <g class="period year" opacity="0" style="animation-delay:-10s">
     <text x="18" y="39" fill="#ffba18" text-anchor="start" font-size="13" font-weight="700">This Year</text>
     <text x="85" y="55" fill="#3fb950" text-anchor="middle" font-size="12" font-weight="700">+ Added</text>
-    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +17,388)</text>
+    <text x="85" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: +17,420)</text>
     <text x="235" y="55" fill="#ff6464" text-anchor="middle" font-size="12" font-weight="700">- Removed</text>
-    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -2,382)</text>
+    <text x="235" y="70" fill="#818b98" text-anchor="middle" font-size="11">(total: -2,576)</text>
     <g transform="translate(0 28)">
       <rect x="68" y="167.0" width="233" height="1" fill="#30363d" />
       <text x="61" y="171.0" fill="#a9b3be" text-anchor="end" font-size="11">0</text>
@@ -164,8 +164,8 @@
       <text x="61" y="61.0" fill="#a9b3be" text-anchor="end" font-size="11">20,000</text>
       <path d="M184.5 57 V171" stroke="#30363d" stroke-dasharray="2 4" />
       <text x="184.5" y="187" fill="#a9b3be" text-anchor="middle" font-size="11">Jan</text>
-      <path d="M68 71.37 L301 71.37" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
-      <path d="M68 153.9 L301 153.9" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M68 71.19 L301 71.19" fill="none" stroke="#3fb950" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
+      <path d="M68 152.83 L301 152.83" fill="none" stroke="#ff6464" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" />
     </g>
   </g>
 </svg>
