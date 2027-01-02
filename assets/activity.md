@@ -80,12 +80,9 @@ Times are in São Paulo time. Public commits from the last 30 days are combined 
 | 2026-12-27 02:18 | 1 branch created | [osirisnasbre/earthlapse](https://github.com/osirisnasbre/earthlapse) |
 | 2026-12-27 02:18 | 1 fork | [debrajrout/cargo-depcheck](https://github.com/debrajrout/cargo-depcheck) |
 | 2026-12-27 02:18 | [Commit ddfa328](https://github.com/osirisnasbre/cargo-depcheck/commit/ddfa3289b91f45e1094e918ce934370347e786f3) | [osirisnasbre/cargo-depcheck](https://github.com/osirisnasbre/cargo-depcheck) |
-| 2026-12-27 02:18 | 1 fork | [supremeinferno/earthlapse](https://github.com/supremeinferno/earthlapse) |
 | 2026-12-27 02:16 | [Commit a0daa23](https://github.com/osirisnasbre/zeph/commit/a0daa23ad7fabdf339674b510c4de27a77a4184c) | [osirisnasbre/zeph](https://github.com/osirisnasbre/zeph) |
 | 2026-12-27 02:16 | [Commit d2efc70](https://github.com/osirisnasbre/zeph/commit/d2efc70aa260ab29b1459988df1583705a3bbb9a) | [osirisnasbre/zeph](https://github.com/osirisnasbre/zeph) |
-| 2026-12-27 02:15 | [PR #379 opened](https://github.com/Dash10107/dsa-cheatsheet/pull/379) | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) |
 | 2026-12-27 02:14 | 1 branch created | [osirisnasbre/dsa-cheatsheet](https://github.com/osirisnasbre/dsa-cheatsheet) |
-| 2026-12-27 02:14 | 1 fork | [Dash10107/dsa-cheatsheet](https://github.com/Dash10107/dsa-cheatsheet) |
 | 2026-12-27 02:14 | [Commit 75e60ab](https://github.com/osirisnasbre/evalvcr/commit/75e60ab4a81fc56853fc21e65b149fbe270e9c98) | [osirisnasbre/evalvcr](https://github.com/osirisnasbre/evalvcr) |
 | 2026-12-27 02:14 | [Commit b804190](https://github.com/osirisnasbre/dsa-cheatsheet/commit/b804190df6a46af5b26ffe8ce36668268d0fecab) | [osirisnasbre/dsa-cheatsheet](https://github.com/osirisnasbre/dsa-cheatsheet) |
 | 2026-12-27 02:14 | [Commit 98505c1](https://github.com/osirisnasbre/video-sense/commit/98505c15222b6b274cff56942fe6acbb1eb6cf8c) | [osirisnasbre/video-sense](https://github.com/osirisnasbre/video-sense) |
